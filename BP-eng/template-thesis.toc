@@ -5,57 +5,57 @@
 \contentsline {subsection}{\numberline {0.1.1}Úvod do urychlovačů částic}{23}{subsection*.11}%
 \contentsline {subsection}{\numberline {0.1.2}Princip synchrotronu}{23}{subsection*.14}%
 \contentsline {subsubsection}{RF dutiny}{23}{section*.15}%
-\contentsline {subsubsection}{Dipóly}{24}{section*.17}%
-\contentsline {subsubsection}{Kvadrupóly a betatronové kmity}{24}{section*.18}%
-\contentsline {subsubsection}{Sextupóly}{25}{section*.20}%
-\contentsline {subsection}{\numberline {0.1.3}Komplex urychlovačů CERN}{25}{subsection*.21}%
-\contentsline {subsection}{\numberline {0.1.4}Super Proton Synchrotron}{25}{subsection*.23}%
-\contentsline {subsection}{\numberline {0.1.5}Pomalá rezonanční extrakce}{27}{subsection*.24}%
-\contentsline {subsection}{\numberline {0.1.6}Spill a frekvence zájmu}{28}{subsection*.25}%
-\contentsline {section}{\numberline {0.2}SPILL monitoring}{28}{section*.26}%
-\contentsline {subsection}{\numberline {0.2.1}monitory spill na SPS}{28}{subsection*.27}%
-\contentsline {subsection}{\numberline {0.2.2}Optické přechodové záření}{28}{subsection*.28}%
-\contentsline {subsection}{\numberline {0.2.3}Fotonásobič a analogová úprava signálu}{29}{subsection*.29}%
-\contentsline {section}{\numberline {0.3}Aktuálně implementovaný měřicí řetězec}{29}{section*.30}%
-\contentsline {subsection}{\numberline {0.3.1}Hardwarová platforma}{29}{subsection*.31}%
-\contentsline {subsection}{\numberline {0.3.2}Formát dat a rozhraní ADC}{29}{subsection*.32}%
-\contentsline {subsection}{\numberline {0.3.3}režimy měření}{29}{subsection*.33}%
-\contentsline {subsection}{\numberline {0.3.4}Omezení součastného řešení}{29}{subsection*.34}%
-\contentsline {section}{\numberline {0.4}Základy číslicového zpracování signálu}{29}{section*.35}%
-\contentsline {subsection}{\numberline {0.4.1}vzorkování a kvantování}{29}{subsection*.36}%
-\contentsline {subsection}{\numberline {0.4.2}Diskrétní Fourierova transformace}{29}{subsection*.37}%
-\contentsline {subsection}{\numberline {0.4.3}Odhad spektra}{29}{subsection*.38}%
-\contentsline {subsection}{\numberline {0.4.4}Charakteristiky a metriky signálu}{29}{subsection*.39}%
-\contentsline {section}{\numberline {0.5}Softwarově definované radio}{29}{section*.40}%
-\contentsline {subsection}{\numberline {0.5.1}Princip digitální down-konverze}{29}{subsection*.41}%
-\contentsline {subsection}{\numberline {0.5.2}Numericky řízený oscilátor}{29}{subsection*.42}%
-\contentsline {subsection}{\numberline {0.5.3}Komplexní směšovač}{29}{subsection*.43}%
-\contentsline {subsection}{\numberline {0.5.4}Filtrace a decimace}{29}{subsection*.44}%
-\contentsline {subsubsection}{FIR filtry}{29}{section*.45}%
-\contentsline {subsubsection}{CIC filtry}{30}{section*.47}%
-\contentsline {subsubsection}{decimace}{30}{section*.48}%
-\contentsline {subsection}{\numberline {0.5.5}FFT a streaming FFT}{30}{subsection*.49}%
-\contentsline {section}{\numberline {0.6}Implementace v FPGA}{30}{section*.50}%
-\contentsline {subsection}{\numberline {0.6.1}Aritmetika v pevné řádové čárce}{30}{subsection*.51}%
-\contentsline {subsection}{\numberline {0.6.2}Paralelní zpracování více vzorků za takt}{30}{subsection*.52}%
-\contentsline {subsection}{\numberline {0.6.3}Zdroje FPGA Arria V}{30}{subsection*.53}%
-\contentsline {chapter}{Aim of the thesis}{31}{section*.55}%
-\contentsline {chapter}{\numberline {1}Theory}{33}{chapter*.56}%
-\contentsline {chapter}{\numberline {2}Thesis Results}{35}{chapter*.57}%
-\contentsline {section}{\numberline {2.1}Selection of Programming Language}{35}{section*.58}%
-\contentsline {section}{\numberline {2.2}Implementation}{35}{section*.59}%
-\contentsline {subsection}{\numberline {2.2.1}Tests and Evaluation}{35}{subsection*.60}%
-\contentsline {subsubsection}{Integer rutrum orci vestibulum}{35}{section*.61}%
-\contentsline {subsubsection}{Eger rutrum orci westibulum}{36}{section*.62}%
-\contentsline {chapter}{Conclusion}{39}{section*.64}%
-\contentsline {chapter}{Bibliography}{41}{section*.66}%
-\contentsline {chapter}{Symbols and abbreviations}{43}{section*.68}%
-\contentsline {chapter}{List of appendices}{45}{section*.70}%
-\contentsline {chapter}{\numberline {A}Selected Commands of \texttt {thesis} Package }{47}{chapter*.71}%
-\contentsline {section}{\numberline {A.1}Quantities and Units }{47}{section*.72}%
-\contentsline {section}{\numberline {A.2}Symbols }{47}{section*.74}%
-\contentsline {chapter}{\numberline {B}Next Appendix }{49}{chapter*.76}%
-\contentsline {chapter}{\numberline {C}Examples of Listing Computer Codes }{51}{chapter*.77}%
-\contentsline {section}{\numberline {C.1}Package \texttt {listings} }{51}{section*.78}%
-\contentsline {chapter}{\numberline {D}Algorithms }{55}{chapter*.150}%
-\contentsline {chapter}{\numberline {E}Content of the electronic attachment }{57}{chapter*.153}%
+\contentsline {subsubsection}{Dipóly}{24}{section*.18}%
+\contentsline {subsubsection}{Kvadrupóly a betatronové kmity}{25}{section*.20}%
+\contentsline {subsubsection}{Sextupóly}{26}{section*.25}%
+\contentsline {subsection}{\numberline {0.1.3}Komplex urychlovačů CERN}{27}{subsection*.27}%
+\contentsline {subsection}{\numberline {0.1.4}Super Proton Synchrotron}{29}{subsection*.29}%
+\contentsline {subsection}{\numberline {0.1.5}Pomalá rezonanční extrakce}{29}{subsection*.30}%
+\contentsline {subsection}{\numberline {0.1.6}Spill a frekvence zájmu}{30}{subsection*.32}%
+\contentsline {section}{\numberline {0.2}SPILL monitoring}{30}{section*.33}%
+\contentsline {subsection}{\numberline {0.2.1}monitory spill na SPS}{30}{subsection*.34}%
+\contentsline {subsection}{\numberline {0.2.2}Optické přechodové záření}{30}{subsection*.35}%
+\contentsline {subsection}{\numberline {0.2.3}Fotonásobič a analogová úprava signálu}{32}{subsection*.36}%
+\contentsline {section}{\numberline {0.3}Aktuálně implementovaný měřicí řetězec}{32}{section*.37}%
+\contentsline {subsection}{\numberline {0.3.1}Hardwarová platforma}{32}{subsection*.38}%
+\contentsline {subsection}{\numberline {0.3.2}Formát dat a rozhraní ADC}{32}{subsection*.39}%
+\contentsline {subsection}{\numberline {0.3.3}režimy měření}{32}{subsection*.40}%
+\contentsline {subsection}{\numberline {0.3.4}Omezení součastného řešení}{32}{subsection*.41}%
+\contentsline {section}{\numberline {0.4}Základy číslicového zpracování signálu}{32}{section*.42}%
+\contentsline {subsection}{\numberline {0.4.1}vzorkování a kvantování}{32}{subsection*.43}%
+\contentsline {subsection}{\numberline {0.4.2}Diskrétní Fourierova transformace}{32}{subsection*.44}%
+\contentsline {subsection}{\numberline {0.4.3}Odhad spektra}{32}{subsection*.45}%
+\contentsline {subsection}{\numberline {0.4.4}Charakteristiky a metriky signálu}{32}{subsection*.46}%
+\contentsline {section}{\numberline {0.5}Softwarově definované radio}{32}{section*.47}%
+\contentsline {subsection}{\numberline {0.5.1}Princip digitální down-konverze}{32}{subsection*.48}%
+\contentsline {subsection}{\numberline {0.5.2}Numericky řízený oscilátor}{32}{subsection*.49}%
+\contentsline {subsection}{\numberline {0.5.3}Komplexní směšovač}{32}{subsection*.50}%
+\contentsline {subsection}{\numberline {0.5.4}Filtrace a decimace}{32}{subsection*.51}%
+\contentsline {subsubsection}{FIR filtry}{32}{section*.52}%
+\contentsline {subsubsection}{CIC filtry}{33}{section*.54}%
+\contentsline {subsubsection}{decimace}{33}{section*.55}%
+\contentsline {subsection}{\numberline {0.5.5}FFT a streaming FFT}{33}{subsection*.56}%
+\contentsline {section}{\numberline {0.6}Implementace v FPGA}{33}{section*.57}%
+\contentsline {subsection}{\numberline {0.6.1}Aritmetika v pevné řádové čárce}{33}{subsection*.58}%
+\contentsline {subsection}{\numberline {0.6.2}Paralelní zpracování více vzorků za takt}{33}{subsection*.59}%
+\contentsline {subsection}{\numberline {0.6.3}Zdroje FPGA Arria V}{33}{subsection*.60}%
+\contentsline {chapter}{Aim of the thesis}{35}{section*.62}%
+\contentsline {chapter}{\numberline {1}Theory}{37}{chapter*.63}%
+\contentsline {chapter}{\numberline {2}Thesis Results}{39}{chapter*.64}%
+\contentsline {section}{\numberline {2.1}Selection of Programming Language}{39}{section*.65}%
+\contentsline {section}{\numberline {2.2}Implementation}{39}{section*.66}%
+\contentsline {subsection}{\numberline {2.2.1}Tests and Evaluation}{39}{subsection*.67}%
+\contentsline {subsubsection}{Integer rutrum orci vestibulum}{39}{section*.68}%
+\contentsline {subsubsection}{Eger rutrum orci westibulum}{40}{section*.69}%
+\contentsline {chapter}{Conclusion}{43}{section*.71}%
+\contentsline {chapter}{Bibliography}{45}{section*.73}%
+\contentsline {chapter}{Symbols and abbreviations}{47}{section*.75}%
+\contentsline {chapter}{List of appendices}{49}{section*.77}%
+\contentsline {chapter}{\numberline {A}Selected Commands of \texttt {thesis} Package }{51}{chapter*.78}%
+\contentsline {section}{\numberline {A.1}Quantities and Units }{51}{section*.79}%
+\contentsline {section}{\numberline {A.2}Symbols }{51}{section*.81}%
+\contentsline {chapter}{\numberline {B}Next Appendix }{53}{chapter*.83}%
+\contentsline {chapter}{\numberline {C}Examples of Listing Computer Codes }{55}{chapter*.84}%
+\contentsline {section}{\numberline {C.1}Package \texttt {listings} }{55}{section*.85}%
+\contentsline {chapter}{\numberline {D}Algorithms }{59}{chapter*.157}%
+\contentsline {chapter}{\numberline {E}Content of the electronic attachment }{61}{chapter*.160}%

@@ -4,13 +4,13 @@
 
 \section{Urychlovač SPS a slow extrakce}
 \subsection{Úvod do urychlovačů částic}
-Urychlovač částic je zařízení, které, pomocí elektromagnetických polí, pohání nabité částice. Takové částice se pak mohou pohybovat rychlostí, která je blízká rychlosti světla. Urychlovače se využívají ve zdravotnictví, průmyslu a výzkumu. Ve zdravotnictví slouží zejména v~onkologii k~cílenému ozařování nádorové tkáně. Ve vědecké sféře se pak v rámci experimentů z oblasti částicové fyziky tyto urychlené částice nechávají narážet do sebe nebo do pevného terče, ať už za účelem zkoumání nových částic, antihmoty, či zkoumání vlastností hmoty při vysokých energiích.
+Urychlovač částic je zařízení, které, pomocí elektromagnetických polí pohání nabité částice. Takové částice se pak mohou pohybovat rychlostí, která je blízká rychlosti světla. Urychlovače se využívají zejména ve zdravotnictví, průmyslu a výzkumu. Ve zdravotnictví slouží zejména v onkologii k cílenému ozařování nádorové tkáně, nebo k výrobě radioizotopů. V rámci průmyslu se používají převážně ve výrobních postupech mikroelektroniky, kde lze vidět například iontové implantace a mikrolitografii. Ve vědecké sféře se pak v rámci experimentů z oblasti částicové fyziky tyto urychlené částice nechávají narážet do sebe nebo do pevného terče, ať už za účelem zkoumání nových částic, antihmoty, či zkoumání vlastností hmoty při vysokých energiích.
 
 Existují dva hlavní typy urychlovačů:
 \begin{enumerate}
 	\item \textbf{Lineární urychlovač (Linac)} -- Částice se pohybují po přímé dráze skrz sérii rezonančních dutin. Vysokofrekvenční elektrické pole je postupně urychluje, zatímco magnetické pole slouží pouze k udržení úzkého profilu paprsku. Výhodou je absence energetických ztrát způsobených změnou směru letu což je významné
-	zejména u~lehkých částic, jako jsou elektrony.
-	\item \textbf{Kruhový urychlovač} -- Částice obíhají v~uzavřené vakuové trubici. Silné dipólové elektromagnety zakřivují jejich dráhu, takže částice mohou stejným urychlovacím úsekem s elektrickým polem projít mnohokrát. To umožňuje dosáhnout extrémních energií na menším prostoru.
+	zejména u lehkých částic, jako jsou elektrony.
+	\item \textbf{Kruhový urychlovač} -- Částice obíhají v uzavřené vakuové trubici. Silné dipólové elektromagnety zakřivují jejich dráhu, takže částice mohou stejným urychlovacím úsekem s elektrickým polem projít mnohokrát. To umožňuje dosáhnout extrémních energií na menším prostoru.
 \end{enumerate}
 
 
@@ -21,7 +21,7 @@ Existují dva hlavní typy urychlovačů:
 Synchrotrony jsou kruhové urychlovače, které urychlují částice v uzavřené křivce. Mohou tedy dosáhnout větší energie urychlených svazků. Části synchrotronu fungují následovně:
 
 \subsubsection{RF dutiny}
-Pro zrychlení částic je potřeba elektrické pole. Aby však částice obíhala po uzavřené kruhové dráze, nelze použít statické elektrické pole, protože by částice po jedné periodě se ocitla na místě se stejným potenciálem a celková práce by byla nulová. Je tedy třeba použít střídavého elektrického pole. Pole kmitá frekvencí:
+Pro zrychlení částic je potřeba elektrické pole. Aby však částice obíhala po uzavřené kruhové dráze, nelze použít statické elektrické pole, protože by se částice po jedné periodě ocitla na místě se stejným potenciálem a celková práce by byla nulová. Je tedy třeba použít střídavého elektrického pole. Pole kmitá frekvencí:
 \begin{equation}
 	f_\text{RF} = h\,f_\text{rev}
 \end{equation}
@@ -30,25 +30,67 @@ Pro zrychlení částic je potřeba elektrické pole. Aby však částice obíha
 \begin{tabular}{l l l}
 	$f_\text{RF}$ & frekvence kmitů elektrického pole v dutinách & $[\text{Hz}]$ \\
 	$f_\text{rev}$ & oběžná frekvence částice & $[\text{Hz}]$ \\
-	$h$ & harmonické číslo () & $[-]$ \\
+	$h$ & harmonické číslo (h) & $[-]$ \\
 \end{tabular}
 
 Harmonické číslo je bezrozměrné celé číslo, které říká, kolikrát pole v dutině zakmitá během jednoho oběhu částice. Zároveň udává, kolik stabilních oblastí je rozmístěno po obvodu, svazek je tedy rozdělen do shluků.
 
-%IDEÁLNĚ SEM OBRÁZEK RF DUTINY
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{pict/SPS_rf_cavity.jpg}
+	\caption{RF cavity removed from SPS to be upgraded during the Long shutdown 2 (LS2).\cite{rf_cavity_pict}} 
+	\label{fig:rf_cavity}
+\end{figure}
 
 
 \subsubsection{Dipóly}
-Dipóly jsou elektromagnety s dvěma magnetickými póly. Jejich působením se ohýbá dráha svazků do uzavřeného kruhu. S rostoucí energií urychlovaných částic musí růst magnetická indukčnost. \cite{Tecker2020} 
+Dipóly jsou elektromagnety se dvěma magnetickými póly, které ohýbají
+dráhu svazku na uzavřenou dráhu kolem prstence. Magnetická síla působí
+kolmo na směr pohybu částice, proto dráhu pouze zakřivuje a~energii
+částice nemění. Urychlování zajišťují výhradně RF dutiny
+\cite[kap.~1]{Tecker2020}.
+
+Poloměr ohybu $\rho$ v~dipólu souvisí s~hybností částice $p$, jejím
+nábojem $q$ a~magnetickou indukcí $B$ vztahem
+\begin{equation}
+	p = qB\rho
+\end{equation}
+\cite{Tecker2020}. Protože je dráha v~synchrotronu pevně
+daná, musí magnetická indukce dipólů růst úměrně s~hybností
+urychlovaných částic. V~SPS roste hybnost protonů pro experimenty
+v~North Area na 400~GeV/$c$ \cite{Velotti}, magnetická indukce dipólů se tedy během cyklu několikanásobně zvýší.
 
 \subsubsection{Kvadrupóly a betatronové kmity}
-Částice ve svazku se polohově nepatrně liší, bez vnějšího působení by se tedy vychýlily a narazily do stěny vakuové trubice. K takzvané fokusaci svazku se používají kvadrupólové magnety. Kvadrupólové magnety na svazek působí podobně jako optické čočky \cite{cern_how_accelerator_works}. Kvadrupól se nechází u urychlovačů ve formě čtyř magnetů. Pole kvadrupólu je na ose nulové a roste lineárně s výchylkou částice, takže na ni působí silou úměrnou výchylce, podobně jako
-pružina \cite{Holzer2018}. Kvadrupól však vždy fokusuje pouze v~jedné rovině a ve druhé svazek rozostřuje. Fokusace v~obou rovinách se
-proto dosahuje střídáním fokusujících a defokusujících
-kvadrupólů~\cite{Holzer2018}. Prstenec SPS je tvořen šesti
-sextanty, z~nichž každý obsahuje 18 takových
-buněk~\cite[kap.~IV.A]{Etisken2023}.
+\label{sec:kvadrupoly}
+Částice ve svazku se polohově nepatrně liší, bez vnějšího působení by se tedy postupně od sebevzdalovaly, až by narazily do stěny vakuové trubice. K takzvané fokusaci svazku se používají kvadrupólové magnety, tedy magnety se čtyřmi póly, které na svazek působí podobně jako optické čočky \cite{cern_how_accelerator_works}. Pole kvadrupólu je na ose nulové a roste lineárně s výchylkou částice, takže na ni působí silou úměrnou výchylce, podobně jako pružina \cite{Holzer2018}. Kvadrupól však vždy fokusuje pouze v jedné rovině a ve druhé svazek rozostřuje. Fokusace v obou rovinách se proto dosahuje střídáním fokusujících a defokusujících kvadrupólů. 
 
+Nejmenší opakující se úsek magnetické struktury tvoří fokusující
+kvadrupól, úsek bez fokusace, defokusující kvadrupól a opět úsek bez
+fokusace. Tento úsek se nazývá FODO buňka \cite{Holzer2018}. V~úsecích
+bez fokusace jsou umístěny dipóly. Prstenec SPS je rozdělen na šest
+shodných úseků, tzv.~sextantů, z~nichž každý obsahuje 18 FODO buněk
+\cite[kap.~IV.A]{Etisken2023}
+
+\begin{figure}[hbtp]
+	\centering
+	\includegraphics[width=0.6\textwidth]{pict/quadrupole_diagram.png}
+	\caption{Dvojice kvadrupólových magnetů s opačnou polaritou. Černé šipky znázorňují siločáry magnetického pole, červené šipky síly působící na	proton. Převzato z \cite{LHCcloser}.}
+	\label{fig:kvadrupoly}
+\end{figure}
+
+Vratná síla kvadrupólů způsobuje, že částice kolem ideální dráhy příčně
+kmitají. Tyto kmity se nazývají betatronové\footnote{Název pochází
+z~betatronu, kruhového urychlovače elektronů, u~kterého byly tyto kmity
+poprvé popsány. Elektrony jsou nositeli záření beta, odtud název urychlovače. Název se ustálil po publikaci článku Kersta a~Serbera v~roce 1941 \cite{Bryant1994}.} a počet betatronových kmitů během jednoho oběhu se nazývá \emph{tune} \cite[kap. 3]{Holzer2018}. Pokud je tune blízko zlomku s~malým jmenovatelem (celé, poloviční nebo třetinové hodnotě), nastane rezonance. Ve stavu rezonance se částice vrací do stejného bodu urychlovače ve stejné fázi kmitu, amplituda kmitů tedy roste.
+	
+Fokusační síla kvadrupólu je nepřímo úměrná hybnosti částice. Částice
+s~vyšší hybností je proto fokusována slaběji a~má nižší tune než
+částice s~nominální hybností. Závislost tune na hybnosti se nazývá
+chromaticita,
+\begin{equation}
+	\xi = \frac{\Delta Q}{\Delta p / p},
+\end{equation}
+a~bez korekce je záporná \cite[ch.~4.2]{Holzer2018}. (V literatuře se také označuje jako $Q'$)
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.8\textwidth]{pict/quadrupole_holzer2018.png}
@@ -56,29 +98,38 @@ buněk~\cite[kap.~IV.A]{Etisken2023}.
 	\label{fig:quadrupole_holzer2018}
 \end{figure}
 
-Vratná síla kvadrupólů způsobuje, že částice kolem ideální dráhy příčně
-kmitají. Tyto kmity se nazývají betatronové a počet betatronových kmitů
-během jednoho oběhu se nazývá tune~\cite[kap.~3]{Holzer2018}. V~SPS je
-nominální horizontální tune $\nu_x = 26{,}66$ a vertikální
-$\nu_y = 26{,}58$~\cite{Velotti}. Tune závisí na síle kvadrupólů, a lze ho
-proto měnit nastavením jejich proudu. Této vlastnosti se využívá při
-pomalé extrakci~\cite{Velotti} (viz kap.~\ref{sec:pomala_extrakce}). Když je hodnota tune blízko racionálního čísla, hrozí rezonance.
 
-%DOPLNIT, DODĚLAT!!!
 \subsubsection{Sextupóly}
-Sextupóly pracují na podobném principu jako kvadrupóly, jsou to ale nelineární magnety. Působící síla na částici zde roste se čtvercem vzdálenosti. Sextupóly korigují chromaticitu a při pomalé extrakci budí rezonanci.\ref{sec:pomala_extrakce} Chromaticiotu se myslí pokles účinosti při vyšší hybnosti částice.\cite[ch. 4.2]{Holzer2018}
+Sextupóly pracují na podobném principu jako kvadrupóly, jsou to ale nelineární magnety. Působící síla na částici zde roste s druhou mocninou výchylky od osy (viz obr. \ref{fig:sextupole_diagram}). Sextupóly se využívají
+ke dvěma účelům: korigují chromaticitu způsobenou kvadrupóly (viz
+kap.~\ref{sec:kvadrupoly}) a~při pomalé extrakci budí rezonanci (viz
+kap.~\ref{sec:pomala_extrakce}).
+
+Sextupóly jsou umístěny v~místech, kde částice s~různou hybností
+procházejí v~různé vzdálenosti od osy. Protože jejich fokusační účinek
+roste s~výchylkou, působí na každou částici jako kvadrupól s~jinou
+silou. Částicím s~vyšší hybností fokusaci přidají, částicím s~nižší
+hybností uberou, a~rozdíly způsobené kvadrupóly tak vyrovnají
+\cite[ch.~4.2]{Holzer2018}.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.5\textwidth]{pict/Magnetic_field_of_an_idealized_sextupole.png}
+	\caption{Magnetic field of an idealized sextupole, transverse to the beam direction By Andre.holzner, CC BY-SA 3.0, via Wikimedia Commons\cite{wiki_sextupole}} 
+	\label{fig:sextupole_diagram}
+\end{figure}
+
 
 
 \subsection{Komplex urychlovačů CERN}
-V rámci mezinárodní organizace CERN je provozováno vícero lineárních a kruhových urychlovačů. V rámci výzkumných experimentů je potřeba zapojit celou kaskádu urychlovačů, kde každý urychlovač urychlí protony na postupně větší a větší energii. Konec této kaskády tvoří Large Hadron Collider (LHC), kde energie částic může dosahovat až $6{,}8\,\text{TeV}$.~\cite{cern_accelerator_complex} 
+V rámci mezinárodní organizace CERN je provozováno vícero lineárních a kruhových urychlovačů. V rámci výzkumných experimentů je potřeba zapojit celou kaskádu urychlovačů, kde každý urychlovač urychlí protony na postupně větší a větší energii. Konec této kaskády tvoří Large Hadron Collider (LHC), kde energie částic může dosahovat až $6{,}8\,\text{TeV}$. \cite{cern_accelerator_complex} 
 
-Mezi nejznámější urychlovače se řadí Proton synchrotron s obvodem $628\,\text{m}$ \cite{gml_prednaska}, Super Proton Synchrotron s obvodem $6{,}9\,\text{km}$ \cite[kap.~IV.A]{Etisken2023} a Large Hadron Collider s obvodem $27\,\text{km}$ \cite{cern_LHC}
+Mezi nejznámější urychlovače se řadí Proton synchrotron s obvodem $628\,\text{m}$ \cite{gml_prednaska}, Super Proton Synchrotron s obvodem $6{,}9\,\text{km}$ \cite[kap. IV.A]{Etisken2023} a Large Hadron Collider s obvodem $27\,\text{km}$ \cite{cern_LHC}
 
 Celý proces začíná ionizací vodíku, při níž vznikají záporné vodíkové ionty
-H$^-$. Lineární urychlovač Linac4 svazek těchto částic urychlí na $160\,\text{MeV}$. Při injekci do Proton Synchrotron Boosteru (PSB) jsou z~iontů odstraněny oba elektrony,
-takže dále pokračují čisté protony. PSB urychlí protony na $2\,\text{GeV}$ a injektuje je do Proton Synchrotronu (PS), ze kterého už protony, urychlené na $25\,\text{GeV}$, následně putují do Super Proton Synchrotronu (SPS), kde dosahují energie až $450\,\text{GeV}$
+H$^-$. Lineární urychlovač Linac4 svazek těchto částic urychlí na $160\,\text{MeV/c}$. Při injekci do Proton Synchrotron Boosteru (PSB) jsou z iontů odstraněny oba elektrony, takže dále pokračují čisté protony. PSB urychlí protony na $2\,\text{GeV/c}$ a injektuje je do Proton Synchrotronu (PS), ze kterého už protony, urychlené až na $26\,\text{GeV/c}$, následně putují do Super Proton Synchrotronu (SPS), kde dosahují energie až $450\,\text{GeV/c}$
 
-Částice se urychlují pro různé experimety, které vyžadují určité parametry pro částice. Proto ne vždy je potřeba urychlovat částice až na úroveň LHC, často tedy jsou částice, nebo svazky částic odváděny už dříve. podobněji je to znázorněno na obr.~\ref{fig:cern_komplex_schema}.
+Částice se urychlují pro různé experimety, které vyžadují určité parametry pro částice. Proto ne vždy je potřeba urychlovat částice až na úroveň LHC, často tedy jsou částice, nebo svazky částic, odváděny už dříve. Podobněji je to znázorněno na obr. \ref{fig:cern_komplex_schema}.
 
 \begin{figure}[htbp]
 	\centering
@@ -88,97 +139,68 @@ takže dále pokračují čisté protony. PSB urychlí protony na $2\,\text{GeV}
 \end{figure}
 
 \subsection{Super Proton Synchrotron}
-Super Proton Synchrotron je druhý největší kruhový urychlovač v CERN o obvodu 6911,5~m \cite[kap.~IV.A]{Etisken2023}. Protony v něm obíhají s energií až $450 \,\text{GeV}$ a frekvencí $f_{rev} = 43{,}38 \,\text{kHz}$ \cite{DAQ_Belohrad}.
+Super Proton Synchrotron je druhý největší kruhový urychlovač v CERN o obvodu 6911,5 m \cite[kap. IV.A]{Etisken2023}. Protony v něm obíhají s energií až $450 \,\text{GeV}$ a frekvencí $f_{rev} = 43{,}38 \,\text{kHz}$ \cite{DAQ_Belohrad}.
 
-SPS je posledním urychlovačem v řetězci injektorů LHC, ale jeho hlavními uživateli jsou experimenty s pevným terčem v oblasti North Area \cite{Velotti} viz. \ref{fig:cern_komplex_schema} (viz obr.~\ref{fig:cern_komplex_schema}). Pro LHC jsou
-protony urychlovány na $450\,\text{GeV}$, pro experimenty v~North Area na
-$400\,\text{GeV}$~\cite{Velotti}.
+SPS je posledním urychlovačem v řetězci injektorů LHC, ale jeho hlavními uživateli jsou experimenty s pevným terčem v oblasti North Area \cite{Velotti} viz. \ref{fig:cern_komplex_schema} (viz obr. \ref{fig:cern_komplex_schema}). Pro LHC jsou
+protony urychlovány na $450\,\text{GeV}$, pro experimenty v North Area na
+$400\,\text{GeV}$ \cite{Velotti}.
 
 \subsection{Pomalá rezonanční extrakce}
 \label{sec:pomala_extrakce}
 
-Svazek lze z kruhového urychlovače vyvést dvěma způsoby. Při rychlé extrakci
-vychýlí rychlý magnet celý svazek během jediného oběhu. Takto se
-plní (injektuje) například LHC. Experimenty s pevným terčem však vyžadují, aby byly
-protony na terč dodávány co nejrovnoměrněji, tedy s~co nejvyšším tzv.
-\emph{duty factorem} (viz kap.~\ref{sec:spill}). To vede k~nutnosti pomalé
-extrakce, při níž se svazek vyvádí postupně po dobu několika
-sekund~\cite{Velotti}.
+Svazek lze z kruhového urychlovače vyvést dvěma způsoby. Při rychlé extrakci vychýlí rychlý magnet celý svazek během jediného oběhu. Takto se plní (injektuje) například LHC. Experimenty s pevným terčem však vyžadují, aby byly protony na terč dodávány co nejrovnoměrněji, tedy s co nejvyšším tzv. \emph{duty factorem} (viz kap. \ref{sec:spill}). To vede k nutnosti pomalé extrakce, při níž se svazek vyvádí postupně po dobu několika
+sekund \cite{Velotti}.
 
-Pro pomalou extrakci se v~SPS využívá třetinová rezonance (\emph{third-integer	resonance}), kterou budí extrakční sextupólové magnety~\cite{Velotti}. Síla
-sextupólu roste s~kvadrátem výchylky částice~\cite[kap.~4.2]{Holzer2018}, takže
-při každém průletu částici mírně vychýlí. Horizontální tune svazku se nastaví
-těsně vedle hodnoty $80/3$, nominálně na $\nu_x = 26{,}66$~\cite{Velotti}.
-Částice se pak v~sextupólech objevuje po každých třech obězích přibližně ve
-stejné fázi svého betatronového kmitu, jejich působení se proto nevyruší, ale
-sčítá, a amplituda kmitů roste.
+Pro pomalou extrakci se v SPS využívá třetinová rezonance (\emph{third-integer resonance}), kterou budí extrakční sextupólové magnety \cite{Velotti}. Síla sextupólu roste s kvadrátem výchylky částice \cite[kap. 4.2]{Holzer2018}, takže při každém průletu částici mírně vychýlí. Horizontální tune svazku se nastaví těsném okolí hodnoty $80/3$, neboli na $\nu_x = 26{,}66$ a vertikální $\nu_y = 26{,}58$ \cite{Velotti}. Částice se pak v sextupólech objevuje po každých třech obězích přibližně ve stejné fázi svého betatronového kmitu. Jejich působení se proto nevyruší, ale sčítá, a amplituda kmitů roste.
 
-% 3) KDO uteče a KAM (tvůj aktivní ¶2 + počet protonů z ř. 82–83)
-Protože síla sextupólů roste s~výchylkou, rezonance ovlivňuje především
-částice s~velkou amplitudou kmitů. Ve fázovém prostoru, tedy v~rovině tvořené
-polohou a úhlem částice, tak vznikne stabilní oblast trojúhelníkového tvaru
-ohraničená tzv. separatrix. Částice uvnitř této oblasti zůstávají na stabilních
-trajektoriích. Částicím vně oblasti amplituda s~každými třemi oběhy roste, až
-dosáhnou elektrostatického septa ZS, které je odkloní do extrakčního kanálu
-a dále do přenosové linky TT20~\cite{Velotti}. Tímto způsobem lze vyvést až
-$4\cdot10^{13}$ protonů za jeden spill~\cite{Velotti}.
+Protože síla sextupólů roste s výchylkou, rezonance ovlivňuje především částice s velkou amplitudou kmitů. Ve fázovém prostoru, tedy v rovině tvořené polohou a úhlem částice, tak vznikne stabilní oblast ohraničená hranicí nazývanou separatrix. Částice uvnitř této oblasti zůstávají na stabilních trajektoriích. Částicím vně oblasti amplituda s každými třemi oběhy roste, až dosáhnou elektrostatického septa, což je rovina tenkých uzemněných drátků za separatrix, za kterou se dále nachází elektroda na vysokém napětí. Částice, které překročí hranici drátků jsou odkloněny elektrickým polem do extrakčního kanálu a dále do přenosové linky TT20 (transfer tunnel) \cite{Velotti}, viz \ref{fig:separatrix_diagram} Tímto způsobem lze vyvést až $4\cdot10^{13}$ protonů za jeden spill \cite{Velotti}.
 
-% (volitelně) obrázek fázového prostoru u septa
-% \begin{figure}[htbp]
-	%   \centering
-	%   \includegraphics[width=0.6\textwidth]{pict/velotti_fig5.png}
-	%   \caption{Horizontální fázový prostor na vstupu elektrostatického septa ZS
-		%            při pomalé extrakci. Převzato z~\cite[obr.~5]{Velotti},
-		%            licence CC BY 3.0.}
-	%   \label{fig:velotti_faze}
-	% \end{figure}
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.5\textwidth]{pict/separatrix_diagram.png}
+	\caption{Horizontální fázový prostor v~místě elektrostatického septa.
+		Šedé křivky jsou stabilní trajektorie uvnitř separatrix (červeně
+		čárkovaně). Modré body ukazují částici, která separatrix překročí,
+		její amplituda roste a~přeskočí stěnu septa (černě). Plné body
+		odpovídají každému třetímu oběhu. Výřez z~\cite[fig.~1]{Niedermayer2024}.}
+	\label{fig:separatrix_diagram}
+\end{figure}
 
-% 4) PROČ to trvá sekundy (tvůj aktivní ¶3)
-Velikost stabilní oblasti závisí na tom, jak blízko je tune rezonanci. Během
-extrakce se síla kvadrupólů plynule mění, stabilní oblast se zmenšuje a částice
-z~ní postupně vystupují~\cite{Velotti}. Díky chromaticitě $\xi_x = -1$ má
-každá částice tune závislý na své hybnosti, a rezonance se tak dosahuje
-postupně pro částice s~různou hybností~\cite{Velotti}. Svazek je tím vyváděn
+Velikost stabilní oblasti závisí na tom, jak blízko je tune rezonanci. Tune závisí na síle kvadrupólů, a lze ho proto měnit nastavením jejich proudu. Během extrakce se síla kvadrupólů plynule mění, stabilní oblast se zmenšuje a částice z ní postupně vystupují \cite{Velotti}. Každá částice má tune závislý na své hybnosti, a rezonance se tak dosahuje postupně pro částice s různou hybností \cite{Velotti}. Svazek je tím vyváděn
 rovnoměrně po dobu několika sekund.
 
-% 5) CO se děje se shluky (z tvých ř. 69–74, zkráceno)
-Aby měl svazek pro tento proces dostatečně široké rozložení hybností,
-provádí se před extrakcí tzv. RF gymnastika, která rozložení hybností
-rozšíří. Poté se napětí všech urychlovacích dutin nastaví na nulu a svazek
-se rozplyne do spojitého proudu (debunchování). Tím se omezí modulace
-vyvedeného svazku na frekvenci urychlovacího pole $200\,\text{MHz}$~\cite{Velotti}.
+Aby měl svazek pro tento proces dostatečně široké rozložení hybností, provádí se před extrakcí tzv. RF gymnastika, která rozložení hybností rozšíří. Poté se napětí všech urychlovacích dutin nastaví na nulu a svazek se rozplyne do spojitého proudu (debunchování). Tím se omezí modulace vyvedeného svazku na frekvenci urychlovacího pole $200\,\text{MHz}$ \cite{Velotti}. 
 
-% 6) CO z toho plyne pro měření (tvůj aktivní ¶4)
-Rychlost extrakce je tedy velmi citlivá na přesnou hodnotu tune. Jakékoli
-zvlnění proudu v~kvadrupólových magnetech se proto projeví jako modulace
-intenzity vyvedeného svazku (viz kap.~\ref{sec:spill}).
+Rychlost extrakce je tedy velmi citlivá na přesnou hodnotu tune. Jakékoli zvlnění proudu v kvadrupólových magnetech se proto projeví jako modulace intenzity vyvedeného svazku (viz kap.\ref{sec:spill}).
 
 \subsection{Spill a frekvence zájmu}
 \label{sec:spill}
-%Spill je souvislý tok protonů vyvedených z~SPS během jedné pomalé
-%extrakce. V~současném provozu trvá $4{,}8\,\text{s}$
+
+%popsat detailně duty factor
+%Spill je souvislý tok protonů vyvedených z SPS během jedné pomalé
+%extrakce. V současném provozu trvá $4{,}8\,\text{s}$
 %\cite{DAQ_Belohrad, TODO_Benitez2023}, což při oběžné frekvenci
 %$43{,}38\,\text{kHz}$ odpovídá přibližně $2\cdot10^5$ oběhům. Specifikace
-%počítá s~tím, že délka spillu nepřesáhne $10\,\text{s}$~\cite{DAQ_Belohrad}
+%počítá s tím, že délka spillu nepřesáhne $10\,\text{s}$ \cite{DAQ_Belohrad}
 %a pro budoucí experimenty může být kratší, až $1\,\text{s}$
 %\cite{TODO_Benitez2023}.
 %
 %Ideální spill má konstantní okamžitou intenzitu. Jak vyplývá
-%z~kap.~\ref{sec:pomala_extrakce}, rychlost extrakce je však velmi citlivá na
-%přesnou hodnotu tune. Tune závisí na proudu v~kvadrupólových magnetech, takže
-%i~malé zvlnění jejich napájecích zdrojů se projeví jako výrazná modulace
+%z kap. \ref{sec:pomala_extrakce}, rychlost extrakce je však velmi citlivá na
+%přesnou hodnotu tune. Tune závisí na proudu v kvadrupólových magnetech, takže
+%i malé zvlnění jejich napájecích zdrojů se projeví jako výrazná modulace
 %intenzity spillu. Monitory spillu na SPS proto běžně zaznamenávají složky
-%$50\,\text{Hz}$ a $100\,\text{Hz}$ pocházející z~napájení
-%magnetů~\cite{TODO_Benitez2023}.
+%$50\,\text{Hz}$ a $100\,\text{Hz}$ pocházející z napájení
+%magnetů \cite{TODO_Benitez2023}.
 %
-%Kvalitu spillu z~pohledu experimentů vyjadřuje duty factor
+%Kvalitu spillu z pohledu experimentů vyjadřuje duty factor
 %\begin{equation}
 %	F = \frac{\langle I \rangle^2}{\langle I^2 \rangle},
 %	\label{eq:duty_factor}
 %\end{equation}
 %kde $I$ je okamžitá intenzita a $\langle\cdot\rangle$ značí střední hodnotu
-%přes dobu spillu~\cite{TODO_experimenters_handbook}. Pro konstantní
-%intenzitu je $F = 1$. Uvažujme spill se sinusovou modulací o~hloubce $m$,
+%přes dobu spillu \cite{TODO_experimenters_handbook}. Pro konstantní
+%intenzitu je $F = 1$. Uvažujme spill se sinusovou modulací o hloubce $m$,
 %tedy $I(t) = I_0(1 + m\sin\omega t)$. Střední hodnota sinu je nulová
 %a střední hodnota $\sin^2$ je $1/2$, odkud plyne
 %\begin{equation}
@@ -186,11 +208,11 @@ intenzity vyvedeného svazku (viz kap.~\ref{sec:spill}).
 %	\label{eq:duty_factor_sin}
 %\end{equation}
 %Každá spektrální složka spillu tedy duty factor snižuje. Znalost spektra
-%spillu a jeho vývoje v~čase je proto pro optimalizaci extrakce
-%klíčová~\cite{TODO_zadani}.
+%spillu a jeho vývoje v čase je proto pro optimalizaci extrakce
+%klíčová \cite{TODO_zadani}.
 %
-%Frekvence, které jsou ve spektru spillu z~provozního hlediska podstatné,
-%shrnuje tab.~\ref{tab:frekvence_zajmu}.
+%Frekvence, které jsou ve spektru spillu z provozního hlediska podstatné,
+%shrnuje tab. \ref{tab:frekvence_zajmu}.
 %
 %\begin{table}[htbp]
 %	\centering
@@ -203,7 +225,7 @@ intenzity vyvedeného svazku (viz kap.~\ref{sec:spill}).
 %		\hline
 %		Napájecí zdroje magnetů & 10\,Hz -- 10\,kHz & zvlnění proudu magnetů \\
 %		Oběžná frekvence SPS & 43,38\,kHz, 86\,kHz & nerovnoměrné zaplnění prstence \\
-%		Oběžná frekvence PS & 477\,kHz & časová struktura z~injektoru \\
+%		Oběžná frekvence PS & 477\,kHz & časová struktura z injektoru \\
 %		RF systém SPS & 200\,MHz & nedokonalé debunchování \\
 %		Harmonický RF systém & 800\,MHz & podélná stabilizace svazku \\
 %		\hline
@@ -212,22 +234,22 @@ intenzity vyvedeného svazku (viz kap.~\ref{sec:spill}).
 %
 %Složky od napájecích zdrojů vznikají mechanismem popsaným výše. Oběžná
 %frekvence SPS a její druhá harmonická jsou důsledkem nerovnoměrného zaplnění
-%prstence. Svazek tvoří dvě injekce o~délce $10{,}5\,\mu\text{s}$, za každou
-%z~nich následuje mezera $1{,}05\,\mu\text{s}$ potřebná pro náběh kickeru
-%odklápěče svazku~\cite{TODO_Benitez2023}. Součet
+%prstence. Svazek tvoří dvě injekce o délce $10{,}5\,\mu\text{s}$, za každou
+%z nich následuje mezera $1{,}05\,\mu\text{s}$ potřebná pro náběh kickeru
+%odklápěče svazku \cite{TODO_Benitez2023}. Součet
 %$2\times(10{,}5 + 1{,}05)\,\mu\text{s} = 23{,}1\,\mu\text{s}$ odpovídá době
-%oběhu, takže se v~intenzitě spillu opakují dvě mezery za oběh. Složka
-%$477\,\text{kHz}$ je pozůstatkem časové struktury svazku z~injektoru
-%PS~\cite{TODO_Benitez2023}. Obvod PS je jedenáctinou obvodu SPS, a proto
+%oběhu, takže se v intenzitě spillu opakují dvě mezery za oběh. Složka
+%$477\,\text{kHz}$ je pozůstatkem časové struktury svazku z injektoru
+%PS \cite{TODO_Benitez2023}. Obvod PS je jedenáctinou obvodu SPS, a proto
 %$477\,\text{kHz} \approx 11 f_\text{rev}$.
 %
 %Složka $200\,\text{MHz}$ odpovídá frekvenci hlavního urychlovacího RF systému
-%SPS~\cite{TODO_Hagmann2019}. Pokud debunchování svazku před extrakcí není
-%dokonalé, zůstane ve spillu struktura s~periodou $5\,\text{ns}$ a ve spektru
-%se objeví čára na této frekvenci~\cite{Velotti, DAQ_Belohrad}. SPS je dále
-%vybaven RF systémem $800\,\text{MHz}$, který slouží k~podélné stabilizaci
-%svazku, konkrétně k~Landauovu tlumení~\cite{TODO_Hagmann2019} a podélnému
-%rozmítání svazku~\cite{TODO_Benitez2023}.
+%SPS \cite{TODO_Hagmann2019}. Pokud debunchování svazku před extrakcí není
+%dokonalé, zůstane ve spillu struktura s periodou $5\,\text{ns}$ a ve spektru
+%se objeví čára na této frekvenci \cite{Velotti, DAQ_Belohrad}. SPS je dále
+%vybaven RF systémem $800\,\text{MHz}$, který slouží k podélné stabilizaci
+%svazku, konkrétně k Landauovu tlumení \cite{TODO_Hagmann2019} a podélnému
+%rozmítání svazku \cite{TODO_Benitez2023}.
 %
 %Frekvence zájmu tedy pokrývají rozsah od jednotek hertzů po stovky
 %megahertzů, tedy přes osm řádů. To klade značné nároky na měřicí systém,
@@ -239,20 +261,19 @@ intenzity vyvedeného svazku (viz kap.~\ref{sec:spill}).
 
 \subsection{monitory spill na SPS}
 \subsection{Optické přechodové záření}
-OTR - záblesk viditelného světla, který vznikne ve chvíli, kdy rychlá nabitá částice překročí hranici dvou prostředí s různými vlastnostmi. V praxi urychlovačů k tomu dochází typicky tehdy, když částice letící vakuem narazí na tenkou kovovou fólii.
-
-Kde se toto záření bere:
-Jak se letící proton blíží ke kovovému povrchu, jeho elektrické pole v kovu indukuje svůj zrcadlový obraz s opačným nábojem (zrcadlový náboj). Vzniká tak pomyslný elektrický dipól, jehož pole se s přibližováním extrémně rychle mění. V okamžiku, kdy proton fyzicky protne povrch fólie, se toto pole náhle zhroutí a přeskupí. Právě tato prudká skoková změna elektromagnetického pole se uvolní do prostoru jako vyzářená energie – a pokud částice letí dostatečně rychle, velká část této energie má vlnovou délku viditelného světla.
+OTR (Optical Transition Radiation) je puls elektromagnetického záření, který vznikne ve chvíli, kdy rychlá nabitá částice překročí hranici dvou prostředí s různými dielektrickými vlastnostmi. V praxi urychlovačů k tomu dochází typicky tehdy, když částice letící vakuem proletí tenkou kovovou fólií \cite{OTR_sedlacek}. Když se letící proton blíží ke kovovému povrchu, jeho elektrické pole v kovu indukuje svůj zrcadlový obraz s opačným nábojem. Vzniká tak pomyslný elektrický dipól, jehož pole se s přibližováním extrémně rychle mění. V okamžiku, kdy proton fyzicky protne povrch fólie, se toto pole náhle zhroutí a přeskupí. Právě tato prudká skoková změna elektromagnetického pole se uvolní do prostoru jako vyzářená energie – a pokud částice letí dostatečně rychle, velká část této energie má vlnovou délku viditelného světla.
 
 Průchod tenkou diagnostickou fólií svazek částic nevyhnutelně mírně rozptýlí a zhorší jeho kvalitu. Dějí se při tom tři hlavní fyzikální jevy:
+\begin{itemize}
+	\item \textbf{Coulombův rozptyl (rozostření svazku):} Toto je nejvýraznější efekt. Kladně nabité částice (např. protony) prolétají kolem kladně nabitých jader atomů kovu ve fólii. Elektromagnetické síly je navzájem odpuzují, čímž se dráha letících protonů nepatrně odchýlí. Svazek se tak po průletu mírně „rozšíří“ do stran a ztratí svou původní dokonalou ostrost (zvětší se jeho divergence) \cite{PDG2024}.
+	
+	\item \textbf{Ionizační ztráty (zpomalení a zahřívání):} Částice cestou narážejí do elektronů v atomech fólie a vyrážejí je ven. Předají jim tím zlomek své kinetické energie, čímž se prolétající částice nepatrně zpomalí a samotná fólie se zahřeje. Při extrémních energiích urychlovače SPS je ale tento úbytek rychlosti pro experimenty obvykle zanedbatelný \cite{PDG2024}.
+	
+	\item \textbf{Jaderné srážky (ztráta částic):} Zcela nepatrné procento částic se trefí čelně přímo do jádra atomu ve fólii. Tyto částice se srážkou roztříští, vytvoří sekundární záření a pro primární svazek jsou nenávratně ztraceny \cite{PDG2024}.
+	
+\end{itemize}
 
-Coulombův rozptyl (Rozostření svazku): Toto je nejvýraznější efekt. Kladně nabité částice (např. protony) prolétají kolem kladně nabitých jader atomů kovu ve fólii. Elektromagnetické síly je navzájem odpuzují, čímž se dráha letících protonů nepatrně odchýlí. Svazek se tak po průletu mírně „rozšíří“ do stran a ztratí svou původní dokonalou ostrost (zvětší se jeho divergence).
-
-Ionizační ztráty (Zpomalení a zahřívání): Částice cestou narážejí do elektronů v atomech fólie a vyrážejí je ven. Předají jim tím zlomek své kinetické energie, čímž se prolétající částice nepatrně zpomalí a samotná fólie se zahřeje. Při extrémních energiích urychlovače SPS je ale tento úbytek rychlosti pro experimenty obvykle zanedbatelný.
-
-Jaderné srážky (Ztráta částic): Zcela nepatrné procento částic se trefí čelně přímo do jádra atomu ve fólii. Tyto částice se srážkou roztříští, vytvoří sekundární záření a pro primární svazek jsou nenávratně ztraceny.
-
-Právě proto se OTR fólie vyrábějí z co nejlehčích kovů (často titan nebo hliník) a jsou extrémně tenké, typicky jen jednotky mikrometrů. V případě vyváděného svazku (spill) projdou částice touto fólií pouze jednou na své konečné cestě k experimentu. Zmíněné drobné znehodnocení svazku je tak pro fyziky naprosto přijatelnou daní za to, že získají jeho přesný časový a prostorový profil.
+Právě proto se OTR fólie vyrábějí z co nejlehčích kovů (často titan nebo hliník) a jsou extrémně tenké, typicky jen jednotky mikrometrů. \cite{DAQ_Belohrad} V případě vyváděného svazku (spill) projdou částice touto fólií pouze jednou na své konečné cestě k experimentu. Zmíněné drobné znehodnocení svazku je tak pro fyziky naprosto přijatelné, protože získají jeho přesný časový a prostorový profil.
 
 
 
@@ -286,7 +307,7 @@ Právě proto se OTR fólie vyrábějí z co nejlehčích kovů (často titan ne
 
 \subsection{Filtrace a decimace}
 \subsubsection{FIR filtry}
-FIR filtr je filtr, který má konečnou odezvu na jednotkový impulz, budu používat digitální, takže jde o počet koeficietů ($h[n] = b_0 + b_1z^{-1} + b_2z^{-2} +x\dots$), kde počet koeficientů, kterým se říká taps a jejich počet přímo odpovídá, kolik kroků bude trvat odezva na jenotkový impulz.
+Finite Impulse Response (FIR) filtr je filtr, který má konečnou odezvu na jednotkový impuls. V rámci práce se bude jednat o digitální FIR filtr, takže jde o počet koeficietů ($h[n] = b_0 + b_1z^{-1} + b_2z^{-2} +\dots$), kterým se říká taps a jejich počet přímo odpovídá, kolik kroků bude trvat odezva na jednotkový impulz.
 
 \begin{equation}
 	h[n] = \sum_{i=0}^{N} b_i \cdot \delta[n-i] = 

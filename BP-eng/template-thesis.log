@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.27)  19 NOV 2026 21:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.27)  3 DEC 2026 18:49
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -982,9 +982,13 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 ex.def
 File: l3backend-pdftex.def 2026-08-10 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count351
-) (template-thesis.aux (text/introduction.aux) (text/objectives.aux)
-(text/solution.aux) (text/results.aux) (text/conclusion.aux)
-(text/bibliography.aux) (text/abbreviation.aux) (text/appendix.aux))
+) (template-thesis.aux (text/introduction.aux
+
+LaTeX Warning: Label `fig:quadrupole_holzer2018' multiply defined.
+
+) (text/objectives.aux) (text/solution.aux) (text/results.aux)
+(text/conclusion.aux) (text/bibliography.aux) (text/abbreviation.aux)
+(text/appendix.aux))
 \openout1 = `template-thesis.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 127.
@@ -1297,152 +1301,176 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
 
 {C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}
 {C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}]
-<pict/quadrupole_holzer2018.png, id=443, 377.41pt x 235.88126pt>
+<pict/SPS_rf_cavity.jpg, id=462, 77.58118pt x 50.93991pt>
+File: pict/SPS_rf_cavity.jpg Graphic file (type jpg)
+<use pict/SPS_rf_cavity.jpg>
+Package pdftex.def Info: pict/SPS_rf_cavity.jpg  used on input line 40.
+(pdftex.def)             Requested size: 341.43439pt x 224.23962pt.
+ [24 <./pict/SPS_rf_cavity.jpg>]
+<pict/quadrupole_diagram.png, id=480, 214.76462pt x 188.8565pt>
+File: pict/quadrupole_diagram.png Graphic file (type png)
+<use pict/quadrupole_diagram.png>
+Package pdftex.def Info: pict/quadrupole_diagram.png  used on input line 75.
+(pdftex.def)             Requested size: 256.07742pt x 225.20021pt.
+ [25 <./pict/quadrupole_diagram.png>]
+<pict/quadrupole_holzer2018.png, id=501, 377.41pt x 235.88126pt>
 File: pict/quadrupole_holzer2018.png Graphic file (type png)
 <use pict/quadrupole_holzer2018.png>
-Package pdftex.def Info: pict/quadrupole_holzer2018.png  used on input line 54.
+Package pdftex.def Info: pict/quadrupole_holzer2018.png  used on input line 97.
 
 (pdftex.def)             Requested size: 341.43439pt x 213.39613pt.
- [24 <./pict/quadrupole_holzer2018.png>]
-<pict/cern_accelerator_complex.png, id=467, 5591.7708pt x 4552.5282pt>
+
+
+LaTeX Warning: Reference `fig:sextupol' on page 26 undefined on input line 104.
+
+
+
+LaTeX Warning: Reference `sec:kvadrupoly' on page 26 undefined on input line 10
+6.
+
+<pict/Magnetic_field_of_an_idealized_sextupole.png, id=505, 433.62pt x 433.62pt
+>
+File: pict/Magnetic_field_of_an_idealized_sextupole.png Graphic file (type png)
+
+<use pict/Magnetic_field_of_an_idealized_sextupole.png>
+Package pdftex.def Info: pict/Magnetic_field_of_an_idealized_sextupole.png  use
+d on input line 118.
+(pdftex.def)             Requested size: 213.39568pt x 213.39536pt.
+[26 <./pict/quadrupole_holzer2018.png>]
+<pict/cern_accelerator_complex.png, id=522, 5591.7708pt x 4552.5282pt>
 File: pict/cern_accelerator_complex.png Graphic file (type png)
 <use pict/cern_accelerator_complex.png>
 Package pdftex.def Info: pict/cern_accelerator_complex.png  used on input line 
-85.
+137.
 (pdftex.def)             Requested size: 426.79137pt x 347.46841pt.
- [25] [26 <./pict/cern_accelerator_complex.png (PNG copy)>]
-Overfull \hbox (16.64876pt too wide) in paragraph at lines 108--115
-\T1/lmr/m/it/12 nance\T1/lmr/m/n/12 ), kterou budí ex-trak£ní sex-tupólové mag-
-nety [[]]. Síla sex-tupólu roste s kvadrátem
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [27 <./pict/Magnetic_field_of_an_idealized_sextupole.png>] [28 <./pict/cern_ac
+celerator_complex.png (PNG copy)>]
+<pict/separatrix_diagram.png, id=550, 258.9675pt x 256.70906pt>
+File: pict/separatrix_diagram.png Graphic file (type png)
+<use pict/separatrix_diagram.png>
+Package pdftex.def Info: pict/separatrix_diagram.png  used on input line 161.
+(pdftex.def)             Requested size: 213.39568pt x 211.54471pt.
+ [29]
+Overfull \hbox (7.36513pt too wide) in paragraph at lines 265--266
+\T1/lmr/m/n/12 OTR (Op-ti-cal Tran-si-tion Ra-di-a-tion) je puls elek-tro-mag-n
+et-ick-ého zá°ení, který vznikne
  []
 
-[27] [28]) [29{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/
-lm-mathex.enc}] [30]
+[30 <./pict/separatrix_diagram.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [31])
+[32{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.e
+nc}] [33]
 \openout2 = `text/objectives.aux'.
 
- (text/objectives.tex) [31
+ (text/objectives.tex [34
 
 
 
 
-]
+]) [35]
 \openout2 = `text/solution.aux'.
 
- (text/solution.tex [32
+ (text/solution.tex [36
 
 
 
 
-])
-[33]
+]) [37]
 \openout2 = `text/results.aux'.
 
- (text/results.tex [34
+
+(text/results.tex [38
 
 
 
 
 ]
 
-LaTeX Warning: Citation `sr72/2017' on page 35 undefined on input line 6.
+LaTeX Warning: Citation `sr72/2017' on page 39 undefined on input line 6.
 
 
-LaTeX Warning: Citation `sr72/2017' on page 35 undefined on input line 12.
+LaTeX Warning: Citation `sr72/2017' on page 39 undefined on input line 12.
 
 
-LaTeX Warning: Citation `pravidla' on page 35 undefined on input line 12.
+LaTeX Warning: Citation `pravidla' on page 39 undefined on input line 12.
 
-[35]
+[39]
 
-LaTeX Warning: Citation `Walter1999' on page 36 undefined on input line 19.
+LaTeX Warning: Citation `Walter1999' on page 40 undefined on input line 19.
 
 
-LaTeX Warning: Citation `Svacina1999IEEE' on page 36 undefined on input line 19
+LaTeX Warning: Citation `Svacina1999IEEE' on page 40 undefined on input line 19
 .
 
 
-LaTeX Warning: Citation `RajmicSysel2002' on page 36 undefined on input line 19
+LaTeX Warning: Citation `RajmicSysel2002' on page 40 undefined on input line 19
 .
 
 
-LaTeX Warning: Citation `CSN_ISO_690-2022' on page 36 undefined on input line 2
+LaTeX Warning: Citation `CSN_ISO_690-2022' on page 40 undefined on input line 2
 2.
 
 
-LaTeX Warning: Citation `CSN_ISO_7144-1997' on page 36 undefined on input line 
+LaTeX Warning: Citation `CSN_ISO_7144-1997' on page 40 undefined on input line 
 22.
 
 
-LaTeX Warning: Citation `CSN_ISO_31-11' on page 36 undefined on input line 22.
+LaTeX Warning: Citation `CSN_ISO_31-11' on page 40 undefined on input line 22.
 
 
-LaTeX Warning: Citation `Farkasova23:CSNISO6902022komentar' on page 36 undefine
+LaTeX Warning: Citation `Farkasova23:CSNISO6902022komentar' on page 40 undefine
 d on input line 24.
 
-[36]) [37]
+[40]) [41]
 \openout2 = `text/conclusion.aux'.
 
- (text/conclusion.tex [38
+ (text/conclusion.tex [42
 
 
 
 
-]) [39]
+]) [43]
 \openout2 = `text/bibliography.aux'.
 
  (text/bibliography.tex
-(template-thesis.bbl [40
+(template-thesis.bbl [44
 
 
 
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 14--19
+Underfull \hbox (badness 7291) in paragraph at lines 38--43
 []\T1/lmr/m/n/12 F. Tecker.  Lon-gi-tu-di-nal beam dy-nam-ics in cir-cu-lar ac-
 cel-er-a-tors.
  []
 
 
-Underfull \hbox (badness 3049) in paragraph at lines 14--19
-\T1/lmr/m/n/12 arXiv:2011.02932 [physics.acc-ph], 2020.  P°ed-ná²ka CERN Ac-cel
--er-a-tor
- []
-
-
-Underfull \hbox (badness 1661) in paragraph at lines 44--48
-[]\T1/lmr/m/n/12 Accelerators.  [on-line], 11 2026.  URL: []$\T1/lmtt/m/n/12 <[
-]https : / / home . cern / science /
- []
-
-
-Underfull \hbox (badness 1082) in paragraph at lines 50--54
-[]\T1/lmr/m/n/12 Accelerators.  [on-line], 11 2026.  URL: []$\T1/lmtt/m/n/12 <[
-]https : / / www . gml . cz / uploads /
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 50--54
+Underfull \hbox (badness 10000) in paragraph at lines 76--80
 \T1/lmtt/m/n/12 2026-[]11-[]10 % 20-[] % 20Prezentace % 20CERN % 20Jiri % 20Jal
 uvka % 2C % 20Tomas %
  []
 
 
-Underfull \hbox (badness 1661) in paragraph at lines 56--60
+Underfull \hbox (badness 1107) in paragraph at lines 82--86
 []\T1/lmr/m/n/12 Accelerators.  [on-line], 11 2026.  URL: []$\T1/lmtt/m/n/12 <[
 ]https : / / home . cern / science /
  []
 
-)) [41]
+[45])) [46]
 \openout2 = `text/abbreviation.aux'.
 
- (text/abbreviation.tex [42
+ (text/abbreviation.tex) [47
 
 
 
 
-]) [43
 
-] [44
+] [48
 
 
 
@@ -1450,11 +1478,11 @@ Underfull \hbox (badness 1661) in paragraph at lines 56--60
 \tf@toa=\write9
 \openout9 = `template-thesis.toa'.
 
- [45]
+ [49]
 \openout2 = `text/appendix.aux'.
 
 
-(text/appendix.tex [46
+(text/appendix.tex [50
 
 
 ]
@@ -1462,9 +1490,9 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <20.74> not available
 (Font)              Font shape `T1/lmtt/b/n' tried instead on input line 1.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 9.
- [47] [48
+ [51] [52
 
-] [49] [50
+] [53] [54
 
 ]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <17.28> not available
@@ -1507,7 +1535,7 @@ although it is yet undefined on input line 95.
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
 nput line 99.
  (text/abbreviation.tex) (text/abbreviation.tex)
-[51]
+[55]
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
@@ -1516,14 +1544,14 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <10.95> not available
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [52
+ [56
 
 ]
-[53] [54
+[57] [58
 
-] [55] [56
+] [59] [60
 
-]) [57]
+]) [61]
 \c@page@count=\count359
  (template-thesis.aux (text/introduction.aux)
 (text/objectives.aux) (text/solution.aux) (text/results.aux)
@@ -1537,47 +1565,176 @@ L3 programming layer <2026-08-10>
 
 LaTeX Warning: There were undefined references.
 
-Package rerunfilecheck Info: File `template-thesis.out' has not changed.
-(rerunfilecheck)             Checksum: D5A2D70A58F605E6120D6D05939A0863;9070.
+
+LaTeX Warning: There were multiply-defined labels.
+
+
+Package rerunfilecheck Warning: File `template-thesis.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `template-thesis.out':
+(rerunfilecheck)             Before: 693808B71832920886B50EE39E99B4EC;9070
+(rerunfilecheck)             After:  F63D0E517BF93D10467880585E07B488;9070.
  )
 (\end occurred when \ifx on line 18 was incomplete) 
 Here is how much of TeX's memory you used:
- 21267 strings out of 467441
- 341718 string characters out of 5407591
- 1005129 words of memory out of 5000000
- 49829 multiletter control sequences out of 15000+600000
+ 21356 strings out of 467441
+ 343566 string characters out of 5407591
+ 1006952 words of memory out of 5000000
+ 49870 multiletter control sequences out of 15000+600000
  815730 words of font info for 128 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 74i,17n,90p,978b,2344s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/miri-/AppData/Loca
-l/Programs/MiKTeX/fonts/type1/public/cbgreek/grmn1200.pfb><C:/Users/miri-/AppDa
-ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/miri-/AppDa
-ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/miri-/AppDa
-ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx6.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8.pfb><C:/Users/miri-/AppData
-/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbxi10.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/miri-/AppData
-/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/miri-/AppData/
-Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/miri-/AppData/L
-ocal/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmri12.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmss12.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmsso12.pfb><C:/Users/miri-/AppData/Lo
-cal/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/miri-/AppData/Lo
-cal/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmtt12.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmtti10.pfb>
-Output written on template-thesis.pdf (57 pages, 7560187 bytes).
+ 74i,17n,90p,987b,2344s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{lstlisting*.128} has been referenced but does not e
+xist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{algocf*.157} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{table.78} has been referenced but does not exist, r
+eplaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.29} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.22} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{figure.20} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{chapter*.158} has been referenced but does not exis
+t, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{chapter*.155} has been referenced but does not exis
+t, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section*.83} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{chapter*.82} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{chapter*.81} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{chapter*.76} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.65} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section*.64} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section*.63} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{chapter*.62} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{chapter*.61} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section*.60} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.57} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.54} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.47} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section*.45} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.42} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section*.40} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.37} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section*.35} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.33} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section*.31} has been referenced but does not exist
+, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.28} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection*.25} has been referenced but does not ex
+ist, replaced by a fixed one
+
+<C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/cbgreek/grmn12
+00.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx
+10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx
+12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx
+6.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8
+.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbxi1
+0.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex1
+0.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi1
+0.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi1
+2.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8
+.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.
+pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.p
+fb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb
+><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><
+C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><
+C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri12.pfb><
+C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss12.pfb><
+C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb
+><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsso12.pf
+b><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pf
+b><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb
+><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb
+><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb
+><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt12.pfb
+><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtti10.pf
+b>
+Output written on template-thesis.pdf (61 pages, 48447719 bytes).
 PDF statistics:
- 897 PDF objects out of 1000 (max. 8388607)
- 219 named destinations out of 1000 (max. 500000)
- 465 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1017 PDF objects out of 1200 (max. 8388607)
+ 267 named destinations out of 1000 (max. 500000)
+ 485 words of extra memory for PDF output out of 10000 (max. 10000000)
 

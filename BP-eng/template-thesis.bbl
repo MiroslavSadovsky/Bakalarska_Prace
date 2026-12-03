@@ -1,4 +1,15 @@
-\begin{thebibliography}{1}
+\begin{thebibliography}{10}
+
+\bibitem{rf_cavity_pict}
+Maximilien Brice.
+\newblock {SPS RF accelerating cavities removed from the tunnel of the
+  accelerator}.
+\newblock 2019.
+\newblock General Photo.
+\newblock URL: \url{https://cds.cern.ch/record/2658182}.
+
+\bibitem{LHCcloser}
+
 
 \bibitem{Holzer2018}
 B.~J. Holzer.
@@ -9,6 +20,19 @@ B.~J. Holzer.
   CERN.
 \newblock \href {https://doi.org/10.23730/CYRSP-2018-001.145}
   {\path{doi:10.23730/CYRSP-2018-001.145}}.
+
+\bibitem{wiki_sextupole}
+Sextupole magnets.
+\newblock [online], 12 2026.
+\newblock URL: \url{<https://en.wikipedia.org/wiki/Sextupole_magnet>}.
+
+\bibitem{Niedermayer2024}
+P.~Niedermayer and R.~Singh.
+\newblock Excitation signal optimization for minimizing fluctuations in knock
+  out slow extraction.
+\newblock {\em Scientific Reports}, 14:10310, May 2024.
+\newblock \href {https://doi.org/10.1038/s41598-024-60966-y}
+  {\path{doi:10.1038/s41598-024-60966-y}}.
 
 \bibitem{Tecker2020}
 F.~Tecker.
@@ -32,16 +56,18 @@ O.~Etisken, F.~Antoniou, Y.~Papaphilippou, T.~Tydecks, F.~Zimmermann, A.~K.
 \newblock \href {https://doi.org/10.1103/PhysRevAccelBeams.26.081601}
   {\path{doi:10.1103/PhysRevAccelBeams.26.081601}}.
 
-\bibitem{Velotti}
-F.~M. Velotti, W.~Bartmann, T.~Bohl, C.~Bracco, K.~Cornelis, M.~Fraser,
-  B.~Goddard, V.~Kain, and L.~Stoel.
-\newblock Characterisation of the {SPS} slow-extraction parameters.
-\newblock In {\em Proceedings of IPAC2016}, Busan, Korea, 2016.
-\newblock Paper THPOR055.
-\newblock URL: \url{https://cds.cern.ch/record/2207488}.
+\bibitem{Bryant1994}
+P.~J. Bryant.
+\newblock A brief history and review of accelerators.
+\newblock In S.~Turner, editor, {\em CAS -- CERN Accelerator School: 5th
+  General Accelerator Physics Course}, number CERN-94-01 in CERN Yellow
+  Reports, pages 1--16. CERN, Geneva, 1994.
+\newblock \href {https://doi.org/10.5170/CERN-1994-001.1}
+  {\path{doi:10.5170/CERN-1994-001.1}}.
 
 \bibitem{cern_accelerator_complex}
-Accelerators.
+{CERN}.
+\newblock {CERN}'s accelerator complex.
 \newblock [online], 11 2026.
 \newblock URL:
   \url{<https://home.cern/science/accelerators/accelerator-complex/>}.
@@ -63,5 +89,33 @@ M.~Martin~Nieto, E.~Balci, P.~Pacner, S.~Benitez~Berrocal, and D.~Belohrad.
 \newblock {SPS NA SPILL} monitor digital acquisition chain.
 \newblock Engineering Specification SPSX-B-ES-0005, CERN, Geneva, May 2026.
 \newblock Verze 1.0, EDMS 3160611.
+
+\bibitem{Velotti}
+F.~M. Velotti, W.~Bartmann, T.~Bohl, C.~Bracco, K.~Cornelis, M.~Fraser,
+  B.~Goddard, V.~Kain, and L.~Stoel.
+\newblock Characterisation of the {SPS} slow-extraction parameters.
+\newblock In {\em Proceedings of IPAC2016}, Busan, Korea, 2016.
+\newblock Paper THPOR055.
+\newblock URL: \url{https://cds.cern.ch/record/2207488}.
+
+\bibitem{OTR_sedlacek}
+Ondrej Sedlacek, Adriana Rossi, Alexander Webber-Date, Ashley Churchman,
+  Carsten Welsch, Cristina Sequeiro, Gerhard Schneider, Hao Zhang, Krystian
+  Sidorowski, Marton Ady, Muhammed Sameed, Oliver Stringer, Peter Forck,
+  Raymond Veness, Serban Udrea, and Stefano Mazzoni.
+\newblock {Optical transition radiation measurements of a high intensity low
+  energy hollow electron beam on electron beam test facility}.
+\newblock {\em JACoW IPAC}, 2023:THPA002, 2023.
+\newblock URL: \url{https://cds.cern.ch/record/2887002}, \href
+  {https://doi.org/10.18429/JACoW-IPAC2023-THPA002}
+  {\path{doi:10.18429/JACoW-IPAC2023-THPA002}}.
+
+\bibitem{PDG2024}
+S.~Navas et~al.
+\newblock Review of particle physics.
+\newblock {\em Physical Review D}, 110:030001, 2024.
+\newblock Particle Data Group.
+\newblock \href {https://doi.org/10.1103/PhysRevD.110.030001}
+  {\path{doi:10.1103/PhysRevD.110.030001}}.
 
 \end{thebibliography}
