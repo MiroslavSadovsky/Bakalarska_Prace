@@ -37,45 +37,45 @@ Warning--I didn't find a database entry for "CSN_ISO_31-11"
 Warning--I didn't find a database entry for "Farkasova23:CSNISO6902022komentar"
 Warning--empty journal in rf_cavity_pict
 Warning--all relevant fields are empty in LHCcloser
-You've used 16 entries,
+You've used 19 entries,
             2616 wiz_defined-function locations,
-            718 strings with 8186 characters,
-and the built_in function-call counts, 5613 in all, are:
-= -- 568
-> -- 188
-< -- 5
-+ -- 64
-- -- 48
-* -- 279
-:= -- 722
-add.period$ -- 63
-call.type$ -- 16
-change.case$ -- 15
+            737 strings with 8855 characters,
+and the built_in function-call counts, 6562 in all, are:
+= -- 656
+> -- 247
+< -- 6
++ -- 84
+- -- 65
+* -- 323
+:= -- 865
+add.period$ -- 75
+call.type$ -- 19
+change.case$ -- 18
 chr.to.int$ -- 0
-cite$ -- 18
-duplicate$ -- 156
-empty$ -- 645
-format.name$ -- 48
-if$ -- 1611
+cite$ -- 21
+duplicate$ -- 174
+empty$ -- 737
+format.name$ -- 65
+if$ -- 1876
 int.to.chr$ -- 0
-int.to.str$ -- 16
+int.to.str$ -- 19
 missing$ -- 8
-newline$ -- 96
-num.names$ -- 15
-pop$ -- 146
+newline$ -- 114
+num.names$ -- 18
+pop$ -- 167
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 445
+skip$ -- 517
 stack$ -- 0
 substring$ -- 135
-swap$ -- 44
-text.length$ -- 17
+swap$ -- 46
+text.length$ -- 18
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 2
-while$ -- 23
-width$ -- 18
-write$ -- 201
+while$ -- 26
+width$ -- 21
+write$ -- 239
 (There were 11 warnings)
