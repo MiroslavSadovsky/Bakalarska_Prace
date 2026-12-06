@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.27)  6 DEC 2026 14:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.27)  6 DEC 2026 19:32
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1100,7 +1100,7 @@ Package babel Info: Main language set to 'english'.
 
 pdfTeX warning: pdflatex.exe (file ./pdf/TitulniList_color.pdf): PDF inclusion:
  found PDF version <1.7>, but at most version <1.5> allowed
-<pdf/TitulniList_color.pdf, id=204, 597.51233pt x 845.0471pt>
+<pdf/TitulniList_color.pdf, id=168, 597.51233pt x 845.0471pt>
 File: pdf/TitulniList_color.pdf Graphic file (type pdf)
 <use pdf/TitulniList_color.pdf>
 Package pdftex.def Info: pdf/TitulniList_color.pdf  used on input line 142.
@@ -1113,7 +1113,7 @@ pdfTeX warning: pdflatex.exe (file ./pdf/TitulniList_color.pdf): PDF inclusion:
 
 pdfTeX warning: pdflatex.exe (file ./pdf/TitulniList_color.pdf): PDF inclusion:
  found PDF version <1.7>, but at most version <1.5> allowed
-<pdf/TitulniList_color.pdf, id=206, page=1, 597.51233pt x 845.0471pt>
+<pdf/TitulniList_color.pdf, id=170, page=1, 597.51233pt x 845.0471pt>
 File: pdf/TitulniList_color.pdf Graphic file (type pdf)
 <use pdf/TitulniList_color.pdf, page 1>
 Package pdftex.def Info: pdf/TitulniList_color.pdf , page1 used on input line 1
@@ -1148,7 +1148,7 @@ Package pdftex.def Info: pdf/TitulniList_color.pdf , page1 used on input line 1
 
 pdfTeX warning: pdflatex.exe (file ./pdf/Zadani_color.pdf): PDF inclusion: foun
 d PDF version <1.7>, but at most version <1.5> allowed
-<pdf/Zadani_color.pdf, id=225, 597.51233pt x 845.0471pt>
+<pdf/Zadani_color.pdf, id=189, 597.51233pt x 845.0471pt>
 File: pdf/Zadani_color.pdf Graphic file (type pdf)
 <use pdf/Zadani_color.pdf>
 Package pdftex.def Info: pdf/Zadani_color.pdf  used on input line 150.
@@ -1161,7 +1161,7 @@ d PDF version <1.7>, but at most version <1.5> allowed
 
 pdfTeX warning: pdflatex.exe (file ./pdf/Zadani_color.pdf): PDF inclusion: foun
 d PDF version <1.7>, but at most version <1.5> allowed
-<pdf/Zadani_color.pdf, id=227, page=1, 597.51233pt x 845.0471pt>
+<pdf/Zadani_color.pdf, id=191, page=1, 597.51233pt x 845.0471pt>
 File: pdf/Zadani_color.pdf Graphic file (type pdf)
 <use pdf/Zadani_color.pdf, page 1>
 Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 150.
@@ -1256,7 +1256,7 @@ c}{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}]
 
 ]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 54.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 42.
 )
 \tf@toc=\write4
 \openout4 = `template-thesis.toc'.
@@ -1297,192 +1297,220 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
 
 {C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}
 {C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}]
-<pict/SPS_rf_cavity.jpg, id=473, 77.58118pt x 50.93991pt>
+<pict/SPS_rf_cavity.jpg, id=442, 77.58118pt x 50.93991pt>
 File: pict/SPS_rf_cavity.jpg Graphic file (type jpg)
 <use pict/SPS_rf_cavity.jpg>
-Package pdftex.def Info: pict/SPS_rf_cavity.jpg  used on input line 40.
+Package pdftex.def Info: pict/SPS_rf_cavity.jpg  used on input line 42.
 (pdftex.def)             Requested size: 341.43439pt x 224.23962pt.
  [24 <./pict/SPS_rf_cavity.jpg>]
-<pict/quadrupole_diagram.png, id=491, 214.76462pt x 188.8565pt>
+<pict/quadrupole_diagram.png, id=460, 214.76462pt x 188.8565pt>
 File: pict/quadrupole_diagram.png Graphic file (type png)
 <use pict/quadrupole_diagram.png>
-Package pdftex.def Info: pict/quadrupole_diagram.png  used on input line 76.
+Package pdftex.def Info: pict/quadrupole_diagram.png  used on input line 78.
 (pdftex.def)             Requested size: 256.07742pt x 225.20021pt.
  [25 <./pict/quadrupole_diagram.png>]
-<pict/quadrupole_holzer2018.png, id=511, 377.41pt x 235.88126pt>
+<pict/quadrupole_holzer2018.png, id=480, 377.41pt x 235.88126pt>
 File: pict/quadrupole_holzer2018.png Graphic file (type png)
 <use pict/quadrupole_holzer2018.png>
-Package pdftex.def Info: pict/quadrupole_holzer2018.png  used on input line 96.
+Package pdftex.def Info: pict/quadrupole_holzer2018.png  used on input line 98.
 
 (pdftex.def)             Requested size: 341.43439pt x 213.39613pt.
-<pict/Magnetic_field_of_an_idealized_sextupole.png, id=517, 433.62pt x 433.62pt
+<pict/Magnetic_field_of_an_idealized_sextupole.png, id=486, 433.62pt x 433.62pt
 >
 File: pict/Magnetic_field_of_an_idealized_sextupole.png Graphic file (type png)
 
 <use pict/Magnetic_field_of_an_idealized_sextupole.png>
 Package pdftex.def Info: pict/Magnetic_field_of_an_idealized_sextupole.png  use
-d on input line 117.
+d on input line 119.
 (pdftex.def)             Requested size: 213.39568pt x 213.39536pt.
  [26 <./pict/quadrupole_holzer2018.png>]
-<pict/cern_accelerator_complex.png, id=534, 5591.7708pt x 4552.5282pt>
+<pict/cern_accelerator_complex.png, id=503, 5591.7708pt x 4552.5282pt>
 File: pict/cern_accelerator_complex.png Graphic file (type png)
 <use pict/cern_accelerator_complex.png>
 Package pdftex.def Info: pict/cern_accelerator_complex.png  used on input line 
-136.
+138.
 (pdftex.def)             Requested size: 426.79137pt x 347.46841pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [27 <./pict/Magnetic_field_of_an_idealized_sextupole.png>] [28 <./pict/cern_ac
 celerator_complex.png (PNG copy)>]
-<pict/separatrix_diagram.png, id=561, 258.9675pt x 256.70906pt>
+<pict/separatrix_diagram.png, id=530, 258.9675pt x 256.70906pt>
 File: pict/separatrix_diagram.png Graphic file (type png)
 <use pict/separatrix_diagram.png>
-Package pdftex.def Info: pict/separatrix_diagram.png  used on input line 160.
+Package pdftex.def Info: pict/separatrix_diagram.png  used on input line 162.
 (pdftex.def)             Requested size: 213.39568pt x 211.54471pt.
  [29]
-Overfull \hbox (0.4056pt too wide) in paragraph at lines 183--184
+Overfull \hbox (0.4056pt too wide) in paragraph at lines 185--186
 []\T1/lmr/m/n/12 Kvalita spillu se ob-vykle vy-jad°uje tzv. duty fac-torem, kte
 rý porovnává pr·m¥rný
  []
 
 [30 <./pict/separatrix_diagram.png>] [31]
-Overfull \hbox (1.85057pt too wide) in paragraph at lines 229--230
+Overfull \hbox (1.85057pt too wide) in paragraph at lines 237--238
 []\T1/lmr/bx/n/12 diamond Beam Loss Mon-i-tor \T1/lmr/m/n/12 - dia-man-tový de-
 tek-tor (dBLM), který pracuje
  []
 
-<pict/SPILL_monitor_photo.png, id=610, 381.425pt x 506.89375pt>
+<pict/SPILL_monitor_photo.png, id=578, 381.425pt x 506.89375pt>
 File: pict/SPILL_monitor_photo.png Graphic file (type png)
 <use pict/SPILL_monitor_photo.png>
-Package pdftex.def Info: pict/SPILL_monitor_photo.png  used on input line 235.
+Package pdftex.def Info: pict/SPILL_monitor_photo.png  used on input line 243.
 (pdftex.def)             Requested size: 341.43439pt x 453.76378pt.
-[32] [33 <./pict/SPILL_monitor_photo.png>] [34]
-Overfull \hbox (16.16696pt too wide) in paragraph at lines 275--280
-[]\T1/lmr/m/n/12 vybírá pás-movou pro-pustí okolí $\OT1/lmr/m/n/12 800 []$ \T1/
-lmr/m/n/12 se ²í°kou $\OT1/lmr/m/n/12 100 []$\T1/lmr/m/n/12 .
+
+Underfull \vbox (badness 1142) has occurred while \output is active []
+
+ [32]
+[33 <./pict/SPILL_monitor_photo.png>] [34]
+Overfull \hbox (12.45145pt too wide) in paragraph at lines 279--282
+\T1/lmr/m/n/12 Dolní pro-pust omezuje signál na Nyquis-tovu frekvenci ADC, aby 
+se p°i vzorkování
  []
 
-<pict/analog_signal_path.png, id=646, 797.98125pt x 288.3272pt>
+<pict/analog_signal_path.png, id=616, 797.98125pt x 288.3272pt>
 File: pict/analog_signal_path.png Graphic file (type png)
 <use pict/analog_signal_path.png>
-Package pdftex.def Info: pict/analog_signal_path.png  used on input line 293.
-(pdftex.def)             Requested size: 384.10962pt x 138.78703pt.
+Package pdftex.def Info: pict/analog_signal_path.png  used on input line 291.
+(pdftex.def)             Requested size: 426.79137pt x 154.20732pt.
+[35 <./pict/analog_signal_path.png>] [36] [37]
+<pict/triggering_sequence.png, id=658, 579.66562pt x 217.5628pt>
+File: pict/triggering_sequence.png Graphic file (type png)
+<use pict/triggering_sequence.png>
+Package pdftex.def Info: pict/triggering_sequence.png  used on input line 430.
+(pdftex.def)             Requested size: 384.10962pt x 144.1662pt.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Overfull \hbox (3.74171pt too wide) in paragraph at lines 449--454
+[]\T1/lmr/m/n/12 Sb¥rnice VME umoº¬uje p°enos p°i-b-liºn¥ $\OT1/lmr/m/n/12 20 [
+]$\T1/lmr/m/n/12 . Vy£tení celé pam¥ti
+ []
 
- [35 <./pict/analog_signal_path.png>])
-Underfull \vbox (badness 1102) has occurred while \output is active []
 
- [36{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.
-enc}]
-[37]
+Overfull \hbox (5.3789pt too wide) in paragraph at lines 456--458
+[]\T1/lmr/m/n/12 Po£et vzork· v jed-nom záz-namu omezuje odstup signálu
+ []
+
+[38 <./pict/triggering_sequence.png>]
+
+LaTeX Warning: Reference `sec:filtrace' on page 39 undefined on input line 490.
+
+
+
+LaTeX Warning: File `pict/sdr_retezec.png' not found on input line 499.
+
+
+Overfull \hbox (7.07655pt too wide) in paragraph at lines 509--514
+\T1/lmr/m/n/12 sobení signálu har-mon-ickým signálem o frekvenci $\OML/lmm/m/it
+/12 f[]$ \T1/lmr/m/n/12 po-sune jeho spek-trum o $\OMS/lmsy/m/n/12 ^^F\OML/lmm/
+m/it/12 f[]$
+ []
+
+[39] [40]) [41]
 \openout2 = `text/objectives.aux'.
 
- (text/objectives.tex [38
+ (text/objectives.tex [42
 
 
 
 
-]) [39]
+]) [43]
 \openout2 = `text/solution.aux'.
 
- (text/solution.tex [40
+ (text/solution.tex [44
 
 
 
 
-]) [41]
+])
+[45]
 \openout2 = `text/results.aux'.
 
-
-(text/results.tex [42
+ (text/results.tex [46
 
 
 
 
 ]
 
-LaTeX Warning: Citation `sr72/2017' on page 43 undefined on input line 6.
+LaTeX Warning: Citation `sr72/2017' on page 47 undefined on input line 6.
 
 
-LaTeX Warning: Citation `sr72/2017' on page 43 undefined on input line 12.
+LaTeX Warning: Citation `sr72/2017' on page 47 undefined on input line 12.
 
 
-LaTeX Warning: Citation `pravidla' on page 43 undefined on input line 12.
+LaTeX Warning: Citation `pravidla' on page 47 undefined on input line 12.
 
-[43]
+[47]
 
-LaTeX Warning: Citation `Walter1999' on page 44 undefined on input line 19.
+LaTeX Warning: Citation `Walter1999' on page 48 undefined on input line 19.
 
 
-LaTeX Warning: Citation `Svacina1999IEEE' on page 44 undefined on input line 19
+LaTeX Warning: Citation `Svacina1999IEEE' on page 48 undefined on input line 19
 .
 
 
-LaTeX Warning: Citation `RajmicSysel2002' on page 44 undefined on input line 19
+LaTeX Warning: Citation `RajmicSysel2002' on page 48 undefined on input line 19
 .
 
 
-LaTeX Warning: Citation `CSN_ISO_690-2022' on page 44 undefined on input line 2
+LaTeX Warning: Citation `CSN_ISO_690-2022' on page 48 undefined on input line 2
 2.
 
 
-LaTeX Warning: Citation `CSN_ISO_7144-1997' on page 44 undefined on input line 
+LaTeX Warning: Citation `CSN_ISO_7144-1997' on page 48 undefined on input line 
 22.
 
 
-LaTeX Warning: Citation `CSN_ISO_31-11' on page 44 undefined on input line 22.
+LaTeX Warning: Citation `CSN_ISO_31-11' on page 48 undefined on input line 22.
 
 
-LaTeX Warning: Citation `Farkasova23:CSNISO6902022komentar' on page 44 undefine
+LaTeX Warning: Citation `Farkasova23:CSNISO6902022komentar' on page 48 undefine
 d on input line 24.
 
-[44]) [45]
+[48]) [49]
 \openout2 = `text/conclusion.aux'.
 
- (text/conclusion.tex [46
+ (text/conclusion.tex [50
 
 
 
 
-]) [47]
+]) [51]
 \openout2 = `text/bibliography.aux'.
 
  (text/bibliography.tex
-(template-thesis.bbl [48
+(template-thesis.bbl [52
 
 
 
 
 ]
-Underfull \hbox (badness 7291) in paragraph at lines 52--57
+Underfull \hbox (badness 7291) in paragraph at lines 57--62
 []\T1/lmr/m/n/12 F. Tecker.  Lon-gi-tu-di-nal beam dy-nam-ics in cir-cu-lar ac-
 cel-er-a-tors.
  []
 
-[49]
-Underfull \hbox (badness 10000) in paragraph at lines 98--102
+[53]
+Underfull \hbox (badness 10000) in paragraph at lines 103--107
 \T1/lmtt/m/n/12 2026-[]11-[]10 % 20-[] % 20Prezentace % 20CERN % 20Jiri % 20Jal
 uvka % 2C % 20Tomas %
  []
 
 
-Underfull \hbox (badness 1107) in paragraph at lines 104--108
+Underfull \hbox (badness 1107) in paragraph at lines 109--113
 []\T1/lmr/m/n/12 Accelerators.  [on-line], 11 2026.  URL: []$\T1/lmtt/m/n/12 <[
 ]https : / / home . cern / science /
  []
 
-)) [50]
+)) [54]
 \openout2 = `text/abbreviation.aux'.
 
- (text/abbreviation.tex) [51
+ (text/abbreviation.tex) [55
 
 
 
 
 
-] [52
+] [56
 
 
 
@@ -1490,11 +1518,11 @@ Underfull \hbox (badness 1107) in paragraph at lines 104--108
 \tf@toa=\write9
 \openout9 = `template-thesis.toa'.
 
- [53]
+ [57]
 \openout2 = `text/appendix.aux'.
 
 
-(text/appendix.tex [54
+(text/appendix.tex [58
 
 
 ]
@@ -1502,9 +1530,9 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <20.74> not available
 (Font)              Font shape `T1/lmtt/b/n' tried instead on input line 1.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 9.
- [55] [56
+ [59] [60
 
-] [57] [58
+] [61] [62
 
 ]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <17.28> not available
@@ -1547,7 +1575,7 @@ although it is yet undefined on input line 95.
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
 nput line 99.
  (text/abbreviation.tex) (text/abbreviation.tex)
-[59]
+[63]
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
@@ -1556,14 +1584,14 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <10.95> not available
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [60
+ [64
 
 ]
-[61] [62
+[65] [66
 
-] [63] [64
+] [67] [68
 
-]) [65]
+]) [69]
 \c@page@count=\count359
  (template-thesis.aux (text/introduction.aux)
 (text/objectives.aux) (text/solution.aux) (text/results.aux)
@@ -1578,14 +1606,14 @@ L3 programming layer <2026-08-10>
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `template-thesis.out' has not changed.
-(rerunfilecheck)             Checksum: C5560BE07E9DCDBB4CCC41048FBD59F7;9070.
+(rerunfilecheck)             Checksum: 80732163BFEE0FF948C6C812F1B3F6BF;7309.
  )
 (\end occurred when \ifx on line 18 was incomplete) 
 Here is how much of TeX's memory you used:
- 21363 strings out of 467441
- 343996 string characters out of 5407591
- 1007672 words of memory out of 5000000
- 49894 multiletter control sequences out of 15000+600000
+ 21402 strings out of 467441
+ 345076 string characters out of 5407591
+ 1009669 words of memory out of 5000000
+ 49934 multiletter control sequences out of 15000+600000
  815730 words of font info for 128 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  74i,17n,90p,978b,2344s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1596,28 +1624,29 @@ ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/miri-/AppDa
 ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx6.pfb><C:/Users/miri-/AppDat
 a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8.pfb><C:/Users/miri-/AppData
 /Local/Programs/MiKTeX/fonts/type1/public/lm/lmbxi10.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/miri-/AppDat
 a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/miri-/AppDat
 a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/miri-/AppData
-/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/miri-/AppData/
-Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/miri-/AppData/L
-ocal/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmri12.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmss12.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmsso12.pfb><C:/Users/miri-/AppData/Lo
-cal/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/miri-/AppData/Lo
-cal/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmtt12.pfb><C:/Users/miri-/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/lm/lmtti10.pfb>
-Output written on template-thesis.pdf (65 pages, 48955909 bytes).
+a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Users/miri-/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/miri-/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/miri-/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/miri-/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/miri-/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/miri-/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/miri-/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/miri-/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/lm/lmri12.pfb><C:/Users/miri-/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/lm/lmss12.pfb><C:/Users/miri-/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/miri-/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmsso12.pfb><C:/Users/miri-/AppData/Local
+/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/miri-/AppData/Local
+/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/miri-/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Users/miri-/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/miri-/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmtt12.pfb><C:/Users/miri-/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmtti10.pfb>
+Output written on template-thesis.pdf (69 pages, 49046080 bytes).
 PDF statistics:
- 1060 PDF objects out of 1200 (max. 8388607)
+ 1099 PDF objects out of 1200 (max. 8388607)
  250 named destinations out of 1000 (max. 500000)
- 495 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 428 words of extra memory for PDF output out of 10000 (max. 10000000)
 

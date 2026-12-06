@@ -1,10 +1,12 @@
 \babel@toc {english}{}\relax 
 \babel@toc {english}{}\relax 
-\contentsline {figure}{\numberline {1}{\ignorespaces RF cavity removed from SPS to be upgraded during the Long shutdown 2 (LS2).\cite {rf_cavity_pict}}}{24}{figure.17}%
-\contentsline {figure}{\numberline {2}{\ignorespaces Dvojice kvadrupólových magnetů s opačnou polaritou. Černé šipky znázorňují siločáry magnetického pole, červené šipky síly působící na proton. Převzato z \cite {LHCcloser}.}}{25}{figure.21}%
-\contentsline {figure}{\numberline {3}{\ignorespaces Superconducting quadrupole magnet in the LHC storage ring \cite [ch. 2.2]{Holzer2018}}}{26}{figure.24}%
-\contentsline {figure}{\numberline {4}{\ignorespaces Magnetic field of an idealized sextupole, transverse to the beam direction By Andre.holzner, CC BY-SA 3.0, via Wikimedia Commons\cite {wiki_sextupole}}}{27}{figure.26}%
-\contentsline {figure}{\numberline {5}{\ignorespaces Schéma akcelerátorového komplexu CERN}}{28}{figure.28}%
-\contentsline {figure}{\numberline {6}{\ignorespaces Horizontální fázový prostor v místě elektrostatického septa. Šedé křivky jsou stabilní trajektorie uvnitř separatrix (červeně čárkovaně). Modré body ukazují částici, která separatrix překročí, její amplituda roste a přeskočí stěnu septa (černě). Plné body odpovídají každému třetímu oběhu. Výřez z \cite [fig. 1]{Niedermayer2024}.}}{30}{figure.31}%
-\contentsline {figure}{\numberline {7}{\ignorespaces Photo of the SPILL monitor installed at BTV.210352 \cite {DAQ_Belohrad}.}}{33}{figure.39}%
-\contentsline {figure}{\numberline {8}{\ignorespaces Blokové schéma jednotky úpravy signálu \cite [obr. 4.2]{DAQ_Belohrad}.}}{35}{figure.42}%
+\contentsline {figure}{\numberline {1}{\ignorespaces RF cavity removed from SPS to be upgraded during the Long shutdown 2 (LS2).\cite {rf_cavity_pict}}}{24}{figure.16}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Dvojice kvadrupólových magnetů s opačnou polaritou. Černé šipky znázorňují siločáry magnetického pole, červené šipky síly působící na proton. Převzato z \cite {LHCcloser}.}}{25}{figure.20}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Superconducting quadrupole magnet in the LHC storage ring \cite [ch. 2.2]{Holzer2018}}}{26}{figure.23}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Magnetic field of an idealized sextupole, transverse to the beam direction By Andre.holzner, CC BY-SA 3.0, via Wikimedia Commons\cite {wiki_sextupole}}}{27}{figure.25}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Schéma akcelerátorového komplexu CERN}}{28}{figure.27}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Horizontální fázový prostor v místě elektrostatického septa. Šedé křivky jsou stabilní trajektorie uvnitř separatrix (červeně čárkovaně). Modré body ukazují částici, která separatrix překročí, její amplituda roste a přeskočí stěnu septa (černě). Plné body odpovídají každému třetímu oběhu. Výřez z \cite [fig. 1]{Niedermayer2024}.}}{30}{figure.30}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Photo of the SPILL monitor installed at BTV.210352 \cite {DAQ_Belohrad}.}}{33}{figure.43}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Blokové schéma jednotky úpravy signálu \cite [obr. 4.2]{DAQ_Belohrad}.}}{35}{figure.47}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Sekvenční spouštění rychlého režimu \cite {Zadani}.}}{38}{figure.54}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Blokové schéma řetězce SDR. Každý blok zpracovává čtyři vzorky v~jednom taktu.}}{40}{figure.57}%

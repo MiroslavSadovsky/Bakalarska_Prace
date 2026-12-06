@@ -3,7 +3,7 @@
 \addcontentsline{toc}{chapter}{Introduction}
 
 \section{Urychlovač SPS a slow extrakce}
-\subsection{Úvod do urychlovačů částic}
+
 Urychlovač částic je zařízení, které, pomocí elektromagnetických polí pohání nabité částice. Takové částice se pak mohou pohybovat rychlostí, která je blízká rychlosti světla. Urychlovače se využívají zejména ve zdravotnictví, průmyslu a výzkumu. Ve zdravotnictví slouží zejména v onkologii k cílenému ozařování nádorové tkáně, nebo k výrobě radioizotopů. V rámci průmyslu se používají převážně ve výrobních postupech mikroelektroniky, kde lze vidět například iontové implantace a mikrolitografii. Ve vědecké sféře se pak v rámci experimentů z oblasti částicové fyziky tyto urychlené částice nechávají narážet do sebe nebo do pevného terče, ať už za účelem zkoumání nových částic, antihmoty, či zkoumání vlastností hmoty při vysokých energiích.
 
 Existují dva hlavní typy urychlovačů:
@@ -13,7 +13,9 @@ Existují dva hlavní typy urychlovačů:
 	\item \textbf{Kruhový urychlovač} - Částice obíhají v uzavřené vakuové trubici. Silné dipólové elektromagnety zakřivují jejich dráhu, takže částice mohou stejným urychlovacím úsekem s elektrickým polem projít mnohokrát. To umožňuje dosáhnout extrémních energií na menším prostoru.
 \end{enumerate}
 
-
+Tato kapitola dále popisuje princip synchrotronu, komplex urychlovačů
+CERN a urychlovač SPS. Kapitola končí vysvětlením pomalé rezonanční
+extrakce.
 
 
 
@@ -217,9 +219,15 @@ megahertzů, tedy přes sedm řádů. To klade značné nároky na měřicí sys
 jehož princip popisuje následující kapitola.
 
 
+\section{Základy číslicového zpracování signálu}
+\subsection{vzorkování a kvantování}
+\subsection{Diskrétní Fourierova transformace}
+\subsection{Odhad spektra}
+\subsection{Charakteristiky a metriky signálu}
+
 
 \section{SPILL monitoring}
-Pro získání zpětné vazby pro odlazení provozních parametrů urychlovače je potřeba kvalitu extrahovaného svazku měřit. Pro tyto potřeby je instalováno vícero měřicích systémů jejichž technologie se neustále vyvijí.
+Pro získání zpětné vazby pro odlazení provozních parametrů urychlovače je potřeba kvalitu extrahovaného svazku měřit. Pro tyto potřeby je instalováno vícero měřicích systémů jejichž technologie se neustále vyvijí. Tato kapitola se zabývá těmito systémy a hlouběji probírá sběr a přípravu dat pro systém relevantní pro tuto práci.
 
 \subsection{Monitory spill na SPS}
 Pro měření kvality extrahovaného svazku je implementováno na SPS a extrakčním vývodu TT20, vícero kokmplexních monitorů:
@@ -267,13 +275,13 @@ umístěná přímo u monitoru (viz obr. \ref{fig:analog_retezec}). Za
 vstupním oddělovacím zesilovačem s impedancí $50\,\Omega$ se signál
 dělí do dvou cest \cite[kap. 4.1.2]{DAQ_Belohrad}:
 
-\begin{description}
+\begin{itemize}
 	\item\textbf{Nízkofrekvenční cesta} přenáší pásmo od stejnosměrné složky do $300\,\text{MHz}$. Dolní propust omezuje signál na
 	Nyquistovu frekvenci ADC, aby se při vzorkování složky nad ní
 	nepřeklopily do měřeného pásma. 
-	\item[Vysokofrekvenční cesta] vybírá pásmovou propustí okolí  $800\,\text{MHz}$ se šířkou $100\,\text{MHz}$. Směšovač ji s~lokálním oscilátorem\footnote{Oscilátor lze nastavit nad ($925\,\text{MHz}$) nebo pod ($675\,\text{MHz}$) měřenou frekvenci.	Obě varianty dávají $125\,\text{MHz}$ a volí se ta, po jejíž filtraci zůstane nejméně nežádoucích složek \cite[kap.~4.1.2]{DAQ_Belohrad}.} posouvá na $125\,\text{MHz}$, tedy doprostřed pásma ADC, a následná dolní propust
+	\item\textbf{Vysokofrekvenční cesta} vybírá pásmovou propustí okolí  $800\,\text{MHz}$ se šířkou $100\,\text{MHz}$. Směšovač ji s~lokálním oscilátorem\footnote{Oscilátor lze nastavit nad ($925\,\text{MHz}$) nebo pod ($675\,\text{MHz}$) měřenou frekvenci.	Obě varianty dávají $125\,\text{MHz}$ a volí se ta, po jejíž filtraci zůstane nejméně nežádoucích složek \cite[kap.~4.1.2]{DAQ_Belohrad}.} posouvá na $125\,\text{MHz}$, tedy doprostřed pásma ADC, a následná dolní propust
 	$250\,\text{MHz}$ odstraní nežádoucí směšovací produkty.
-	\end{description}
+	\end{itemize}
 	Obě cesty obsahují zesilovač s~nastavitelným ziskem, kterým lze
 	kompenzovat stárnutí fotonásobiče. Zisk se nastavuje softwarově
 	\cite[kap.~4.1.2]{DAQ_Belohrad}.
@@ -296,56 +304,414 @@ Na povrchu signál přebírá vstupní obvod ADC (ve zdrojích nazývaný ADC fr
 navzorkovány dvěma dvojicemi kanálů ADC a výsledný signál každé cesty vzniká až digitálně jako rozdíl dvou kanálů \cite[kap. 4.1.2]{DAQ_Belohrad}. Digitální část měřicího řetězce popisuje následující podkapitola.
 
 \section{Aktuálně implementovaný měřicí řetězec}
+\label{sec:daq}
+
+Tato kapitola popisuje digitální část měřicího řetězce monitoru
+OTR-PMT, která byla nasazena během technické odstávky YETS~23-24
+\cite[kap.~5]{DAQ_Belohrad}. Nejprve je představena hardwarová
+platforma a formát dat z~ADC, poté režimy měření a nakonec omezení
+současného řešení, ze kterých vychází tato práce.
 
 \subsection{Hardwarová platforma}
+Měřicí systém je postaven na desce VFC (VME FMC Carrier), což je vývojová platforma používaná v CERN pro systémy měření svazku. Deska je umístěna ve
+VME rámu a jejím jádrem je programovatelné hradlové pole (FPGA) Arria~V~GX
+\cite[kap.~4.1.1]{DAQ_Belohrad}. Hlavní parametry systému shrnuje
+tab.~\ref{tab:daq_parametry}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Parametry měřicího systému VFC s~ADC modulem FMC-500
+		podle~\cite[tab.~4.1]{DAQ_Belohrad}.}
+	\label{tab:daq_parametry}
+	\begin{tabular}{ll}
+		\hline
+		Parametr & Hodnota \\
+		\hline
+		FPGA & Arria V GX, 115\,000 logických prvků \\
+		Vnitřní paměť FPGA & $15\,\text{Mbit}$ \\
+		Externí paměť & $2\times 8\,\text{Gbit}$ DDR3 \\
+		Rozhraní k~počítači & VME64x (MBLT) \\
+		Vzorkovací frekvence ADC & $500\,\text{MSPS}$ \\
+		Počet kanálů ADC & 4 \\
+		Rozlišení ADC & 14 bitů \\
+		ENOB & $\approx 9{,}5$ \\
+		SFDR & $\geq 70\,\text{dBc}$ pro $f \leq 250\,\text{MHz}$ \\
+		\hline
+	\end{tabular}
+\end{table}
+
+Analogově-číslicový převodník (ADC) je realizován modulem IAM FMC-500,
+který se na desku VFC připojuje konektorem FMC. Modul má čtyři kanály
+se vzorkovací frekvencí $500\,\text{MSPS}$ a analogovou šířkou pásma
+$600\,\text{MHz}$. \cite{DAQ_Belohrad}.
+
+Pro dlouhé záznamy v~pomalém režimu je systém doplněn zadním modulem
+(RTM, Rear Transition Module) s~pamětmi SSRAM, připojeným přes zadní
+konektor VME. Řízení systému a výpočet spekter zajišťuje počítač
+MEN~A25 ve stejném VME rámu \cite[kap.~4.1.2]{DAQ_Belohrad}. Pro práci je důležité hlavně FPGA Arria~V, které je cílovým obvodem, pro který je navrhován model SDR.
+
 \subsection{Formát dat a rozhraní ADC}
-\subsection{režimy měření}
-\subsection{Omezení součastného řešení}
+\label{sec:format_dat}
+
+ADC předává data do FPGA sériovým rozhraním JESD204B po osmi
+vysokorychlostních linkách. Data přicházejí v~rámcích o~délce
+256 bitů s~taktem $125\,\text{MHz}$, tedy jeden rámec každých
+$8\,\text{ns}$. Každý rámec obsahuje čtyři po sobě jdoucí vzorky
+z~každého ze čtyř kanálů. Vzorek má 14 bitů a je zarovnán vlevo
+v~šestnáctibitovém slově, dva nejnižší bity jsou tedy nulové
+\cite[kap.~4.1.2]{DAQ_Belohrad}. Vzorky jsou kódovány ve dvojkovém
+doplňku \cite[kap.~4]{Zadani}.
+
+Čtyři vzorky v~jednom rámci přímo vyplývají z~poměru vzorkovací
+frekvence a taktu rozhraní, protože $500\,\text{MSPS} / 125\,\text{MHz} = 4$.
+Šířka rámce tomu odpovídá: $4\ \text{vzorky} \times 4\ \text{kanály}
+\times 16\ \text{bitů} = 256\ \text{bitů}$. FPGA proto nedostává jeden
+vzorek za takt, ale čtyři současně, a celé zpracování signálu musí
+pracovat paralelně se čtyřmi vzorky. Z~tohoto důvodu zadání požaduje,
+aby model SDR zpracovával čtyři vzorky v~jednom taktu \cite[kap.~4]{Zadani}.
+
+Za přijímacím rozhraním následují bloky výběru kanálů. Ty umožňují
+zpracovávat jeden kanál, libovolnou dvojici kanálů, nebo diferenciální
+pár \cite[kap.~4.1.2]{DAQ_Belohrad}. Právě takto vzniká signál každé
+z~analogových cest popsaných v~kap.~\ref{sec:analog}.
+
+\subsection{Režimy měření}
+\label{sec:rezimy}
+
+Funkční specifikace monitoru rozlišuje tři režimy měření, které se liší
+šířkou pásma a účelem (tab.~\ref{tab:rezimy}). Specifikace dále
+požaduje, aby spektra byla během spillu k~dispozici nejméně každých
+$100\,\text{ms}$ \cite[kap.~3.1]{DAQ_Belohrad}.
+
+\begin{table}[htbp]
+	\centering
+	\caption{Režimy měření podle funkční specifikace,
+		podle~\cite[tab.~3.1]{DAQ_Belohrad}.}
+	\label{tab:rezimy}
+	\begin{tabular}{llll}
+		\hline
+		Režim & Šířka pásma & Střední frekvence & Účel \\
+		\hline
+		Pomalý & $\geq 0{,}1\,\text{MHz}$ & od $0\,\text{Hz}$ & zvlnění napájecích zdrojů \\
+		Rychlý & $\geq 10\,\text{MHz}$ & $\approx 200\,\text{MHz}$ & kontrola debunchingu \\
+		Ultrarychlý & $\geq 10\,\text{MHz}$ & $\approx 800\,\text{MHz}$ & \emph{Empty-bucket channelling} \cite{DAQ_Belohrad} \\
+		\hline
+	\end{tabular}
+\end{table}
+
+\begin{description}
+	\item[Pomalý režim] průměruje příchozí data na nižší vzorkovací
+	frekvenci v~rozsahu $100\,\text{kHz}$ až přibližně $4\,\text{MHz}$
+	a ukládá je do pamětí SSRAM na modulu RTM. Při současné kapacitě
+	$64\,\text{Mbit}$ lze celý spill zaznamenat se vzorkovací frekvencí
+	přibližně $800\,\text{kHz}$ \cite[kap.~4.1.2, 5]{DAQ_Belohrad}, což
+	odpovídá pásmu do $400\,\text{kHz}$ \cite[kap.~2]{Zadani}.
+
+	\item[Rychlý režim] ukládá data se vzorkovací frekvencí $500$, $250$
+	nebo $125\,\text{MSPS}$ do pamětí DDR. Nižší frekvence vznikají
+	průměrováním dvou nebo čtyř vzorků. Při $500\,\text{MSPS}$ pojmou
+	paměti nejvýše přibližně $1\,\text{s}$ záznamu
+	\cite[kap.~4.1.2]{DAQ_Belohrad}.
+
+	%ULTRARYCHLÝ REŽIM??
+\end{description}
+
+Protože rychlý režim nepokryje celý spill, používá se sekvenční
+spouštění (obr.~\ref{fig:spousteni}). Po spouštěcím signálu následuje
+počáteční zpoždění a poté zvolený počet záznamů zadané délky, oddělených
+prodlevou, kdy se data neukládají. Spouštěcí signál přichází
+z~časovacího systému urychlovače jako upozornění před pomalou extrakcí,
+a počáteční zpoždění je proto nastaveno na $2\,\text{s}$
+\cite[kap.~4.1.2]{DAQ_Belohrad}. Spill je tak zaznamenán po
+rovnoměrně rozmístěných úsecích.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.9\textwidth]{pict/triggering_sequence.png}
+	\caption{Sekvenční spouštění rychlého režimu \cite{Zadani}.}
+	\label{fig:spousteni}
+\end{figure}
+
+Po skončení záznamu se data přes sběrnici VME přenesou do počítače,
+kde se z~nich vypočítají spektra. Výpočet FFT tedy neprobíhá v~FPGA,
+ale až v~řídicím počítači \cite[kap.~4.1.2]{DAQ_Belohrad}.
+
+\subsection{Omezení současného řešení}
+\label{sec:omezeni}
+
+Současné řešení vychází z~původního požadavku zaznamenávat surová data
+a analyzovat je dodatečně. To vede k~několika omezením
+\cite[kap.~2]{Zadani}:
+\begin{description}
+	\item[Paměť] Rychlý režim pojme přibližně $1\,\text{s}$ záznamu,
+	zatímco spill trvá $4{,}8\,\text{s}$. Spill proto nelze zaznamenat
+	celý a je nutné sekvenční spouštění \cite[kap.~4.1.2]{DAQ_Belohrad}.
+	\item[Přenos dat] Sběrnice VME umožňuje přenos přibližně
+	$20\,\text{MB/s}$. Vyčtení celé paměti DDR tak teoreticky trvá
+	$100\,\text{s}$ a v~praxi přibližně $1{,}5$krát déle. Ostatní
+	rozhraní desky VFC rychlejší přenos neumožňují
+	\cite[kap.~4.1.1, 4.1.2]{DAQ_Belohrad}.
+	\item[Výpočet] FPGA nepočítá spektra průběžně, FFT se počítá až
+	v~počítači po vyčtení dat \cite[tab.~4.2]{DAQ_Belohrad}.
+	\item[Odstup signálu od šumu] Počet vzorků v~jednom záznamu omezuje
+	odstup signálu od šumu výsledného spektra \cite[kap.~2]{Zadani}.
+\end{description}
+
+Provozní praxe přitom ukazuje, že surová data jsou potřeba jen
+výjimečně a pro každodenní provoz jsou nejdůležitější přesná spektra
+v~okolí frekvencí zájmu \cite[kap.~2]{Zadani}. Pokud by se spektra
+počítala průběžně přímo v~FPGA každých $100\,\text{ms}$ a surová data se
+neukládala, klesly by nároky na paměť na přibližně $400\,\text{MB}$
+\cite[kap.~4.2.2]{DAQ_Belohrad}.
+
+Řešením je doplnit do FPGA zpracování signálu technikou softwarově
+definovaného rádia (SDR). Číslicově řízený oscilátor (NCO) posune
+pásmo zájmu do základního pásma, filtrace a decimace výrazně sníží
+objem dat a ze zbylých dat se průběžně počítá FFT \cite[kap.~3]{Zadani}.
+Operátoři by tak měli na výběr mezi surovými daty a rychle dostupnými
+spektry. Principy SDR popisuje následující kapitola.
 
 
 
 
 
-\section{Základy číslicového zpracování signálu}
-\subsection{vzorkování a kvantování}
-\subsection{Diskrétní Fourierova transformace}
-\subsection{Odhad spektra}
-\subsection{Charakteristiky a metriky signálu}
 
 
-\section{Softwarově definované radio}
+
+\section{Softwarově definované rádio}
+\label{sec:sdr}
+
+Softwarově definované rádio (SDR) je koncept z oblasti rádiové komunikace, ve kterém se signál převádí do číslicové podoby širokopásmovým převodníkem
+a zpracování na mezifrekvenci, v~základním pásmu i na úrovni bitového
+toku probíhá v~programovatelných procesorech \cite[s.~26]{Mitola1995}.
+Jeho charakteristickým znakem je umístění převodníku co nejblíže
+anténě a realizace funkcí rádia softwarem \cite[s.~27]{Mitola1995}.
+Jedním z~nejnáročnějších kroků je posun zvoleného pásma do základního
+pásma spolu s~filtrací a decimací (podrobněji vysvětleno v kap. \ref{sec:filtrace}). Pro svou výpočetní náročnost se
+proto často realizuje ve specializovaném hardwaru
+\cite[s.~31]{Mitola1995}.
+
+Řetězec měření spillu má se strukturou SDR mnoho společného. Roli
+antény zde plní fólie s~fotonásobičem, analogovou část tvoří ADC front-end (viz kap.~\ref{sec:analog}) a za převodníkem ADC již následuje výhradně číslicové zpracování. Stejně jako se rádio naladí na jinou stanici pouhou změnou softwaru \cite[s.~26]{Mitola1995}, volí se zde frekvence zájmu nastavením číslicově řízeného oscilátoru. Rozdíl je v~cíli zpracování. Rádio z~naladěného signálu získává přenášený obsah, například hlas nebo data \cite[s.~32]{Mitola1995}, zatímco zde se z~vybraného pásma počítá  spektrum . Úkolem je přímo v~FPGA vybrat z~datového toku ADC úzké pásmo v~okolí frekvence zájmu a průběžně z~něj počítat spektrum. Řetězec se proto skládá z~číslicově řízeného oscilátoru, komplexního směšovače, filtrace s~decimací a výpočtu FFT (obr.~\ref{fig:sdr_retezec}) \cite{Zadani}.
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[draft, width=0.8\textwidth]{pict/sdr_retezec.png}
+	\caption{Blokové schéma řetězce SDR. Každý blok zpracovává čtyři
+		vzorky v~jednom taktu.}
+	\label{fig:sdr_retezec}
+\end{figure}
 
 
-\subsection{Princip digitální down-konverze}
-\subsection{Numericky řízený oscilátor}
-\subsection{Komplexní směšovač}
+\subsection{Princip číslicové konverze dolů}
+\label{sec:ddc}
 
-
-\subsection{Filtrace a decimace}
-\subsubsection{FIR filtry}
-Finite Impulse Response (FIR) filtr je filtr, který má konečnou odezvu na jednotkový impuls. V rámci práce se bude jednat o digitální FIR filtr, takže jde o počet koeficietů ($h[n] = b_0 + b_1z^{-1} + b_2z^{-2} +\dots$), kterým se říká taps a jejich počet přímo odpovídá, kolik kroků bude trvat odezva na jednotkový impulz.
-
+Číslicová konverze dolů (DDC, Digital Down-Conversion) posune pásmo
+v~okolí zvolené frekvence $f_\text{NCO}$ do okolí nulové frekvence,
+tedy do základního pásma. Vynásobení signálu harmonickým signálem
+o~frekvenci $f_\text{NCO}$ posune jeho spektrum o~$\pm f_\text{NCO}$
+\cite[s.~515, rov.~(7.28)]{MeyerBaese2014}, což plyne ze vztahu
 \begin{equation}
-	h[n] = \sum_{i=0}^{N} b_i \cdot \delta[n-i] = 
-	\left\{
-	\begin{array}{ll}
-		b_n & 0 \leq n \leq N \\
-		0 & \mbox{otherwise}.
-	\end{array}
-	\right.
+	\cos a \cdot \cos b = \tfrac12\left[\cos(a-b) + \cos(a+b)\right].
 \end{equation}
-\subsubsection{CIC filtry}
-\subsubsection{decimace}
+Složku na součtu frekvencí lze snadno odfiltrovat. Rozdílová složka
+je ale problematická. Pokud je $f_\text{NCO} = 200\,\text{MHz}$,
+posune se složka signálu $201\,\text{MHz}$ na $201 - 200 = 1\,\text{MHz}$
+a složka $199\,\text{MHz}$ na $199 - 200 = -1\,\text{MHz}$. Protože je
+kosinus sudá funkce, platí $\cos(-x) = \cos(x)$, a obě složky se proto
+objeví na stejné frekvenci $1\,\text{MHz}$. Po vynásobení samotným
+kosinem tak nelze rozlišit, zda složka ležela nad, nebo pod
+$f_\text{NCO}$. Proto se signál násobí dvěma signály v~kvadratuře, kosinem
+a záporným sinem. Výsledkem je komplexní signál se složkou ve fázi
+($I$) a kvadraturní složkou ($Q$), který odpovídá násobení komplexní
+exponenciálou \cite[s.~516--517, obr.~7.35, 7.36]{MeyerBaese2014}
+\begin{equation}
+	y[n] = x[n]\, e^{-j 2\pi f_\text{NCO} n / f_s}.
+	\label{eq:ddc}
+\end{equation}
+Komplexní signál rozliší kladné i záporné frekvence, tedy složky nad
+i pod $f_\text{NCO}$.
+
+Za směšovačem následuje dolní propust, která ponechá jen úzké pásmo
+kolem nuly, a decimace, která sníží vzorkovací frekvenci
+\cite[s.~516--517]{MeyerBaese2014}. Protože komplexní signál se
+vzorkovací frekvencí $f_\text{out}$ pokrývá pásmo šířky $f_\text{out}$,
+určuje potřebný decimační činitel šířka sledovaného pásma.
 
 
-\subsection{FFT a streaming FFT}
-
-
-
-\section{Implementace v FPGA}
-\subsection{Aritmetika v pevné řádové čárce}
-\subsection{Paralelní zpracování více vzorků za takt}
-\subsection{Zdroje FPGA Arria V}
+%\subsection{Číslicově řízený oscilátor}
+%\label{sec:nco}
+%
+%Číslicově řízený oscilátor (NCO, Numerically Controlled Oscillator)
+%generuje vzorky funkcí $\cos$ a $\sin$ pro směšovač. Jeho základem je
+%fázový akumulátor, tedy registr, ke kterému se v~každém taktu přičte
+%konstantní přírůstek. Několik nejvyšších bitů akumulátoru slouží jako
+%adresa do tabulky hodnot funkce sinus \cite[s.~32, obr.~1.16]{MeyerBaese2014}.
+%Pro akumulátor o~šířce $P$ bitů a přírůstek $\Delta\varphi$ platí
+%\begin{equation}
+%	\varphi[n+1] = \left(\varphi[n] + \Delta\varphi\right) \bmod 2^{P}.
+%\end{equation}
+%Akumulátor přeteče, a vygeneruje tak jednu periodu, vždy po
+%$2^{P}/\Delta\varphi$ vzorcích. Generovaná frekvence a nejmenší krok
+%frekvence jsou proto
+%\begin{equation}
+%	f_\text{NCO} = \frac{\Delta\varphi}{2^{P}}\, f_s,
+%	\qquad
+%	\Delta f_\text{min} = \frac{f_s}{2^{P}}.
+%	\label{eq:nco}
+%\end{equation}
+%Například pro $P = 32$ a $f_s = 500\,\text{MSPS}$ je krok frekvence
+%přibližně $0{,}12\,\text{Hz}$.
+%
+%Fáze se pro adresu tabulky zkracuje na několik nejvyšších bitů a
+%hodnoty v~tabulce jsou celá čísla o~šířce $A$ bitů, například pro
+%$A = 8$ v~rozsahu $\pm 127$ \cite[kap.~4]{Zadani}. Celočíselná
+%implementace NCO vytváří ve spektru parazitní složky a jejich velikost
+%závisí na bitových šířkách i na zvolené frekvenci $f_\text{NCO}$.
+%Zadání proto hledá nejmenší bitové šířky a nejvhodnější frekvence NCO
+%pro každou frekvenci zájmu \cite[kap.~4]{Zadani}. Pokud se fáze
+%opakuje s~krátkou periodou, opakuje se i chyba zaokrouhlení a
+%soustředí se do několika výrazných spektrálních čar.
+%
+%Paměť pro tabulku je v~FPGA omezená. Protože je funkce sinus souměrná,
+%stačí uložit jen její část a zbytek odvodit změnou znaménka a obrácením
+%pořadí adres. Zadání takové architektury s~částečnou tabulkou výslovně
+%uvažuje a jejich porovnání je jedním z~cílů práce \cite[kap.~4]{Zadani}.
+%
+%Protože FPGA zpracovává čtyři vzorky v~jednom taktu
+%(viz kap.~\ref{sec:format_dat}), musí NCO v~každém taktu vytvořit čtyři
+%po sobě jdoucí fáze. Tvoří ho proto banka čtyř oscilátorů se společným
+%akumulátorem, jehož přírůstek je $4\Delta\varphi$. Výstupy jsou vůči
+%sobě posunuty o~$0$, $\Delta\varphi$, $2\Delta\varphi$ a $3\Delta\varphi$
+%\cite[kap.~4]{Zadani}.
+%
+%% ---------------------------------------------------------------------
+%\subsection{Komplexní směšovač}
+%\label{sec:smesovac}
+%
+%Komplexní směšovač realizuje vztah~\eqref{eq:ddc}. Protože je vstupní
+%signál reálný, rozpadá se komplexní násobení na dvě reálná násobení
+%\begin{equation}
+%	I[n] = x[n] \cos\varphi[n], \qquad Q[n] = -x[n] \sin\varphi[n]
+%\end{equation}
+%\cite[s.~516, obr.~7.35]{MeyerBaese2014}. Pro každý vzorek jsou tedy
+%potřeba dvě násobičky, a protože se v~každém taktu zpracují čtyři
+%vzorky, celkem osm. Výsledkem jsou čtyři komplexní vzorky za takt
+%\cite[kap.~4]{Zadani}. Šířka součinu je součtem šířek obou činitelů,
+%tedy $14 + A$ bitů. Kolik z~nich je skutečně potřeba přenášet dál,
+%určuje šum vstupního signálu.
+%
+%% ---------------------------------------------------------------------
+%\subsection{Filtrace a decimace}
+%\label{sec:filtrace}
+%
+%Decimace činitelem $R$ znamená ponechat jen každý $R$-tý vzorek. Nová
+%vzorkovací frekvence je $f_s/R$ a složky mimo nové pásmo by se při
+%decimaci překlopily do užitečného pásma. Tento aliasing je nevratný,
+%a decimaci proto musí předcházet filtr, který tyto složky potlačí
+%\cite[s.~305, obr.~5.1, 5.2]{MeyerBaese2014}. Při velkých decimačních
+%činitelích se decimace provádí ve více stupních
+%\cite[kap.~5.4]{MeyerBaese2014}.
+%
+%\subsubsection{FIR filtry}
+%
+%Filtr s~konečnou impulzní odezvou (FIR, Finite Impulse Response)
+%o~délce $L$ počítá výstup jako vážený součet posledních $L$ vstupních
+%vzorků:
+%\begin{equation}
+%	y[n] = \sum_{k=0}^{L-1} f[k]\, x[n-k],
+%	\qquad
+%	F(z) = \sum_{k=0}^{L-1} f[k]\, z^{-k},
+%\end{equation}
+%kde $f[k]$ jsou koeficienty filtru. Koeficienty jsou zároveň impulzní
+%odezvou filtru a označují se také jako váhy odboček (angl.
+%\emph{taps}) \cite[s.~180, rov.~(3.2), (3.4)]{MeyerBaese2014}.
+%Impulzní odezva je tedy po $L$ vzorcích nulová. Pokud jsou koeficienty
+%souměrné kolem středu, má filtr lineární fázovou charakteristiku
+%a všechny frekvence zpožďuje stejně \cite[kap.~3.2.2]{MeyerBaese2014}.
+%
+%Počet koeficientů určuje, jak strmý může být přechod mezi propustným
+%a nepropustným pásmem a jak silně filtr potlačí nežádoucí složky.
+%Zadání uvažuje filtry s~64 nebo 128 koeficienty a hledá jejich nejmenší
+%počet a mezní frekvenci, při nichž výsledné spektrum dosáhne SFDR
+%alespoň $65\,\text{dBFS}$ \cite[kap.~4]{Zadani}. V~FPGA musí být
+%koeficienty vyjádřeny celými čísly a jejich zaokrouhlení mění
+%frekvenční charakteristiku filtru \cite[s.~184]{MeyerBaese2014}.
+%
+%Při decimaci stačí počítat výstup filtru jen pro každý $R$-tý vzorek.
+%Toho využívá polyfázový rozklad filtru \cite[kap.~5.2]{MeyerBaese2014},
+%který zároveň umožňuje zpracovat více vzorků v~jednom taktu
+%(viz kap.~\ref{sec:paralelni}).
+%
+%\subsubsection{CIC filtry}
+%
+%Pro velké decimační činitele, jako je $10^5$ v~pásmu $43\,\text{kHz}$,
+%je vhodný filtr CIC (Cascaded Integrator-Comb), označovaný také jako
+%Hogenauerův filtr \cite[s.~317]{MeyerBaese2014}. Skládá se z~$S$
+%integrátorů, decimátoru a $S$ hřebenových článků. Místo násobiček
+%obsahuje jen sčítačky a odčítačky, a je proto v~FPGA velmi úsporný
+%\cite[s.~318]{MeyerBaese2014}. Pro zpoždění hřebenového článku $D = 1$
+%je jeho přenosová funkce
+%\begin{equation}
+%	F(z) = \left( \frac{1 - z^{-R}}{1 - z^{-1}} \right)^{S}
+%\end{equation}
+%\cite[kap.~5.3.2]{MeyerBaese2014}. Zesílení filtru při nulové
+%frekvenci je $(RD)^{S}$, a bitová šířka uvnitř filtru proto roste
+%o~$S \log_2(RD)$ bitů \cite[s.~321, rov.~(5.23)]{MeyerBaese2014}.
+%Propustné pásmo CIC filtru není ploché a ke svým okrajům klesá.
+%Za CIC filtr se proto zařazuje kompenzační FIR filtr, který tento pokles
+%vyrovná \cite[kap.~5.3.6]{MeyerBaese2014}.
+%
+%% ---------------------------------------------------------------------
+%\subsection{FFT a průběžný výpočet spektra}
+%\label{sec:fft}
+%
+%Spektrum decimovaného signálu se počítá diskrétní Fourierovou
+%transformací (viz kap.~\ref{…}) pomocí algoritmu FFT
+%\cite[kap.~6.2]{MeyerBaese2014}. Zadání požaduje FFT o~délce
+%$N = 4096$ nebo $8192$ bodů \cite[kap.~4]{Zadani}. Na rozdíl od výpočtu
+%nad uloženým záznamem zpracovává průběžná (streaming) FFT nepřetržitý
+%tok vzorků \cite[s.~458]{MeyerBaese2014} a na výstup posílá jen
+%amplitudy vybraných frekvencí a jejich okolí \cite[kap.~4]{Zadani}.
+%Vhodnou architekturu FFT pro FPGA popisuje kap.~\ref{…}.
+%
+%Šířka frekvenční přihrádky a doba výpočtu jednoho spektra závisí na
+%vzorkovací frekvenci po decimaci $f_\text{out}$:
+%\begin{equation}
+%	\Delta f = \frac{f_\text{out}}{N},
+%	\qquad
+%	T_\text{FFT} = \frac{N}{f_\text{out}}.
+%\end{equation}
+%Tab.~\ref{tab:sdr_parametry} uvádí tyto hodnoty pro obě pásma ze
+%zadání a $N = 4096$.
+%
+%\begin{table}[htbp]
+%	\centering
+%	\caption{Parametry řetězce SDR pro pásma ze zadání, $N = 4096$.}
+%	\label{tab:sdr_parametry}
+%	\begin{tabular}{lcc}
+%		\hline
+%		& okolí $200\,\text{MHz}$ & okolí $43\,\text{kHz}$ \\
+%		\hline
+%		Šířka pásma & $50\,\text{MHz}$ & $5\,\text{kHz}$ \\
+%		Decimační činitel $R$ & 10 & $10^5$ \\
+%		Vzorkovací frekvence $f_\text{out}$ & $50\,\text{MHz}$ & $5\,\text{kHz}$ \\
+%		Šířka přihrádky $\Delta f$ & $12{,}2\,\text{kHz}$ & $1{,}22\,\text{Hz}$ \\
+%		Doba jednoho spektra $T_\text{FFT}$ & $81{,}9\,\text{\textmu s}$ & $0{,}82\,\text{s}$ \\
+%		\hline
+%	\end{tabular}
+%\end{table}
+%
+%Úzké pásmo kolem $43\,\text{kHz}$ dává velmi jemné rozlišení, ale jedno
+%spektrum trvá déle, než je požadovaná perioda $100\,\text{ms}$
+%(viz kap.~\ref{sec:rezimy}). Volba délky FFT a šířky pásma je proto
+%kompromisem mezi frekvenčním a časovým rozlišením.
+%
+%
+%\section{Implementace v FPGA}
+%\subsection{Aritmetika v pevné řádové čárce}
+%\subsection{Paralelní zpracování více vzorků za takt}
+%\subsection{Zdroje FPGA Arria V}
 
 
 

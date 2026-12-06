@@ -40,6 +40,11 @@ M.~Martin~Nieto, E.~Balci, P.~Pacner, S.~Benitez~Berrocal, and D.~Belohrad.
 \newblock Engineering Specification SPSX-B-ES-0005, CERN, Geneva, May 2026.
 \newblock Verze 1.0, EDMS 3160611.
 
+\bibitem{Zadani}
+D.~Belohrad.
+\newblock {SPS SPILL} measurements based on {SDR}.
+\newblock Zadání práce, interní dokument CERN, 8.~6.~2026, 2026.
+
 \bibitem{N23}
 S.~Benitez, D.~Belohrad, S.~Burger, A.~Goldblatt, M.~Mart{\'\i}n, S.~Mazzoni,
   and F.~Roncarolo.
@@ -106,11 +111,6 @@ Accelerators.
 \newblock URL:
   \url{<https://home.cern/science/accelerators/large-hadron-collider>}.
 
-\bibitem{Zadani}
-D.~Belohrad.
-\newblock {SPS SPILL} measurements based on {SDR}.
-\newblock Zadání práce, interní dokument CERN, 8.~6.~2026, 2026.
-
 \bibitem{FSMstatus2023}
 D.~Belohrad, S.~Ben{\'\i}tez~Berrocal, S.~Burger, E.~Calvo~Giraldo,
   E.~Effinger, A.~Goldblatt, M.~Mart{\'\i}n~Nieto, S.~Mazzoni, and
@@ -139,5 +139,20 @@ S.~Navas et~al.
 \newblock Particle Data Group.
 \newblock \href {https://doi.org/10.1103/PhysRevD.110.030001}
   {\path{doi:10.1103/PhysRevD.110.030001}}.
+
+\bibitem{Mitola1995}
+J.~Mitola.
+\newblock The software radio architecture.
+\newblock {\em IEEE Communications Magazine}, 33(5):26--38, 1995.
+\newblock \href {https://doi.org/10.1109/35.393001}
+  {\path{doi:10.1109/35.393001}}.
+
+\bibitem{MeyerBaese2014}
+U.~Meyer-Baese.
+\newblock {\em Digital Signal Processing with Field Programmable Gate Arrays}.
+\newblock Signals and Communication Technology. Springer, Berlin, Heidelberg, 4
+  edition, 2014.
+\newblock \href {https://doi.org/10.1007/978-3-642-45309-0}
+  {\path{doi:10.1007/978-3-642-45309-0}}.
 
 \end{thebibliography}
