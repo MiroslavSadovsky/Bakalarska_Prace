@@ -3,23 +3,9 @@
 \bibitem{rf_cavity_pict}
 Maximilien Brice.
 \newblock {SPS RF accelerating cavities removed from the tunnel of the
-  accelerator}.
-\newblock 2019.
+  accelerator}, 2019.
 \newblock General Photo.
 \newblock URL: \url{https://cds.cern.ch/record/2658182}.
-
-\bibitem{LHCcloser}
-
-
-\bibitem{Holzer2018}
-B.~J. Holzer.
-\newblock Transverse beam dynamics.
-\newblock In R.~Bailey, editor, {\em Proceedings of the CAS--CERN Accelerator
-  School: Free Electron Lasers and Energy Recovery Linacs}, volume 1/2018 of
-  {\em CERN Yellow Reports: School Proceedings}, pages 145--176, Geneva, 2018.
-  CERN.
-\newblock \href {https://doi.org/10.23730/CYRSP-2018-001.145}
-  {\path{doi:10.23730/CYRSP-2018-001.145}}.
 
 \bibitem{wiki_sextupole}
 Sextupole magnets.
@@ -64,7 +50,8 @@ F.~Tecker.
 F.~M. Velotti, W.~Bartmann, T.~Bohl, C.~Bracco, K.~Cornelis, M.~Fraser,
   B.~Goddard, V.~Kain, and L.~Stoel.
 \newblock Characterisation of the {SPS} slow-extraction parameters.
-\newblock In {\em Proceedings of IPAC2016}, Busan, Korea, 2016.
+\newblock In {\em Proceedings of IPAC2016}, pages 3918--3921, Busan, Korea,
+  2016.
 \newblock Paper THPOR055.
 \newblock URL: \url{https://cds.cern.ch/record/2207488}.
 
@@ -74,6 +61,16 @@ How an accelerator works.
 \newblock URL:
   \url{<https://home.cern/science/accelerators/how-accelerator-works>}.
 
+\bibitem{Holzer2018}
+B.~J. Holzer.
+\newblock Transverse beam dynamics.
+\newblock In R.~Bailey, editor, {\em Proceedings of the CAS--CERN Accelerator
+  School: Free Electron Lasers and Energy Recovery Linacs}, volume 1/2018 of
+  {\em CERN Yellow Reports: School Proceedings}, pages 145--176, Geneva, 2018.
+  CERN.
+\newblock \href {https://doi.org/10.23730/CYRSP-2018-001.145}
+  {\path{doi:10.23730/CYRSP-2018-001.145}}.
+
 \bibitem{Etisken2023}
 O.~Etisken, F.~Antoniou, Y.~Papaphilippou, T.~Tydecks, F.~Zimmermann, A.~K.
   Ciftci, and K.~Oide.
@@ -82,6 +79,13 @@ O.~Etisken, F.~Antoniou, Y.~Papaphilippou, T.~Tydecks, F.~Zimmermann, A.~K.
 \newblock {\em Physical Review Accelerators and Beams}, 26(8):081601, 2023.
 \newblock \href {https://doi.org/10.1103/PhysRevAccelBeams.26.081601}
   {\path{doi:10.1103/PhysRevAccelBeams.26.081601}}.
+
+\bibitem{LHCcloser}
+X.~Cid~Vidal and R.~Cid~Manzano.
+\newblock Taking a closer look at {LHC}: Quadrupole magnets.
+\newblock
+  \url{https://www.lhc-closer.es/webapp/files/1435504123_b887b3b5c6aab9b0259320ea21935bbd.png}.
+\newblock [cit. 2026-12-03].
 
 \bibitem{Bryant1994}
 P.~J. Bryant.
@@ -100,16 +104,35 @@ P.~J. Bryant.
   \url{<https://home.cern/science/accelerators/accelerator-complex/>}.
 
 \bibitem{gml_prednaska}
-Accelerators.
-\newblock [online], 11 2026.
+J.~Jaluvka and T.~Dokoupil.
+\newblock Cern.
+\newblock [online], prezentace, 10. 11. 2026, 11 2026.
 \newblock URL:
   \url{<https://www.gml.cz/uploads/2026-11-10%20-%20Prezentace%20CERN%20Jiri%20Jaluvka%2C%20Tomas%20Dokoupil.pdf>}.
 
 \bibitem{cern_LHC}
-Accelerators.
+{CERN}.
+\newblock The large hadron collider.
 \newblock [online], 11 2026.
 \newblock URL:
   \url{<https://home.cern/science/accelerators/large-hadron-collider>}.
+
+\bibitem{MeyerBaese2014}
+U.~Meyer-Baese.
+\newblock {\em Digital Signal Processing with Field Programmable Gate Arrays}.
+\newblock Signals and Communication Technology. Springer, Berlin, Heidelberg, 4
+  edition, 2014.
+\newblock \href {https://doi.org/10.1007/978-3-642-45309-0}
+  {\path{doi:10.1007/978-3-642-45309-0}}.
+
+\bibitem{KesterMT003}
+Walt Kester.
+\newblock Understand {SINAD}, {ENOB}, {SNR}, {THD}, {THD + N}, and {SFDR} so
+  you don't get lost in the noise floor.
+\newblock Tutorial MT-003, Rev.~A, October 2008.
+\newblock [cit. 2026-12-19].
+\newblock URL:
+  \url{https://www.analog.com/media/en/training-seminars/tutorials/MT-003.pdf}.
 
 \bibitem{FSMstatus2023}
 D.~Belohrad, S.~Ben{\'\i}tez~Berrocal, S.~Burger, E.~Calvo~Giraldo,
@@ -146,13 +169,5 @@ J.~Mitola.
 \newblock {\em IEEE Communications Magazine}, 33(5):26--38, 1995.
 \newblock \href {https://doi.org/10.1109/35.393001}
   {\path{doi:10.1109/35.393001}}.
-
-\bibitem{MeyerBaese2014}
-U.~Meyer-Baese.
-\newblock {\em Digital Signal Processing with Field Programmable Gate Arrays}.
-\newblock Signals and Communication Technology. Springer, Berlin, Heidelberg, 4
-  edition, 2014.
-\newblock \href {https://doi.org/10.1007/978-3-642-45309-0}
-  {\path{doi:10.1007/978-3-642-45309-0}}.
 
 \end{thebibliography}

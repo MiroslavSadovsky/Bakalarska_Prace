@@ -1,0 +1,62 @@
+\documentclass[tikz, border=5pt]{standalone}
+\usetikzlibrary{positioning}
+
+\begin{document}
+	
+
+
+%zaklad schematu
+%\begin{figure}[htbp]
+%	\centering
+%	\begin{tikzpicture}
+%		% sem přijde kreslení
+%	\end{tikzpicture}
+%	\caption{}
+%	\label{}
+%\end{figure}
+
+%blok
+%\node[možnosti] (jméno) {text};
+
+
+
+% =====================================================================
+% VZHLED BLOKU
+% =====================================================================
+% Možnosti se píšou do [ ] za draw, oddělené čárkou:
+%   \node[draw, možnost1, možnost2=hodnota] (jméno) {text};
+%
+% minimum width=16mm    ... blok nejméně 16 mm široký
+% minimum height=9mm    ... blok nejméně 9 mm vysoký
+% rounded corners=2pt   ... zaoblené rohy
+% thick                 ... silnější čára rámečku
+% align=center          ... povolí víc řádků textu (zalomení \\),
+%                           zarovnané na střed
+%
+% "minimum" = delší text blok rozšíří, kratší ho nezmenší
+%             -> všechny bloky mají stejnou výchozí velikost
+%
+% Jména uzlů rozlišují velká a malá písmena: (ADC) není (adc).
+% V třídě standalone nepoužívat figure (neumí plovoucí objekty).
+%
+% ÚKOL:
+%   1) přidat bloku ADC výše uvedené možnosti, doladit hodnoty podle oka
+%   2) přidat druhý blok: banka NCO, dvouřádkový text "banka" + "4 NCO"
+%      (zalomení \\, nutné align=center)
+%   Bloky se zatím nakreslí přes sebe, rozmístění je v kroku 3.
+% =====================================================================
+
+
+
+
+
+\begin{figure}[htbp]
+	\centering
+	\begin{tikzpicture}
+			\node[draw] (ADC) {ADC};
+		\end{tikzpicture}
+	\caption{}
+	\label{}
+\end{figure}
+
+\end{document}

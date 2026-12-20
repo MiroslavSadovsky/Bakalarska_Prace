@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.27)  6 DEC 2026 19:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.27)  20 DEC 2026 20:10
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -422,30 +422,363 @@ LaTeX Info: Redefining \Relbar on input line 970.
 LaTeX Info: Redefining \[ on input line 2965.
 LaTeX Info: Redefining \] on input line 2966.
 )
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen190
+\captionmargin=\dimen191
+\caption@leftmargin=\dimen192
+\caption@rightmargin=\dimen193
+\caption@width=\dimen194
+\caption@indent=\dimen195
+\caption@parindent=\dimen196
+\caption@hangindent=\dimen197
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count328
+\c@continuedfloat=\count329
+Package caption Info: hyperref package is loaded.
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count330
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count331
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
+sty
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
+y
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-common.tex
+\pgfutil@everybye=\toks30
+\pgfutil@tempdima=\dimen198
+\pgfutil@tempdimb=\dimen199
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-latex.def
+\pgfutil@abb=\box66
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
+code.tex
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
+))
+Package: pgf 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
+sty
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
+sty
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s.code.tex
+Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex
+\pgfkeys@pathtoks=\toks31
+\pgfkeys@temptoks=\toks32
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+libraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks33
+))
+\pgf@x=\dimen256
+\pgf@y=\dimen257
+\pgf@xa=\dimen258
+\pgf@ya=\dimen259
+\pgf@xb=\dimen260
+\pgf@yb=\dimen261
+\pgf@xc=\dimen262
+\pgf@yc=\dimen263
+\pgf@xd=\dimen264
+\pgf@yd=\dimen265
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count332
+\c@pgf@countb=\count333
+\c@pgf@countc=\count334
+\c@pgf@countd=\count335
+\t@pgf@toka=\toks34
+\t@pgf@tokb=\toks35
+\t@pgf@tokc=\toks36
+\pgf@sys@id@count=\count336
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
+fg
+File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-pdftex.def
+File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-common-pdf.def
+File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+ssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfsyssoftpath@smallbuffer@items=\count337
+\pgfsyssoftpath@bigbuffer@items=\count338
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+sprotocol.code.tex
+File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+e.code.tex
+Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
+code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
+r.code.tex
+\pgfmath@dimen=\dimen266
+\pgfmath@count=\count339
+\pgfmath@box=\box67
+\pgfmath@toks=\toks37
+\pgfmath@stack@operand=\toks38
+\pgfmath@stack@operation=\toks39
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.basic.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.trigonometric.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.random.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.comparison.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.base.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.round.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.misc.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.integerarithmetics.code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
+code.tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
+.code.tex
+\c@pgfmathroundto@lastzeros=\count340
+))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
+tex)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epoints.code.tex
+File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@picminx=\dimen267
+\pgf@picmaxx=\dimen268
+\pgf@picminy=\dimen269
+\pgf@picmaxy=\dimen270
+\pgf@pathminx=\dimen271
+\pgf@pathmaxx=\dimen272
+\pgf@pathminy=\dimen273
+\pgf@pathmaxy=\dimen274
+\pgf@xx=\dimen275
+\pgf@xy=\dimen276
+\pgf@yx=\dimen277
+\pgf@yy=\dimen278
+\pgf@zx=\dimen279
+\pgf@zy=\dimen280
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@path@lastx=\dimen281
+\pgf@path@lasty=\dimen282
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathusage.code.tex
+File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@shorten@end@additional=\dimen283
+\pgf@shorten@start@additional=\dimen284
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+escopes.code.tex
+File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfpic=\box68
+\pgf@hbox=\box69
+\pgf@layerbox@main=\box70
+\pgf@picture@serial@count=\count341
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+egraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgflinewidth=\dimen285
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransformations.code.tex
+File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@pt@x=\dimen286
+\pgf@pt@y=\dimen287
+\pgf@pt@temp=\dimen288
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+equick.code.tex
+File: pgfcorequick.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eobjects.code.tex
+File: pgfcoreobjects.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+earrows.code.tex
+File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfarrowsep=\dimen289
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eshade.code.tex
+File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@max=\dimen290
+\pgf@sys@shading@range@num=\count342
+\pgf@shadingcount=\count343
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eimage.code.tex
+File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eexternal.code.tex
+File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfexternal@startupbox=\box71
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+elayers.code.tex
+File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransparency.code.tex
+File: pgfcoretransparency.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epatterns.code.tex
+File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+erdf.code.tex
+File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+shapes.code.tex
+File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfnodeparttextbox=\box72
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+plot.code.tex
+File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-0-65.sty
+Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
+\pgf@nodesepstart=\dimen291
+\pgf@nodesepend=\dimen292
+)
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-1-18.sty
+Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
+y
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
+ty
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
+code.tex
+Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
+\pgffor@iter=\dimen293
+\pgffor@skip=\dimen294
+\pgffor@stack=\toks40
+\pgffor@toks=\toks41
+))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z\tikz.code.tex
+Package: tikz 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@plot@mark@count=\count344
+\pgfplotmarksize=\dimen295
+)
+\tikz@lastx=\dimen296
+\tikz@lasty=\dimen297
+\tikz@lastxsaved=\dimen298
+\tikz@lastysaved=\dimen299
+\tikz@lastmovetox=\dimen300
+\tikz@lastmovetoy=\dimen301
+\tikzleveldistance=\dimen302
+\tikzsiblingdistance=\dimen303
+\tikz@figbox=\box73
+\tikz@figbox@bg=\box74
+\tikz@tempbox=\box75
+\tikz@tempbox@bg=\box76
+\tikztreelevel=\count345
+\tikznumberofchildren=\count346
+\tikznumberofcurrentchild=\count347
+\tikz@fig@count=\count348
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+matrix.code.tex
+File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfmatrixcurrentrow=\count349
+\pgfmatrixcurrentcolumn=\count350
+\pgf@matrix@numberofcolumns=\count351
+)
+\tikz@expandcount=\count352
+
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
-\lst@mode=\count328
-\lst@gtempboxa=\box66
-\lst@token=\toks30
-\lst@length=\count329
-\lst@currlwidth=\dimen190
-\lst@column=\count330
-\lst@pos=\count331
-\lst@lostspace=\dimen191
-\lst@width=\dimen192
-\lst@newlines=\count332
-\lst@lineno=\count333
-\lst@maxwidth=\dimen193
+\lst@mode=\count353
+\lst@gtempboxa=\box77
+\lst@token=\toks42
+\lst@length=\count354
+\lst@currlwidth=\dimen304
+\lst@column=\count355
+\lst@pos=\count356
+\lst@lostspace=\dimen305
+\lst@width=\dimen306
+\lst@newlines=\count357
+\lst@lineno=\count358
+\lst@maxwidth=\dimen307
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 )
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\lst@fmtcurrindent=\dimen194
-\lst@newlinesensured=\count334
-\c@lstnumber=\count335
-\lst@skipnumbers=\count336
-\lst@framebox=\box67
+\lst@fmtcurrindent=\dimen308
+\lst@newlinesensured=\count359
+\c@lstnumber=\count360
+\lst@skipnumbers=\count361
+\lst@framebox=\box78
 )
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
@@ -463,14 +796,14 @@ Package: thesis 2025/09/25v4.13LaTeX document class
 
 Styl 'thesis.sty' pro psani kvalifikacnich praci v(4.13) na VUT v Brne
 
-\type@semestral=\count337
-\type@bachelor=\count338
-\type@diploma=\count339
-\type@treatise=\count340
-\type@phd=\count341
-\lang@czech=\count342
-\lang@slovak=\count343
-\lang@english=\count344
+\type@semestral=\count362
+\type@bachelor=\count363
+\type@diploma=\count364
+\type@treatise=\count365
+\type@phd=\count366
+\lang@czech=\count367
+\lang@slovak=\count368
+\lang@english=\count369
 
 LaTeX Warning: Typ prace zmenen na semestralni/Document type changed to semestr
 al.
@@ -482,7 +815,7 @@ input line 200.
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
 Package: babel 2026/09/09 v26.12 The multilingual framework for LuaLaTeX, pdfLa
 TeX and XeLaTeX
-\babel@savecnt=\count345
+\babel@savecnt=\count370
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
 ne 2095.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
@@ -497,12 +830,12 @@ LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?)
 on input line 2103.
 LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
 on input line 2128.
-\U@D=\dimen195
+\U@D=\dimen309
 \l@unhyphenated=\language79
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
-\bbl@readstream=\read2
-\bbl@dirlevel=\count346
+\bbl@readstream=\read3
+\bbl@dirlevel=\count371
 Package babel Info: Configuration files are deprecated, as
 (babel)             they can break document portability.
 (babel)             Reported on input line 4331.
@@ -524,7 +857,7 @@ Package babel Info: Importing font and identification data for 'czech'
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/babel-czech\czech.ldf
 Language: czech 2008/07/06 v3.1a Czech support from the babel system
 Package babel Info: Making " an active character on input line 172.
-\cs@wordlen=\count347
+\cs@wordlen=\count372
 Package babel Info: Making - an active character on input line 226.
 )
 Package babel Info: Importing font and identification data for 'english'
@@ -960,18 +1293,18 @@ Package: geometry 2026/03/07 v6.0 Page Geometry
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
-\Gm@cnth=\count348
-\Gm@cntv=\count349
-\c@Gm@tempcnt=\count350
-\Gm@bindingoffset=\dimen196
-\Gm@wd@mp=\dimen197
-\Gm@odd@mp=\dimen198
-\Gm@even@mp=\dimen199
-\Gm@layoutwidth=\dimen256
-\Gm@layoutheight=\dimen257
-\Gm@layouthoffset=\dimen258
-\Gm@layoutvoffset=\dimen259
-\Gm@dimlist=\toks31
+\Gm@cnth=\count373
+\Gm@cntv=\count374
+\c@Gm@tempcnt=\count375
+\Gm@bindingoffset=\dimen310
+\Gm@wd@mp=\dimen311
+\Gm@odd@mp=\dimen312
+\Gm@even@mp=\dimen313
+\Gm@layoutwidth=\dimen314
+\Gm@layoutheight=\dimen315
+\Gm@layouthoffset=\dimen316
+\Gm@layoutvoffset=\dimen317
+\Gm@dimlist=\toks43
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
 \symupgreek=\mathgroup4
@@ -981,53 +1314,53 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdft
 ex.def
 File: l3backend-pdftex.def 2026-08-10 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count351
+\l__color_backend_stack_int=\count376
 ) (template-thesis.aux (text/introduction.aux) (text/objectives.aux)
 (text/solution.aux) (text/results.aux) (text/conclusion.aux)
 (text/bibliography.aux) (text/abbreviation.aux) (text/appendix.aux))
 \openout1 = `template-thesis.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 127.
-LaTeX Font Info:    ... okay on input line 127.
-LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 127.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 130.
+LaTeX Font Info:    ... okay on input line 130.
+LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 130.
 LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 1
-27.
+30.
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/cbfonts-fd\lgrcmr.fd
 File: lgrcmr.fd 2017/07/29 v1.2 Greek European Computer Regular
 )
-LaTeX Font Info:    ... okay on input line 127.
+LaTeX Font Info:    ... okay on input line 130.
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
 ii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count352
-\scratchdimen=\dimen260
-\scratchbox=\box68
-\nofMPsegments=\count353
-\nofMParguments=\count354
-\everyMPshowfont=\toks32
-\MPscratchCnt=\count355
-\MPscratchDim=\dimen261
-\MPnumerator=\count356
-\makeMPintoPDFobject=\count357
-\everyMPtoPDFconversion=\toks33
+\scratchcounter=\count377
+\scratchdimen=\dimen318
+\scratchbox=\box79
+\nofMPsegments=\count378
+\nofMParguments=\count379
+\everyMPshowfont=\toks44
+\MPscratchCnt=\count380
+\MPscratchDim=\dimen319
+\MPnumerator=\count381
+\makeMPintoPDFobject=\count382
+\everyMPtoPDFconversion=\toks45
 )
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
 ase.sty
@@ -1039,10 +1372,10 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 127.
+Package hyperref Info: Link coloring OFF on input line 130.
  (template-thesis.out) (template-thesis.out)
-\@outlinefile=\write3
-\openout3 = `template-thesis.out'.
+\@outlinefile=\write4
+\openout4 = `template-thesis.out'.
 
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
@@ -1058,7 +1391,10 @@ Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 )
 Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 ))
-\c@lstlisting=\count358
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+\c@lstlisting=\count383
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1100,10 +1436,10 @@ Package babel Info: Main language set to 'english'.
 
 pdfTeX warning: pdflatex.exe (file ./pdf/TitulniList_color.pdf): PDF inclusion:
  found PDF version <1.7>, but at most version <1.5> allowed
-<pdf/TitulniList_color.pdf, id=168, 597.51233pt x 845.0471pt>
+<pdf/TitulniList_color.pdf, id=203, 597.51233pt x 845.0471pt>
 File: pdf/TitulniList_color.pdf Graphic file (type pdf)
 <use pdf/TitulniList_color.pdf>
-Package pdftex.def Info: pdf/TitulniList_color.pdf  used on input line 142.
+Package pdftex.def Info: pdf/TitulniList_color.pdf  used on input line 145.
 (pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
 
 
@@ -1113,31 +1449,31 @@ pdfTeX warning: pdflatex.exe (file ./pdf/TitulniList_color.pdf): PDF inclusion:
 
 pdfTeX warning: pdflatex.exe (file ./pdf/TitulniList_color.pdf): PDF inclusion:
  found PDF version <1.7>, but at most version <1.5> allowed
-<pdf/TitulniList_color.pdf, id=170, page=1, 597.51233pt x 845.0471pt>
+<pdf/TitulniList_color.pdf, id=205, page=1, 597.51233pt x 845.0471pt>
 File: pdf/TitulniList_color.pdf Graphic file (type pdf)
 <use pdf/TitulniList_color.pdf, page 1>
 Package pdftex.def Info: pdf/TitulniList_color.pdf , page1 used on input line 1
-42.
+45.
 (pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
 File: pdf/TitulniList_color.pdf Graphic file (type pdf)
 <use pdf/TitulniList_color.pdf, page 1>
 Package pdftex.def Info: pdf/TitulniList_color.pdf , page1 used on input line 1
-42.
+45.
 (pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
 File: pdf/TitulniList_color.pdf Graphic file (type pdf)
 <use pdf/TitulniList_color.pdf, page 1>
 Package pdftex.def Info: pdf/TitulniList_color.pdf , page1 used on input line 1
-42.
+45.
 (pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
 File: pdf/TitulniList_color.pdf Graphic file (type pdf)
 <use pdf/TitulniList_color.pdf, page 1>
 Package pdftex.def Info: pdf/TitulniList_color.pdf , page1 used on input line 1
-42.
+45.
 (pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
 File: pdf/TitulniList_color.pdf Graphic file (type pdf)
 <use pdf/TitulniList_color.pdf, page 1>
 Package pdftex.def Info: pdf/TitulniList_color.pdf , page1 used on input line 1
-42.
+45.
 (pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
 [1
 
@@ -1148,10 +1484,10 @@ Package pdftex.def Info: pdf/TitulniList_color.pdf , page1 used on input line 1
 
 pdfTeX warning: pdflatex.exe (file ./pdf/Zadani_color.pdf): PDF inclusion: foun
 d PDF version <1.7>, but at most version <1.5> allowed
-<pdf/Zadani_color.pdf, id=189, 597.51233pt x 845.0471pt>
+<pdf/Zadani_color.pdf, id=224, 597.51233pt x 845.0471pt>
 File: pdf/Zadani_color.pdf Graphic file (type pdf)
 <use pdf/Zadani_color.pdf>
-Package pdftex.def Info: pdf/Zadani_color.pdf  used on input line 150.
+Package pdftex.def Info: pdf/Zadani_color.pdf  used on input line 153.
 (pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
 
 
@@ -1161,26 +1497,26 @@ d PDF version <1.7>, but at most version <1.5> allowed
 
 pdfTeX warning: pdflatex.exe (file ./pdf/Zadani_color.pdf): PDF inclusion: foun
 d PDF version <1.7>, but at most version <1.5> allowed
-<pdf/Zadani_color.pdf, id=191, page=1, 597.51233pt x 845.0471pt>
+<pdf/Zadani_color.pdf, id=226, page=1, 597.51233pt x 845.0471pt>
 File: pdf/Zadani_color.pdf Graphic file (type pdf)
 <use pdf/Zadani_color.pdf, page 1>
-Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 150.
+Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 153.
 (pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
 File: pdf/Zadani_color.pdf Graphic file (type pdf)
 <use pdf/Zadani_color.pdf, page 1>
-Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 150.
+Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 153.
 (pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
 File: pdf/Zadani_color.pdf Graphic file (type pdf)
 <use pdf/Zadani_color.pdf, page 1>
-Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 150.
+Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 153.
 (pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
 File: pdf/Zadani_color.pdf Graphic file (type pdf)
 <use pdf/Zadani_color.pdf, page 1>
-Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 150.
+Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 153.
 (pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
 File: pdf/Zadani_color.pdf Graphic file (type pdf)
 <use pdf/Zadani_color.pdf, page 1>
-Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 150.
+Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 153.
 (pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
 [3
 
@@ -1188,48 +1524,48 @@ Package pdftex.def Info: pdf/Zadani_color.pdf , page1 used on input line 150.
 
 ]
 LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
-59.
+62.
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 1
-59.
+62.
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )<<ot1.cmap>>
 LaTeX Font Info:    Trying to load font information for OML+lmm on input line 1
-59.
+62.
  (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )<<oml.cmap>>
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-159.
+162.
  (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )<<oms.cmap>>
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-159.
+162.
  (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 159.
+(Font)              <12> on input line 162.
 <<omx.cmap>>
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 159.
+(Font)              <8> on input line 162.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 159.
+(Font)              <6> on input line 162.
 <<lgr.cmap>>
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 159.
+(Font)              <10> on input line 162.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 159.
+(Font)              <7> on input line 162.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 159.
+(Font)              <5> on input line 162.
 LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 1
-59.
+62.
 
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -1242,7 +1578,7 @@ File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 
 ]
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 1
-65.
+68.
  (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -1256,36 +1592,43 @@ c}{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}]
 
 ]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 42.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 52.
 )
-\tf@toc=\write4
-\openout4 = `template-thesis.toc'.
+\tf@toc=\write5
+\openout5 = `template-thesis.toc'.
 
- [14] (template-thesis.lof)
-\tf@lof=\write5
-\openout5 = `template-thesis.lof'.
+ [14] (template-thesis.lof
+Overfull \hbox (8.5585pt too wide) in paragraph at lines 4--4
+ [][] [][]\T1/lmr/m/n/12 Kvadrupólové mag-nety. Ve sché-matu (a) zná-zor¬ují £e
+rné ²ipky silo£áry 
+ []
+
+)
+\tf@lof=\write6
+\openout6 = `template-thesis.lof'.
 
  [15
 
-]
-[16
+] [16
 
 ] (template-thesis.lot)
-\tf@lot=\write6
-\openout6 = `template-thesis.lot'.
+\tf@lot=\write7
+\openout7 = `template-thesis.lot'.
 
- [17] [18
+ [17{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.
+enc}{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}
+] [18
 
 ] (template-thesis.loa)
-\tf@loa=\write7
-\openout7 = `template-thesis.loa'.
+\tf@loa=\write8
+\openout8 = `template-thesis.loa'.
 
  [19] [20
 
 ]
 (template-thesis.lol)
-\tf@lol=\write8
-\openout8 = `template-thesis.lol'.
+\tf@lol=\write9
+\openout9 = `template-thesis.lol'.
 
  [21] [22
 
@@ -1295,234 +1638,235 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <12> not available
  (text/introduction.tex [23
 
 
-{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}
-{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}]
-<pict/SPS_rf_cavity.jpg, id=442, 77.58118pt x 50.93991pt>
+]
+<pict/SPS_rf_cavity.jpg, id=480, 77.58118pt x 50.93991pt>
 File: pict/SPS_rf_cavity.jpg Graphic file (type jpg)
 <use pict/SPS_rf_cavity.jpg>
 Package pdftex.def Info: pict/SPS_rf_cavity.jpg  used on input line 42.
 (pdftex.def)             Requested size: 341.43439pt x 224.23962pt.
  [24 <./pict/SPS_rf_cavity.jpg>]
-<pict/quadrupole_diagram.png, id=460, 214.76462pt x 188.8565pt>
+<pict/quadrupole_diagram.png, id=499, 214.76462pt x 188.8565pt>
 File: pict/quadrupole_diagram.png Graphic file (type png)
 <use pict/quadrupole_diagram.png>
-Package pdftex.def Info: pict/quadrupole_diagram.png  used on input line 78.
-(pdftex.def)             Requested size: 256.07742pt x 225.20021pt.
- [25 <./pict/quadrupole_diagram.png>]
-<pict/quadrupole_holzer2018.png, id=480, 377.41pt x 235.88126pt>
+Package pdftex.def Info: pict/quadrupole_diagram.png  used on input line 82.
+(pdftex.def)             Requested size: 204.85803pt x 180.15613pt.
+<pict/quadrupole_holzer2018.png, id=503, 377.41pt x 235.88126pt>
 File: pict/quadrupole_holzer2018.png Graphic file (type png)
 <use pict/quadrupole_holzer2018.png>
-Package pdftex.def Info: pict/quadrupole_holzer2018.png  used on input line 98.
+Package pdftex.def Info: pict/quadrupole_holzer2018.png  used on input line 89.
 
-(pdftex.def)             Requested size: 341.43439pt x 213.39613pt.
-<pict/Magnetic_field_of_an_idealized_sextupole.png, id=486, 433.62pt x 433.62pt
+(pdftex.def)             Requested size: 204.85803pt x 128.03624pt.
+ [25 <./pict/quadrupole_diagram.png> <./pict/quadrupole_holzer2018.png>]
+<pict/Magnetic_field_of_an_idealized_sextupole.png, id=529, 433.62pt x 433.62pt
 >
 File: pict/Magnetic_field_of_an_idealized_sextupole.png Graphic file (type png)
 
 <use pict/Magnetic_field_of_an_idealized_sextupole.png>
 Package pdftex.def Info: pict/Magnetic_field_of_an_idealized_sextupole.png  use
-d on input line 119.
+d on input line 127.
 (pdftex.def)             Requested size: 213.39568pt x 213.39536pt.
- [26 <./pict/quadrupole_holzer2018.png>]
-<pict/cern_accelerator_complex.png, id=503, 5591.7708pt x 4552.5282pt>
+ [26 <./pict/Magnetic_field_of_an_idealized_sextupole.png>]
+Overfull \hbox (5.7386pt too wide) in paragraph at lines 142--143
+[]\T1/lmr/m/n/12 ƒástice se urych-lují pro r·zné ex-per-i-menty, které vyºadují
+ aby m¥ly ur£ité parame-
+ []
+
+<pict/cern_accelerator_complex.png, id=546, 5591.7708pt x 4552.5282pt>
 File: pict/cern_accelerator_complex.png Graphic file (type png)
 <use pict/cern_accelerator_complex.png>
 Package pdftex.def Info: pict/cern_accelerator_complex.png  used on input line 
-138.
+146.
 (pdftex.def)             Requested size: 426.79137pt x 347.46841pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [27 <./pict/Magnetic_field_of_an_idealized_sextupole.png>] [28 <./pict/cern_ac
-celerator_complex.png (PNG copy)>]
-<pict/separatrix_diagram.png, id=530, 258.9675pt x 256.70906pt>
+[27] [28 <./pict/cern_accelerator_complex.png (PNG copy)>]
+<pict/separatrix_diagram.png, id=574, 258.9675pt x 256.70906pt>
 File: pict/separatrix_diagram.png Graphic file (type png)
 <use pict/separatrix_diagram.png>
-Package pdftex.def Info: pict/separatrix_diagram.png  used on input line 162.
+Package pdftex.def Info: pict/separatrix_diagram.png  used on input line 170.
 (pdftex.def)             Requested size: 213.39568pt x 211.54471pt.
- [29]
-Overfull \hbox (0.4056pt too wide) in paragraph at lines 185--186
+ [29 <./pict/separatrix_diagram.png>]
+Overfull \hbox (0.4056pt too wide) in paragraph at lines 200--201
 []\T1/lmr/m/n/12 Kvalita spillu se ob-vykle vy-jad°uje tzv. duty fac-torem, kte
 rý porovnává pr·m¥rný
  []
 
-[30 <./pict/separatrix_diagram.png>] [31]
-Overfull \hbox (1.85057pt too wide) in paragraph at lines 237--238
-[]\T1/lmr/bx/n/12 diamond Beam Loss Mon-i-tor \T1/lmr/m/n/12 - dia-man-tový de-
-tek-tor (dBLM), který pracuje
+[30]
+Overfull \hbox (18.30585pt too wide) in paragraph at lines 242--243
+\T1/lmr/m/n/12 P°i p°evád¥ní anal-o-gov-ého signálu do dig-itální podoby je za-
+pot°ebí analogov¥-digitálního
  []
 
-<pict/SPILL_monitor_photo.png, id=578, 381.425pt x 506.89375pt>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [31]
+[32] [33{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mat
+hex.enc}] [34] [35]
+<pict/SPILL_monitor_photo.png, id=687, 381.425pt x 506.89375pt>
 File: pict/SPILL_monitor_photo.png Graphic file (type png)
 <use pict/SPILL_monitor_photo.png>
-Package pdftex.def Info: pict/SPILL_monitor_photo.png  used on input line 243.
+Package pdftex.def Info: pict/SPILL_monitor_photo.png  used on input line 351.
 (pdftex.def)             Requested size: 341.43439pt x 453.76378pt.
+ [36 <./pict/SPILL_monitor_photo.png>]
+Overfull \hbox (0.54375pt too wide) in paragraph at lines 377--378
+\T1/lmr/m/n/12 Optické p°e-chodové zá°ení, vznika-jící na fólii mon-i-toru, zac
+hy-cuje fo-toná-so-bi£ (PMT,
+ []
 
-Underfull \vbox (badness 1142) has occurred while \output is active []
-
- [32]
-[33 <./pict/SPILL_monitor_photo.png>] [34]
-Overfull \hbox (12.45145pt too wide) in paragraph at lines 279--282
+[37]
+Overfull \hbox (12.45145pt too wide) in paragraph at lines 384--385
 \T1/lmr/m/n/12 Dolní pro-pust omezuje signál na Nyquis-tovu frekvenci ADC, aby 
 se p°i vzorkování
  []
 
-<pict/analog_signal_path.png, id=616, 797.98125pt x 288.3272pt>
+<pict/analog_signal_path.png, id=720, 797.98125pt x 288.3272pt>
 File: pict/analog_signal_path.png Graphic file (type png)
 <use pict/analog_signal_path.png>
-Package pdftex.def Info: pict/analog_signal_path.png  used on input line 291.
+Package pdftex.def Info: pict/analog_signal_path.png  used on input line 391.
 (pdftex.def)             Requested size: 426.79137pt x 154.20732pt.
-[35 <./pict/analog_signal_path.png>] [36] [37]
-<pict/triggering_sequence.png, id=658, 579.66562pt x 217.5628pt>
+[38 <./pict/analog_signal_path.png>] [39] [40]
+<pict/triggering_sequence.png, id=766, 579.66562pt x 217.5628pt>
 File: pict/triggering_sequence.png Graphic file (type png)
 <use pict/triggering_sequence.png>
-Package pdftex.def Info: pict/triggering_sequence.png  used on input line 430.
+Package pdftex.def Info: pict/triggering_sequence.png  used on input line 481.
 (pdftex.def)             Requested size: 384.10962pt x 144.1662pt.
+ [41 <./pict/triggering_sequence.png>]
+<pict/sdr_retezec.pdf, id=792, 405.4106pt x 142.16612pt>
+File: pict/sdr_retezec.pdf Graphic file (type pdf)
+<use pict/sdr_retezec.pdf>
+Package pdftex.def Info: pict/sdr_retezec.pdf  used on input line 518.
+(pdftex.def)             Requested size: 341.43439pt x 119.7311pt.
+ [42] [43 <./pict/sdr_retezec.pdf>] [44] [45] [46]
 
-Overfull \hbox (3.74171pt too wide) in paragraph at lines 449--454
-[]\T1/lmr/m/n/12 Sb¥rnice VME umoº¬uje p°enos p°i-b-liºn¥ $\OT1/lmr/m/n/12 20 [
-]$\T1/lmr/m/n/12 . Vy£tení celé pam¥ti
- []
-
-
-Overfull \hbox (5.3789pt too wide) in paragraph at lines 456--458
-[]\T1/lmr/m/n/12 Po£et vzork· v jed-nom záz-namu omezuje odstup signálu
- []
-
-[38 <./pict/triggering_sequence.png>]
-
-LaTeX Warning: Reference `sec:filtrace' on page 39 undefined on input line 490.
+LaTeX Warning: Reference `sec:kvantovani' on page 47 undefined on input line 64
+9.
 
 
-
-LaTeX Warning: File `pict/sdr_retezec.png' not found on input line 499.
-
-
-Overfull \hbox (7.07655pt too wide) in paragraph at lines 509--514
-\T1/lmr/m/n/12 sobení signálu har-mon-ickým signálem o frekvenci $\OML/lmm/m/it
-/12 f[]$ \T1/lmr/m/n/12 po-sune jeho spek-trum o $\OMS/lmsy/m/n/12 ^^F\OML/lmm/
-m/it/12 f[]$
- []
-
-[39] [40]) [41]
-\openout2 = `text/objectives.aux'.
-
- (text/objectives.tex [42
-
-
-
-
-]) [43]
-\openout2 = `text/solution.aux'.
-
- (text/solution.tex [44
-
-
-
-
-])
-[45]
-\openout2 = `text/results.aux'.
-
- (text/results.tex [46
-
-
-
-
-]
-
-LaTeX Warning: Citation `sr72/2017' on page 47 undefined on input line 6.
-
-
-LaTeX Warning: Citation `sr72/2017' on page 47 undefined on input line 12.
-
-
-LaTeX Warning: Citation `pravidla' on page 47 undefined on input line 12.
+LaTeX Warning: Reference `sec:kvantovani' on page 47 undefined on input line 65
+7.
 
 [47]
 
-LaTeX Warning: Citation `Walter1999' on page 48 undefined on input line 19.
-
-
-LaTeX Warning: Citation `Svacina1999IEEE' on page 48 undefined on input line 19
-.
-
-
-LaTeX Warning: Citation `RajmicSysel2002' on page 48 undefined on input line 19
-.
-
-
-LaTeX Warning: Citation `CSN_ISO_690-2022' on page 48 undefined on input line 2
-2.
-
-
-LaTeX Warning: Citation `CSN_ISO_7144-1997' on page 48 undefined on input line 
-22.
-
-
-LaTeX Warning: Citation `CSN_ISO_31-11' on page 48 undefined on input line 22.
-
-
-LaTeX Warning: Citation `Farkasova23:CSNISO6902022komentar' on page 48 undefine
-d on input line 24.
+LaTeX Warning: Reference `sec:fir' on page 48 undefined on input line 669.
 
 [48]) [49]
-\openout2 = `text/conclusion.aux'.
+\openout2 = `text/objectives.aux'.
 
- (text/conclusion.tex [50
+ (text/objectives.tex [50
 
 
 
 
 ]) [51]
-\openout2 = `text/bibliography.aux'.
+\openout2 = `text/solution.aux'.
 
- (text/bibliography.tex
-(template-thesis.bbl [52
+ (text/solution.tex [52
+
+
+
+
+]) [53]
+\openout2 = `text/results.aux'.
+
+
+(text/results.tex [54
 
 
 
 
 ]
-Underfull \hbox (badness 7291) in paragraph at lines 57--62
+
+LaTeX Warning: Citation `sr72/2017' on page 55 undefined on input line 6.
+
+
+LaTeX Warning: Citation `sr72/2017' on page 55 undefined on input line 12.
+
+
+LaTeX Warning: Citation `pravidla' on page 55 undefined on input line 12.
+
+[55]
+
+LaTeX Warning: Citation `Walter1999' on page 56 undefined on input line 19.
+
+
+LaTeX Warning: Citation `Svacina1999IEEE' on page 56 undefined on input line 19
+.
+
+
+LaTeX Warning: Citation `RajmicSysel2002' on page 56 undefined on input line 19
+.
+
+
+LaTeX Warning: Citation `CSN_ISO_690-2022' on page 56 undefined on input line 2
+2.
+
+
+LaTeX Warning: Citation `CSN_ISO_7144-1997' on page 56 undefined on input line 
+22.
+
+
+LaTeX Warning: Citation `CSN_ISO_31-11' on page 56 undefined on input line 22.
+
+
+LaTeX Warning: Citation `Farkasova23:CSNISO6902022komentar' on page 56 undefine
+d on input line 24.
+
+[56]) [57]
+\openout2 = `text/conclusion.aux'.
+
+ (text/conclusion.tex [58
+
+
+
+
+]) [59]
+\openout2 = `text/bibliography.aux'.
+
+ (text/bibliography.tex
+(template-thesis.bbl [60
+
+
+
+
+]
+Underfull \hbox (badness 7291) in paragraph at lines 43--48
 []\T1/lmr/m/n/12 F. Tecker.  Lon-gi-tu-di-nal beam dy-nam-ics in cir-cu-lar ac-
 cel-er-a-tors.
  []
 
-[53]
-Underfull \hbox (badness 10000) in paragraph at lines 103--107
-\T1/lmtt/m/n/12 2026-[]11-[]10 % 20-[] % 20Prezentace % 20CERN % 20Jiri % 20Jal
-uvka % 2C % 20Tomas %
+[61]
+Underfull \hbox (badness 5939) in paragraph at lines 84--89
+[]\T1/lmr/m/n/12 X. Cid Vi-dal and R. Cid Man-zano.  Tak-ing a closer look at
  []
 
 
-Underfull \hbox (badness 1107) in paragraph at lines 109--113
-[]\T1/lmr/m/n/12 Accelerators.  [on-line], 11 2026.  URL: []$\T1/lmtt/m/n/12 <[
-]https : / / home . cern / science /
+Underfull \hbox (badness 2762) in paragraph at lines 107--112
+[]\T1/lmr/m/n/12 J. Jalu-vka and T. Dok-oupil.  Cern.  [on-line], prezen-tace, 
+10. 11.
  []
 
-)) [54]
+[62])) [63]
 \openout2 = `text/abbreviation.aux'.
 
- (text/abbreviation.tex) [55
+ (text/abbreviation.tex [64
 
 
 
 
+]) [65
 
-] [56
+] [66
 
 
 
 ] (template-thesis.toa)
-\tf@toa=\write9
-\openout9 = `template-thesis.toa'.
+\tf@toa=\write10
+\openout10 = `template-thesis.toa'.
 
- [57]
+
+[67]
 \openout2 = `text/appendix.aux'.
 
-
-(text/appendix.tex [58
+ (text/appendix.tex [68
 
 
 ]
@@ -1530,9 +1874,9 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <20.74> not available
 (Font)              Font shape `T1/lmtt/b/n' tried instead on input line 1.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 9.
- [59] [60
+ [69] [70
 
-] [61] [62
+] [71] [72
 
 ]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <17.28> not available
@@ -1575,7 +1919,7 @@ although it is yet undefined on input line 95.
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
 nput line 99.
  (text/abbreviation.tex) (text/abbreviation.tex)
-[63]
+[73]
 (C:\Users\miri-\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
@@ -1584,15 +1928,15 @@ LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <10.95> not available
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [64
+ [74
 
 ]
-[65] [66
+[75] [76
 
-] [67] [68
+] [77] [78
 
-]) [69]
-\c@page@count=\count359
+]) [79]
+\c@page@count=\count384
  (template-thesis.aux (text/introduction.aux)
 (text/objectives.aux) (text/solution.aux) (text/results.aux)
 (text/conclusion.aux) (text/bibliography.aux) (text/abbreviation.aux)
@@ -1606,47 +1950,56 @@ L3 programming layer <2026-08-10>
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `template-thesis.out' has not changed.
-(rerunfilecheck)             Checksum: 80732163BFEE0FF948C6C812F1B3F6BF;7309.
+(rerunfilecheck)             Checksum: B981913B0AB8AED871B8B457787EBEEE;9052.
  )
 (\end occurred when \ifx on line 18 was incomplete) 
 Here is how much of TeX's memory you used:
- 21402 strings out of 467441
- 345076 string characters out of 5407591
- 1009669 words of memory out of 5000000
- 49934 multiletter control sequences out of 15000+600000
- 815730 words of font info for 128 fonts, out of 8000000 for 9000
+ 33023 strings out of 467441
+ 599839 string characters out of 5407591
+ 1213719 words of memory out of 5000000
+ 61293 multiletter control sequences out of 15000+600000
+ 816099 words of font info for 129 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 74i,17n,90p,978b,2344s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 92i,18n,94p,1047b,2347s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/miri-/AppData/Loca
-l/Programs/MiKTeX/fonts/type1/public/cbgreek/grmn1200.pfb><C:/Users/miri-/AppDa
-ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/miri-/AppDa
-ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/miri-/AppDa
-ta/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx6.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8.pfb><C:/Users/miri-/AppData
-/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbxi10.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi12.pfb><C:/Users/miri-/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Users/miri-/AppData
-/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/miri-/AppData/
-Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/miri-/AppData/L
-ocal/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Users/miri-/AppData/Lo
-cal/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/miri-/AppData/Loca
-l/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/miri-/AppData/Local/
-Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/miri-/AppData/Local/Pr
-ograms/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/miri-/AppData/Local/Pr
-ograms/MiKTeX/fonts/type1/public/lm/lmri12.pfb><C:/Users/miri-/AppData/Local/Pr
-ograms/MiKTeX/fonts/type1/public/lm/lmss12.pfb><C:/Users/miri-/AppData/Local/Pr
-ograms/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/miri-/AppData/Local/
-Programs/MiKTeX/fonts/type1/public/lm/lmsso12.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/miri-/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/miri-/AppData/Local/
-Programs/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Users/miri-/AppData/Local/
-Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/miri-/AppData/Local/
-Programs/MiKTeX/fonts/type1/public/lm/lmtt12.pfb><C:/Users/miri-/AppData/Local/
-Programs/MiKTeX/fonts/type1/public/lm/lmtti10.pfb>
-Output written on template-thesis.pdf (69 pages, 49046080 bytes).
+l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/miri-/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/mi
+ri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/
+Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.p
+fb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
+/cmsy10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmsy7.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmsy9.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/cbgreek/grmn1200.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/lm/lmbx10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/lm/lmbx12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/lm/lmbx6.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/lm/lmbx8.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/lm/lmbxi10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/lm/lmex10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/lm/lmmi10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/lm/lmmi12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/lm/lmmi6.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/lm/lmmi8.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/lm/lmr10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fo
+nts/type1/public/lm/lmr12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fon
+ts/type1/public/lm/lmr6.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/lm/lmr7.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/lm/lmr8.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/lm/lmri10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/lm/lmri12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/lm/lmss12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/lm/lmssbx10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/lm/lmsso12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/
+type1/public/lm/lmsy10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/
+type1/public/lm/lmsy8.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/lm/lmtk10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/lm/lmtt10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/lm/lmtt12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/lm/lmtti10.pfb>
+Output written on template-thesis.pdf (79 pages, 49200310 bytes).
 PDF statistics:
- 1099 PDF objects out of 1200 (max. 8388607)
- 250 named destinations out of 1000 (max. 500000)
- 428 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1419 PDF objects out of 1440 (max. 8388607)
+ 296 named destinations out of 1000 (max. 500000)
+ 509 words of extra memory for PDF output out of 10000 (max. 10000000)
 
