@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.27)  23 DEC 2026 17:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.27)  28 DEC 2026 11:14
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1603,21 +1603,27 @@ Overfull \hbox (8.5585pt too wide) in paragraph at lines 5--5
 rné ²ipky silo£áry 
  []
 
+
+Overfull \hbox (3.09647pt too wide) in paragraph at lines 10--10
+ [][] [][]\T1/lmr/m/n/12 Photo of the SPILL mon-i-tor in-stalled at po-si-tion 
+BTV.210352. Source: 
+ []
+
 )
 \tf@lof=\write6
 \openout6 = `template-thesis.lof'.
 
  [15
 
-] [16
+{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C:/
+Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}] [1
+6
 
 ] (template-thesis.lot)
 \tf@lot=\write7
 \openout7 = `template-thesis.lot'.
 
- [17{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.
-enc}{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}
-] [18
+ [17] [18
 
 ] (template-thesis.loa)
 \tf@loa=\write8
@@ -1636,7 +1642,7 @@ enc}{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}
 \openout2 = `text/introduction.aux'.
 
  (text/introduction.tex
-<pict/schema_synchrotron.png, id=474, 924.45375pt x 862.22125pt>
+<pict/schema_synchrotron.png, id=487, 924.45375pt x 862.22125pt>
 File: pict/schema_synchrotron.png Graphic file (type png)
 <use pict/schema_synchrotron.png>
 Package pdftex.def Info: pict/schema_synchrotron.png  used on input line 24.
@@ -1645,18 +1651,18 @@ Package pdftex.def Info: pict/schema_synchrotron.png  used on input line 24.
 
 
 ] [24 <./pict/schema_synchrotron.png>]
-<pict/SPS_rf_cavity.jpg, id=499, 77.58118pt x 50.93991pt>
+<pict/SPS_rf_cavity.jpg, id=511, 77.58118pt x 50.93991pt>
 File: pict/SPS_rf_cavity.jpg Graphic file (type jpg)
 <use pict/SPS_rf_cavity.jpg>
 Package pdftex.def Info: pict/SPS_rf_cavity.jpg  used on input line 48.
 (pdftex.def)             Requested size: 341.43439pt x 224.23962pt.
  [25 <./pict/SPS_rf_cavity.jpg>]
-<pict/quadrupole_diagram.png, id=518, 214.76462pt x 188.8565pt>
+<pict/quadrupole_diagram.png, id=532, 214.76462pt x 188.8565pt>
 File: pict/quadrupole_diagram.png Graphic file (type png)
 <use pict/quadrupole_diagram.png>
 Package pdftex.def Info: pict/quadrupole_diagram.png  used on input line 75.
 (pdftex.def)             Requested size: 204.85803pt x 180.15613pt.
-<pict/SPS_quadrupole.png, id=521, 2258.4375pt x 1628.0825pt>
+<pict/SPS_quadrupole.png, id=535, 2258.4375pt x 1628.0825pt>
 File: pict/SPS_quadrupole.png Graphic file (type png)
 <use pict/SPS_quadrupole.png>
 Package pdftex.def Info: pict/SPS_quadrupole.png  used on input line 82.
@@ -1667,113 +1673,101 @@ Underfull \hbox (badness 1087) in paragraph at lines 83--83
  []
 
 [26]
-<pict/Magnetic_field_of_an_idealized_sextupole.png, id=545, 433.62pt x 433.62pt
+<pict/Magnetic_field_of_an_idealized_sextupole.png, id=562, 433.62pt x 433.62pt
 >
 File: pict/Magnetic_field_of_an_idealized_sextupole.png Graphic file (type png)
 
 <use pict/Magnetic_field_of_an_idealized_sextupole.png>
 Package pdftex.def Info: pict/Magnetic_field_of_an_idealized_sextupole.png  use
-d on input line 112.
+d on input line 111.
 (pdftex.def)             Requested size: 213.39568pt x 213.39536pt.
-
-Underfull \vbox (badness 3049) has occurred while \output is active []
-
  [27 <./pict/quadrupole_diagram.png> <./pict/SPS_quadrupole.png>]
-Overfull \hbox (5.7386pt too wide) in paragraph at lines 127--128
-[]\T1/lmr/m/n/12 ƒástice se urych-lují pro r·zné ex-per-i-menty, které vyºadují
- aby m¥ly ur£ité parame-
- []
-
-<pict/cern_accelerator_complex.png, id=563, 5591.7708pt x 4552.5282pt>
+<pict/cern_accelerator_complex.png, id=581, 5591.7708pt x 4552.5282pt>
 File: pict/cern_accelerator_complex.png Graphic file (type png)
 <use pict/cern_accelerator_complex.png>
 Package pdftex.def Info: pict/cern_accelerator_complex.png  used on input line 
-131.
+129.
 (pdftex.def)             Requested size: 426.79137pt x 347.46841pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
  [28 <./pict/Magnetic_field_of_an_idealized_sextupole.png>] [29 <./pict/cern_ac
 celerator_complex.png (PNG copy)>]
-<pict/separatrix_diagram.png, id=591, 258.9675pt x 256.70906pt>
+<pict/rezonance_faze.png, id=609, 1812.7725pt x 796.9775pt>
+File: pict/rezonance_faze.png Graphic file (type png)
+<use pict/rezonance_faze.png>
+Package pdftex.def Info: pict/rezonance_faze.png  used on input line 150.
+(pdftex.def)             Requested size: 384.10962pt x 168.866pt.
+<pict/separatrix_diagram.png, id=616, 258.9675pt x 256.70906pt>
 File: pict/separatrix_diagram.png Graphic file (type png)
 <use pict/separatrix_diagram.png>
-Package pdftex.def Info: pict/separatrix_diagram.png  used on input line 155.
+Package pdftex.def Info: pict/separatrix_diagram.png  used on input line 159.
 (pdftex.def)             Requested size: 213.39568pt x 211.54471pt.
- [30] [31 <./pict/separatrix_diagram.png>]
-Overfull \hbox (0.4056pt too wide) in paragraph at lines 185--186
+ [30] [31 <./pict/rezonance_faze.png>]
+Overfull \hbox (0.4056pt too wide) in paragraph at lines 189--190
 []\T1/lmr/m/n/12 Kvalita spillu se ob-vykle vy-jad°uje tzv. duty fac-torem, kte
 rý porovnává pr·m¥rný
  []
 
-[32]
-Overfull \hbox (18.30585pt too wide) in paragraph at lines 227--228
+[32 <./pict/separatrix_diagram.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [33]
+Overfull \hbox (18.30585pt too wide) in paragraph at lines 233--234
 \T1/lmr/m/n/12 P°i p°evád¥ní anal-o-gov-ého signálu do dig-itální podoby je za-
 pot°ebí analogov¥-digitálního
  []
 
-[33] [34{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mat
-hex.enc}] [35] [36]
-<pict/SPILL_monitor_photo.png, id=702, 381.425pt x 506.89375pt>
+[34] [35{C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mat
+hex.enc}]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [36]
+[37]
+<pict/SPILL_monitor_photo.png, id=743, 381.425pt x 506.89375pt>
 File: pict/SPILL_monitor_photo.png Graphic file (type png)
 <use pict/SPILL_monitor_photo.png>
-Package pdftex.def Info: pict/SPILL_monitor_photo.png  used on input line 336.
+Package pdftex.def Info: pict/SPILL_monitor_photo.png  used on input line 345.
 (pdftex.def)             Requested size: 341.43439pt x 453.76378pt.
- [37] [38 <./pict/SPILL_monitor_photo.png>]
-Overfull \hbox (0.54375pt too wide) in paragraph at lines 362--363
+ [38] [39 <./pict/SPILL_monitor_photo.png>]
+Overfull \hbox (0.54375pt too wide) in paragraph at lines 371--372
 \T1/lmr/m/n/12 Optické p°e-chodové zá°ení, vznika-jící na fólii mon-i-toru, zac
 hy-cuje fo-toná-so-bi£ (PMT,
  []
 
-
-Overfull \hbox (12.45145pt too wide) in paragraph at lines 369--370
+[40]
+Overfull \hbox (12.45145pt too wide) in paragraph at lines 378--379
 \T1/lmr/m/n/12 Dolní pro-pust omezuje signál na Nyquis-tovu frekvenci ADC, aby 
 se p°i vzorkování
  []
 
-[39]
-<pict/analog_signal_path.png, id=742, 797.98125pt x 288.3272pt>
+<pict/analog_signal_path.png, id=785, 797.98125pt x 288.3272pt>
 File: pict/analog_signal_path.png Graphic file (type png)
 <use pict/analog_signal_path.png>
-Package pdftex.def Info: pict/analog_signal_path.png  used on input line 376.
+Package pdftex.def Info: pict/analog_signal_path.png  used on input line 385.
 (pdftex.def)             Requested size: 426.79137pt x 154.20732pt.
- [40 <./pict/analog_signal_path.png>] [41] [42]
-<pict/triggering_sequence.png, id=788, 579.66562pt x 217.5628pt>
+[41 <./pict/analog_signal_path.png>] [42] [43]
+<pict/triggering_sequence.png, id=832, 579.66562pt x 217.5628pt>
 File: pict/triggering_sequence.png Graphic file (type png)
 <use pict/triggering_sequence.png>
-Package pdftex.def Info: pict/triggering_sequence.png  used on input line 466.
+Package pdftex.def Info: pict/triggering_sequence.png  used on input line 472.
 (pdftex.def)             Requested size: 384.10962pt x 144.1662pt.
- [43 <./pict/triggering_sequence.png>]
-<pict/sdr_retezec.pdf, id=819, 405.4106pt x 142.16612pt>
+ [44 <./pict/triggering_sequence.png>]
+<pict/sdr_retezec.pdf, id=860, 405.4106pt x 142.16612pt>
 File: pict/sdr_retezec.pdf Graphic file (type pdf)
 <use pict/sdr_retezec.pdf>
-Package pdftex.def Info: pict/sdr_retezec.pdf  used on input line 503.
+Package pdftex.def Info: pict/sdr_retezec.pdf  used on input line 509.
 (pdftex.def)             Requested size: 341.43439pt x 119.7311pt.
- [44 <./pict/sdr_retezec.pdf>] [45] [46] [47]
-Underfull \vbox (badness 1852) has occurred while \output is active []
+ [45] [46 <./pict/sdr_retezec.pdf>] [47] [48] [49] [50]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [48]
-
-LaTeX Warning: Reference `sec:kvantovani' on page 49 undefined on input line 63
-4.
-
-
-LaTeX Warning: Reference `sec:kvantovani' on page 49 undefined on input line 64
-2.
-
-[49]
-
-LaTeX Warning: Reference `sec:fir' on page 50 undefined on input line 654.
-
-) [50] [51]
+ [51])
+[52]
 \openout2 = `text/objectives.aux'.
 
- (text/objectives.tex [52
+ (text/objectives.tex) [53
 
 
 
 
-]) [53]
+]
 \openout2 = `text/solution.aux'.
 
  (text/solution.tex [54
@@ -1784,50 +1778,12 @@ LaTeX Warning: Reference `sec:fir' on page 50 undefined on input line 654.
 ]) [55]
 \openout2 = `text/results.aux'.
 
-
-(text/results.tex [56
-
+ (text/results.tex [56
 
 
 
-]
 
-LaTeX Warning: Citation `sr72/2017' on page 57 undefined on input line 6.
-
-
-LaTeX Warning: Citation `sr72/2017' on page 57 undefined on input line 12.
-
-
-LaTeX Warning: Citation `pravidla' on page 57 undefined on input line 12.
-
-[57]
-
-LaTeX Warning: Citation `Walter1999' on page 58 undefined on input line 19.
-
-
-LaTeX Warning: Citation `Svacina1999IEEE' on page 58 undefined on input line 19
-.
-
-
-LaTeX Warning: Citation `RajmicSysel2002' on page 58 undefined on input line 19
-.
-
-
-LaTeX Warning: Citation `CSN_ISO_690-2022' on page 58 undefined on input line 2
-2.
-
-
-LaTeX Warning: Citation `CSN_ISO_7144-1997' on page 58 undefined on input line 
-22.
-
-
-LaTeX Warning: Citation `CSN_ISO_31-11' on page 58 undefined on input line 22.
-
-
-LaTeX Warning: Citation `Farkasova23:CSNISO6902022komentar' on page 58 undefine
-d on input line 24.
-
-[58]) [59]
+] [57] [58]) [59]
 \openout2 = `text/conclusion.aux'.
 
  (text/conclusion.tex [60
@@ -1845,18 +1801,18 @@ d on input line 24.
 
 
 ]
-Underfull \hbox (badness 7291) in paragraph at lines 43--48
+Underfull \hbox (badness 7291) in paragraph at lines 4--9
 []\T1/lmr/m/n/12 F. Tecker.  Lon-gi-tu-di-nal beam dy-nam-ics in cir-cu-lar ac-
 cel-er-a-tors.
  []
 
 [63]
-Underfull \hbox (badness 5939) in paragraph at lines 84--89
+Underfull \hbox (badness 5939) in paragraph at lines 106--111
 []\T1/lmr/m/n/12 X. Cid Vi-dal and R. Cid Man-zano.  Tak-ing a closer look at
  []
 
 
-Underfull \hbox (badness 2762) in paragraph at lines 107--112
+Underfull \hbox (badness 2762) in paragraph at lines 121--126
 []\T1/lmr/m/n/12 J. Jalu-vka and T. Dok-oupil.  Cern.  [on-line], prezen-tace, 
 10. 11.
  []
@@ -1962,22 +1918,18 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-08-10>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
 Package rerunfilecheck Info: File `template-thesis.out' has not changed.
-(rerunfilecheck)             Checksum: 7A27C17B7507C7321CD6252228BE5CA6;9054.
+(rerunfilecheck)             Checksum: 2016652286507FE76C7CC8DEBEE42036;9059.
  )
 (\end occurred when \ifx on line 18 was incomplete) 
 Here is how much of TeX's memory you used:
- 33034 strings out of 467441
- 600084 string characters out of 5407591
- 1213956 words of memory out of 5000000
- 61301 multiletter control sequences out of 15000+600000
+ 33051 strings out of 467441
+ 600490 string characters out of 5407591
+ 1215961 words of memory out of 5000000
+ 61313 multiletter control sequences out of 15000+600000
  816099 words of font info for 129 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 92i,18n,94p,1285b,2347s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 92i,19n,94p,1285b,2347s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/miri-/AppData/Loca
 l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/miri-/AppD
 ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/mi
@@ -2014,9 +1966,9 @@ ype1/public/lm/lmtk10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
 ype1/public/lm/lmtt10.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
 ype1/public/lm/lmtt12.pfb><C:/Users/miri-/AppData/Local/Programs/MiKTeX/fonts/t
 ype1/public/lm/lmtti10.pfb>
-Output written on template-thesis.pdf (81 pages, 54154807 bytes).
+Output written on template-thesis.pdf (81 pages, 54283375 bytes).
 PDF statistics:
- 1441 PDF objects out of 1728 (max. 8388607)
- 299 named destinations out of 1000 (max. 500000)
- 514 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1490 PDF objects out of 1728 (max. 8388607)
+ 304 named destinations out of 1000 (max. 500000)
+ 519 words of extra memory for PDF output out of 10000 (max. 10000000)
 

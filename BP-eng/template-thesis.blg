@@ -26,54 +26,44 @@ Reallocating 'global_strs' (item size: 1) to 4000000 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Database file #1: text/literatura.bib
-Warning--I didn't find a database entry for "sr72/2017"
-Warning--I didn't find a database entry for "pravidla"
-Warning--I didn't find a database entry for "Walter1999"
-Warning--I didn't find a database entry for "Svacina1999IEEE"
-Warning--I didn't find a database entry for "RajmicSysel2002"
-Warning--I didn't find a database entry for "CSN_ISO_690-2022"
-Warning--I didn't find a database entry for "CSN_ISO_7144-1997"
-Warning--I didn't find a database entry for "CSN_ISO_31-11"
-Warning--I didn't find a database entry for "Farkasova23:CSNISO6902022komentar"
-You've used 22 entries,
+You've used 24 entries,
             2616 wiz_defined-function locations,
-            773 strings with 9709 characters,
-and the built_in function-call counts, 7953 in all, are:
-= -- 830
-> -- 280
+            768 strings with 9836 characters,
+and the built_in function-call counts, 8493 in all, are:
+= -- 890
+> -- 290
 < -- 7
-+ -- 95
-- -- 73
-* -- 378
-:= -- 1051
-add.period$ -- 93
-call.type$ -- 22
-change.case$ -- 22
++ -- 99
+- -- 75
+* -- 391
+:= -- 1118
+add.period$ -- 101
+call.type$ -- 24
+change.case$ -- 23
 chr.to.int$ -- 0
-cite$ -- 22
-duplicate$ -- 208
-empty$ -- 882
-format.name$ -- 73
-if$ -- 2275
+cite$ -- 24
+duplicate$ -- 224
+empty$ -- 952
+format.name$ -- 75
+if$ -- 2441
 int.to.chr$ -- 0
-int.to.str$ -- 22
+int.to.str$ -- 24
 missing$ -- 10
-newline$ -- 137
-num.names$ -- 24
-pop$ -- 194
+newline$ -- 149
+num.names$ -- 26
+pop$ -- 213
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 620
+skip$ -- 671
 stack$ -- 0
 substring$ -- 194
-swap$ -- 65
+swap$ -- 67
 text.length$ -- 23
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 0
-while$ -- 36
-width$ -- 24
-write$ -- 292
-(There were 9 warnings)
+while$ -- 38
+width$ -- 26
+write$ -- 317

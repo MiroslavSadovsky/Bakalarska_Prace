@@ -1,5 +1,12 @@
 \begin{thebibliography}{10}
 
+\bibitem{Tecker2020}
+F.~Tecker.
+\newblock Longitudinal beam dynamics in circular accelerators.
+\newblock arXiv:2011.02932 [physics.acc-ph], 2020.
+\newblock Přednáška CERN Accelerator School.
+\newblock URL: \url{https://arxiv.org/abs/2011.02932}.
+
 \bibitem{rf_cavity_pict}
 Maximilien Brice.
 \newblock {SPS RF accelerating cavities removed from the tunnel of the
@@ -11,6 +18,19 @@ Maximilien Brice.
 Sextupole magnets.
 \newblock [online], 12 2026.
 \newblock URL: \url{<https://en.wikipedia.org/wiki/Sextupole_magnet>}.
+
+\bibitem{cern_accelerator_complex}
+{CERN}.
+\newblock {CERN}'s accelerator complex.
+\newblock [online], 11 2026.
+\newblock URL:
+  \url{<https://home.cern/science/accelerators/accelerator-complex/>}.
+
+\bibitem{sextupole_resonance_obrazek}
+Pablo Arrutia.
+\newblock {\em Advanced RF techniques for CERN's future slow- extracted beams}.
+\newblock PhD thesis, University of Oxford, June 2024.
+\newblock URL: \url{https://repository.cern/records/dmntb-4he66}.
 
 \bibitem{Niedermayer2024}
 P.~Niedermayer and R.~Singh.
@@ -39,12 +59,14 @@ S.~Benitez, D.~Belohrad, S.~Burger, A.~Goldblatt, M.~Mart{\'\i}n, S.~Mazzoni,
 \newblock PBC Note CERN-PBC-Notes-2024-005, CERN, Geneva, November 2023.
 \newblock EDMS 3443439.
 
-\bibitem{Tecker2020}
-F.~Tecker.
-\newblock Longitudinal beam dynamics in circular accelerators.
-\newblock arXiv:2011.02932 [physics.acc-ph], 2020.
-\newblock Přednáška CERN Accelerator School.
-\newblock URL: \url{https://arxiv.org/abs/2011.02932}.
+\bibitem{Bryant1994}
+P.~J. Bryant.
+\newblock A brief history and review of accelerators.
+\newblock In S.~Turner, editor, {\em CAS -- CERN Accelerator School: 5th
+  General Accelerator Physics Course}, number CERN-94-01 in CERN Yellow
+  Reports, pages 1--16. CERN, Geneva, 1994.
+\newblock \href {https://doi.org/10.5170/CERN-1994-001.1}
+  {\path{doi:10.5170/CERN-1994-001.1}}.
 
 \bibitem{Velotti}
 F.~M. Velotti, W.~Bartmann, T.~Bohl, C.~Bracco, K.~Cornelis, M.~Fraser,
@@ -87,21 +109,13 @@ X.~Cid~Vidal and R.~Cid~Manzano.
   \url{https://www.lhc-closer.es/webapp/files/1435504123_b887b3b5c6aab9b0259320ea21935bbd.png}.
 \newblock [cit. 2026-12-03].
 
-\bibitem{Bryant1994}
-P.~J. Bryant.
-\newblock A brief history and review of accelerators.
-\newblock In S.~Turner, editor, {\em CAS -- CERN Accelerator School: 5th
-  General Accelerator Physics Course}, number CERN-94-01 in CERN Yellow
-  Reports, pages 1--16. CERN, Geneva, 1994.
-\newblock \href {https://doi.org/10.5170/CERN-1994-001.1}
-  {\path{doi:10.5170/CERN-1994-001.1}}.
-
-\bibitem{cern_accelerator_complex}
-{CERN}.
-\newblock {CERN}'s accelerator complex.
-\newblock [online], 11 2026.
+\bibitem{illinois_betatron}
+{University of Illinois Archives}.
+\newblock ``a very bold and original device'': Donald kerst and the betatron,
+  2013.
+\newblock [cit. 2026-12-27].
 \newblock URL:
-  \url{<https://home.cern/science/accelerators/accelerator-complex/>}.
+  \url{https://archives.library.illinois.edu/2013/06/11/donald-kerst-and-the-betatron/}.
 
 \bibitem{gml_prednaska}
 J.~Jaluvka and T.~Dokoupil.
@@ -124,6 +138,13 @@ U.~Meyer-Baese.
   edition, 2014.
 \newblock \href {https://doi.org/10.1007/978-3-642-45309-0}
   {\path{doi:10.1007/978-3-642-45309-0}}.
+
+\bibitem{Mitola1995}
+J.~Mitola.
+\newblock The software radio architecture.
+\newblock {\em IEEE Communications Magazine}, 33(5):26--38, 1995.
+\newblock \href {https://doi.org/10.1109/35.393001}
+  {\path{doi:10.1109/35.393001}}.
 
 \bibitem{KesterMT003}
 Walt Kester.
@@ -162,12 +183,5 @@ S.~Navas et~al.
 \newblock Particle Data Group.
 \newblock \href {https://doi.org/10.1103/PhysRevD.110.030001}
   {\path{doi:10.1103/PhysRevD.110.030001}}.
-
-\bibitem{Mitola1995}
-J.~Mitola.
-\newblock The software radio architecture.
-\newblock {\em IEEE Communications Magazine}, 33(5):26--38, 1995.
-\newblock \href {https://doi.org/10.1109/35.393001}
-  {\path{doi:10.1109/35.393001}}.
 
 \end{thebibliography}

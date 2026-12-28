@@ -4,11 +4,11 @@
 
 \section{Urychlovač SPS a slow extrakce}
 
-Urychlovač částic je zařízení, které, pomocí elektromagnetických polí pohání nabité částice. Takové částice se pak mohou pohybovat rychlostí, která je blízká rychlosti světla. Urychlovače se využívají zejména ve zdravotnictví, průmyslu a výzkumu. Ve zdravotnictví slouží zejména v onkologii k cílenému ozařování nádorové tkáně, nebo k výrobě radioizotopů. V rámci průmyslu se používají převážně ve výrobních postupech mikroelektroniky, kde lze vidět například iontové implantace a mikrolitografii. Ve vědecké sféře se pak v rámci experimentů z oblasti částicové fyziky tyto urychlené částice nechávají narážet do sebe nebo do pevného terče, ať už za účelem zkoumání nových částic, antihmoty, či zkoumání vlastností hmoty při vysokých energiích.
+Urychlovač částic je zařízení, které pomocí elektromagnetických polí urychluje nabité částice. Takové částice se pak mohou pohybovat rychlostí, která je blízká rychlosti světla. Urychlovače se využívají zejména ve zdravotnictví, průmyslu a výzkumu. Ve zdravotnictví slouží zejména v onkologii k cílenému ozařování nádorové tkáně \cite[s. 1]{Bryant1994}, nebo k výrobě radioizotopů. V rámci průmyslu se používají převážně ve výrobních postupech mikroelektroniky, kde lze vidět například iontové implantace a mikrolitografii \cite[s. 1, 11]{Bryant1994}. Ve vědecké sféře se pak v rámci experimentů z oblasti částicové fyziky tyto urychlené částice nechávají narážet do sebe nebo do pevného terče, ať už za účelem zkoumání nových částic, antihmoty, či zkoumání vlastností hmoty při vysokých energiích.
 
 Existují dva hlavní typy urychlovačů:
 \begin{enumerate}
-	\item \textbf{Lineární urychlovač (Linac)} - Částice se pohybují po přímé dráze skrz sérii rezonančních dutin. Vysokofrekvenční elektrické pole je postupně urychluje, zatímco magnetické pole slouží pouze k udržení úzkého profilu paprsku. Výhodou je absence energetických ztrát způsobených změnou směru letu což je významné zejména u lehkých částic, jako jsou elektrony.
+	\item \textbf{Lineární urychlovač (Linac)} - Částice se pohybují po přímé dráze skrz sérii rezonančních dutin. Vysokofrekvenční elektrické pole je postupně urychluje, zatímco magnetické pole slouží pouze k udržení úzkého profilu paprsku. Výhodou je, že dráha částic není zakřivená. Nabité částice totiž při zakřivení dráhy vyzařují část své energie, kterou je pak nutné znovu dodávat. To je významné zejména u lehkých částic, jako jsou elektrony \cite[s. 14]{Bryant1994}.
 	\item \textbf{Kruhový urychlovač} - Částice obíhají v uzavřené vakuové trubici. Silné dipólové elektromagnety zakřivují jejich dráhu, takže částice mohou stejným urychlovacím úsekem s elektrickým polem projít mnohokrát. To umožňuje dosáhnout extrémních energií na menším prostoru.
 \end{enumerate}
 
@@ -17,7 +17,7 @@ Tato kapitola dále popisuje princip synchrotronu, komplex urychlovačů CERN a 
 
 
 \subsection{Princip synchrotronu}
-Synchrotrony jsou kruhové urychlovače, které urychlují částice v uzavřené dráze. Skládá se z následujících částí (obr. \ref{fig:schema_synchrotron}):
+Synchrotrony jsou kruhové urychlovače, které urychlují částice v uzavřené dráze. Skládají se z následujících částí (obr. \ref{fig:schema_synchrotron}):
 
 \begin{figure}[htbp]
 	\centering
@@ -27,7 +27,7 @@ Synchrotrony jsou kruhové urychlovače, které urychlují částice v uzavřen�
 \end{figure}
 
 \subsubsection{RF dutiny}
-Pro zrychlení částic je potřeba elektrické pole. Aby však částice obíhala po uzavřené dráze, nelze použít statické elektrické pole, protože by se částice po jedné periodě ocitla na místě se stejným potenciálem a celková práce by byla nulová. Je tedy třeba použít střídavého elektrického pole. Pole kmitá frekvencí:
+Pro zrychlení částic je potřeba elektrické pole. Aby však částice obíhala po uzavřené dráze, nelze použít statické elektrické pole, protože by se částice po jedné periodě ocitla na místě se stejným potenciálem a celková práce by byla nulová. Je tedy třeba použít střídavé elektrického pole. Pole kmitá frekvencí:
 \begin{equation}
 	f_\text{RF} = h\,f_\text{rev}
 \end{equation}
@@ -46,7 +46,7 @@ Synchrotron tedy svou podstatou neurychluje spojitý proud částic, ale jednotl
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.8\textwidth]{pict/SPS_rf_cavity.jpg}
-	\caption{RF cavity removed from SPS to be upgraded during the Long shutdown 2 (LS2), Source: CERN Document Server \cite{rf_cavity_pict}}. 
+	\caption{RF cavity removed from SPS to be upgraded during the Long shutdown 2 (LS2), Source: CERN Document Server \cite{rf_cavity_pict}.} 
 	\label{fig:rf_cavity}
 \end{figure}
 
@@ -64,7 +64,7 @@ Protože je dráha v synchrotronu pevně daná, musí magnetická indukce dipól
 \label{sec:kvadrupoly}
 Žádná částice ze svazku se nepohybuje po ideální dráze, každá se mírně odchyluje polohou i směrem letu. Bez vnějšího působení by se tedy postupně vychylovala, až by narazila do stěny vakuové trubice. Částice proto k ideální dráze vracejí kvadrupólové magnety, tedy magnety se čtyřmi póly, které na svazek působí podobně jako optické čočky \cite{cern_how_accelerator_works}. Tomuto soustřeďování svazku se říká fokusace. Pole kvadrupólu je na ose nulové a roste lineárně s výchylkou částice, takže na ni působí silou úměrnou výchylce, podobně jako pružina \cite{Holzer2018}. Kvadrupól však vždy fokusuje pouze v jedné rovině a ve druhé svazek rozostřuje. Fokusace v obou rovinách se proto dosahuje střídáním fokusujících a defokusujících kvadrupólů, jejichž celkový účinek je fokusující \cite[s. 152]{Holzer2018} (viz obr. \ref{fig:kvadrupoly}). Plyne to z toho, že síla kvadrupólu roste s výchylkou. Fokusující kvadrupól přiblíží částici k ose, a do defokusujícího kvadrupólu tak částice vstupuje s menší výchylkou a odkloní se méně. Rozostření je proto slabší než předchozí zaostření.
 
-Nejmenší opakující se úsek magnetické struktury tvoří fokusující kvadrupól, úsek bez fokusace, defokusující kvadrupól a opět úsek bez fokusace. Tento úsek se nazývá FODO buňka \cite{Holzer2018}. V úsecích bez fokusace jsou umístěny dipóly. Prstenec SPS je rozdělen na šest shodných úseků, tzv. sextantů, z nichž každý obsahuje 18 FODO buněk \cite[kap. IV.A]{Etisken2023}
+Nejmenší opakující se úsek magnetické struktury tvoří fokusující kvadrupól, úsek bez fokusace, defokusující kvadrupól a opět úsek bez fokusace. Tento úsek se nazývá FODO buňka \cite{Holzer2018}. V úsecích bez fokusace jsou umístěny dipóly. Prstenec SPS je rozdělen na šest shodných úseků, tzv. sextantů, z nichž každý obsahuje 18 FODO buněk \cite[kap. IV.A]{Etisken2023}.
 
 
 
@@ -88,9 +88,9 @@ Nejmenší opakující se úsek magnetické struktury tvoří fokusující kvadr
 	\label{fig:kvadrupoly}
 \end{figure}
 
-Vratná síla kvadrupólů způsobuje, že částice kolem ideální dráhy příčně kmitají. Tyto kmity se nazývají betatronové\footnote{Název pochází z betatronu, kruhového urychlovače elektronů, u kterého byly tyto kmity poprvé popsány. Elektrony jsou nositeli záření beta, odtud název urychlovače. Název se ustálil po publikaci článku Kersta a Serbera v roce 1941 \cite{Bryant1994}.} a počet betatronových kmitů během jednoho oběhu se nazývá \emph{tune} a značí se $Q$ \cite[s. 155]{Holzer2018}. Na hodnotě tune závisí stabilita svazku. Pokud se tune blíží zlomku $n/1$, $n/2$ nebo $n/3$, kde $n$ je celé číslo, nastane rezonance \cite{Holzer2018, Velotti}. Částice pak naráží na stejnou poruchu magnetického pole vždy ve stejné fázi svého kmitu. Účinky poruchy se proto nevyruší, ale sčítají, a amplituda kmitů roste. 
+Vratná síla kvadrupólů způsobuje, že částice kolem ideální dráhy příčně kmitají. Tyto kmity se nazývají betatronové\footnote{Název pochází z betatronu, kruhového urychlovače elektronů. Písmeno beta zde označuje elektron \cite{illinois_betatron}. Pojem betatronové kmity se ustálil po publikaci článku Kersta a Serbera v roce 1941 \cite[s. 7]{Bryant1994}.} a počet betatronových kmitů během jednoho oběhu se nazývá \emph{tune} a značí se $Q$ \cite[s. 155]{Holzer2018}. Na hodnotě tune závisí stabilita svazku. Pokud se tune blíží zlomku $n/1$, $n/2$ nebo $n/3$, kde $n$ je celé číslo, nastane rezonance \cite{Holzer2018, Velotti}. Částice pak naráží na stejnou poruchu magnetického pole vždy ve stejné fázi svého kmitu. Účinky poruchy se proto nevyruší, ale sčítají, a amplituda kmitů roste. 
 
-Fokusační síla kvadrupólu je nepřímo úměrná hybnosti částice. Částice s vyšší hybností je proto fokusována slaběji a má nižší tune než částice s nominální hybností. Závislost tune na hybnosti se nazývá chromaticita:
+Fokusační síla kvadrupólu je nepřímo úměrná hybnosti částice. Částice s vyšší hybností je proto fokusována slaběji a má nižší tune než částice s nominální hybností \cite[s. 164--165]{Holzer2018}. Závislost tune na hybnosti se nazývá chromaticita:
 \begin{equation}
 	\xi = \frac{\Delta Q}{\Delta p / p},
 \end{equation}
@@ -118,24 +118,23 @@ hybností uberou, a rozdíly způsobené kvadrupóly tak vyrovnají
 \subsection{Komplex urychlovačů CERN}
 V komplexu CERN (Organisation européenne pour la recherche nucléaire) je provozováno vícero lineárních a kruhových urychlovačů. V rámci výzkumných experimentů je potřeba zapojit celou kaskádu urychlovačů, kde každý urychlovač urychlí protony na postupně větší a větší energii. Konec této kaskády tvoří Large Hadron Collider (LHC), kde energie částic může dosahovat až $6{,}8\,\text{TeV}$ \cite{cern_accelerator_complex}. 
 
-Mezi nejznámější urychlovače se řadí Proton synchrotron s obvodem $628\,\text{m}$ \cite{gml_prednaska}, Super Proton Synchrotron s obvodem $6{,}9\,\text{km}$ \cite[kap. IV.A]{Etisken2023} a Large Hadron Collider s obvodem $27\,\text{km}$ \cite{cern_LHC}
+Mezi nejznámější urychlovače se řadí Proton synchrotron s obvodem $628\,\text{m}$ \cite{gml_prednaska}, Super Proton Synchrotron s obvodem $6{,}9\,\text{km}$ \cite[kap. IV.A]{Etisken2023} a Large Hadron Collider s obvodem $27\,\text{km}$ \cite{cern_LHC}.
 
-Celý proces začíná ionizací vodíku, při níž vznikají záporné vodíkové ionty
-H$^-$. Lineární urychlovač Linac4 svazek těchto částic urychlí na $160\,\text{MeV/c}$. Při injekci do Proton Synchrotron Boosteru (PSB) jsou z iontů odstraněny oba elektrony, takže dále pokračují čisté protony. PSB urychlí protony na $2\,\text{GeV/c}$ a injektuje je do Proton Synchrotronu (PS), ze kterého už protony, urychlené až na $26\,\text{GeV/c}$, následně putují do Super Proton Synchrotronu (SPS), kde dosahují energie až $450\,\text{GeV/c}$
+Celý proces začíná u záporných vodíkových iontů H$^-$, tedy atomů vodíku s jedním elektronem navíc. Lineární urychlovač Linac4 je urychlí na energii $160\,\text{MeV}$. Při injekci do Proton Synchrotron Boosteru (PSB) se z iontů odstraní oba elektrony, takže dále pokračují jen protony. PSB je urychlí na $2\,\text{GeV}$ a předá do Proton Synchrotronu (PS). Z něj protony s energií až $26\,\text{GeV}$ putují do Super Proton Synchrotronu (SPS), kde dosahují energie až $450\,\text{GeV}$ \cite{cern_accelerator_complex}.
 
-Částice se urychlují pro různé experimenty, které vyžadují aby měly určité parametry. Proto ne vždy je potřeba urychlovat částice až na úroveň LHC, často tedy jsou částice, nebo svazky částic, odváděny už dříve. Podrobněji je to znázorněno na obr. \ref{fig:cern_komplex_schema}.
+Částice se urychlují pro různé experimenty, které vyžadují, aby měly určité parametry. Proto ne vždy je potřeba urychlovat částice až na úroveň LHC, často tedy jsou částice, nebo svazky částic, odváděny už dříve. Podrobněji je to znázorněno na obr. \ref{fig:cern_komplex_schema}.
 
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=1\textwidth]{pict/cern_accelerator_complex.png}
-	\caption{Schéma akcelerátorového komplexu CERN} 
+	\caption{Schéma komplexu urychlovačů CERN. Zdroj: CERN \cite{cern_accelerator_complex}.}
 	\label{fig:cern_komplex_schema}
 \end{figure}
 
 \subsection{Super Proton Synchrotron}
-Super Proton Synchrotron je druhý největší kruhový urychlovač v CERN o obvodu 6911,5 m \cite[kap. IV.A]{Etisken2023}. Protony v něm obíhají s energií až $450 \,\text{GeV}$ a frekvencí $f_{rev} = 43{,}38 \,\text{kHz}$ \cite{DAQ_Belohrad}.
+Super Proton Synchrotron je kruhový urychlovač o obvodu $6911{,}5\,\text{m}$ \cite[kap. IV.A]{Etisken2023}. Protony v něm dosahují energie až $450\,\text{GeV}$ \cite{cern_accelerator_complex} a obíhají s frekvencí $f_\text{rev} = 43{,}38\,\text{kHz}$ \cite[tab. 1]{N23}.
 
-SPS je posledním urychlovačem v řetězci injektorů LHC, ale jeho hlavními uživateli jsou experimenty s pevným terčem v oblasti North Area \cite{Velotti} \ref{fig:cern_komplex_schema} (viz obr. \ref{fig:cern_komplex_schema}). Pro LHC jsou
+SPS je posledním urychlovačem v řetězci injektorů LHC, ale jeho hlavními uživateli jsou experimenty s pevným terčem v oblasti North Area \cite{Velotti} (viz obr. \ref{fig:cern_komplex_schema}). Pro LHC jsou
 protony urychlovány na $450\,\text{GeV}$, pro experimenty v North Area na
 $400\,\text{GeV}$ \cite{Velotti}.
 
@@ -144,7 +143,14 @@ $400\,\text{GeV}$ \cite{Velotti}.
 
 Svazek lze z kruhového urychlovače vyvést dvěma způsoby. Při rychlé extrakci vychýlí celý svazek během jediného oběhu tzv. kicker, tedy dipólový magnet určený pro pulzní provoz, jehož pole naběhne během velmi krátké doby. Aby náběh pole nezasáhl částice, musí být ve svazku mezera odpovídající délky \cite[tab. 1]{N23}. SPS takto plní LHC a dodává svazek také experimentům AWAKE a HiRadMat \cite{Velotti}. Experimenty v oblasti North Area však vyžadují, aby byly protony na terč dodávány co nejrovnoměrněji, tedy s co nejvyšším tzv. \emph{duty factorem} (viz kap. \ref{sec:spill}). Pro ně se používá pomalá extrakce, při níž se svazek vyvádí postupně po dobu několika sekund \cite{Velotti}.
 
-Pro pomalou extrakci se v SPS využívá třetinová rezonance (\emph{third-integer resonance}), kterou budí extrakční sextupólové magnety \cite{Velotti}. Síla sextupólu roste s kvadrátem výchylky částice \cite[kap. 4.2]{Holzer2018}, takže při každém průletu částici mírně vychýlí. Horizontální tune svazku se nastaví v těsném okolí hodnoty $80/3$, neboli na $\nu_x = 26{,}66$ a vertikální $\nu_y = 26{,}58$ \cite{Velotti}. Částice se pak v sextupólech objevuje po každých třech obězích přibližně ve stejné fázi svého betatronového kmitu. Jejich působení se proto nevyruší, ale sčítá, a amplituda kmitů roste.
+Pro pomalou extrakci se v SPS využívá třetinová rezonance (\emph{third-integer resonance}), kterou budí extrakční sextupólové magnety \cite{Velotti}. Síla sextupólu roste s kvadrátem výchylky částice \cite[kap. 4.2]{Holzer2018}, takže při každém průletu částici mírně vychýlí. Horizontální tune svazku se nastaví v těsném okolí hodnoty $80/3 \approx 26{,}67$, konkrétně na $\nu_x = 26{,}66$ a vertikální na $\nu_y = 26{,}58$ \cite{Velotti}. Částice se pak v sextupólech objevuje po každých třech obězích přibližně ve stejné fázi svého betatronového kmitu. Jejich působení se proto nevyruší, ale sčítá, a amplituda kmitů roste (viz obr. \ref{fig:rezonance_faze}).
+
+\begin{figure}[ht]
+	\centering
+	\includegraphics[width=0.9\textwidth]{pict/rezonance_faze.png}
+	\caption{Vývoj polohy částice ve fázovém prostoru po jednotlivých obězích při působení jednoho sextupólu. a) Tune je násobkem $1/3$, příspěvky se sčítají a amplituda roste. b) Tune není násobkem $1/3$, příspěvky se vyruší. Převzato z \cite[obr. 2.5]{sextupole_resonance_obrazek}.}
+	\label{fig:rezonance_faze}
+\end{figure}
 
 Protože síla sextupólů roste s výchylkou, rezonance ovlivňuje především částice s velkou amplitudou kmitů. Ve fázovém prostoru, tedy v rovině tvořené polohou a úhlem částice, tak vznikne stabilní oblast ohraničená hranicí nazývanou separatrix. Částice uvnitř této oblasti zůstávají na stabilních trajektoriích (viz obr. \ref{fig:separatrix_diagram}). Částicím vně oblasti amplituda s každými třemi oběhy roste, až dosáhnou elektrostatického septa, což je rovina tenkých uzemněných drátků za separatrix, za kterou se dále nachází elektroda na vysokém napětí. Částice, které překročí hranici drátků, jsou odkloněny elektrickým polem do extrakčního kanálu \cite{Velotti}. Další vychýlení, potřebné pro vstup do přenosové linky TT20, zajistí magnetická septa MST a MSE \cite{Velotti}. Tímto způsobem lze vyvést až $4\cdot10^{13}$ protonů za jeden spill \cite{Velotti}.
 
@@ -187,7 +193,7 @@ shrnuje tab. \ref{tab:frekvence_zajmu}.
 
 \begin{table}[htbp]
 	\centering
-	\caption{Frekvence zájmu ve spillu \cite[tab. 1]{N23}}.
+	\caption{Frekvence zájmu ve spillu \cite[tab. 1]{N23}.}
 	\label{tab:frekvence_zajmu}
 	\begin{tabular}{ll}
 		\hline
@@ -216,13 +222,14 @@ Složka $200\,\text{MHz}$ odpovídá frekvenci střídání polarit elektrickéh
 
 SPS je dále vybaven RF systémem $800\,\text{MHz}$ pro řízené zvětšení podélné emitance svazku (longitudinal blow-up) \cite[tab. 1]{N23}. Tato složka ale leží mimo rozsah práce.
 
-Hlavní frekvence zájmu v rámci této práce bude $200\,\text{MHz}$. Všechny frekvence zájmu ale pokrývají rozsah od desítek hertzů po stovky megahertzů, tedy přes sedm řádů. To klade značné nároky na měřicí systém, jehož princip popisuje následující kapitola.
+Hlavní frekvence zájmu v rámci této práce bude $200\,\text{MHz}$. Všechny frekvence zájmu ale pokrývají rozsah od desítek hertzů po stovky megahertzů, tedy přes sedm řádů. To klade značné nároky na měřicí systém, jehož princip popisují kap. \ref{sec:analog} a \ref{sec:daq}.
 
 
 \section{Základy číslicového zpracování signálu}
-Popis měřicího řetězce v následující kapitole vyžaduje základní pojmy číslicového zpracování signálu. Teorie je ale využita napříč celou prací.
+Popis měřicího řetězce v dalších kapitolách vyžaduje základní pojmy číslicového zpracování signálu. Teorie je ale využita napříč celou prací.
 
 \subsection{Vzorkování a kvantování}
+\label{sec:kvantovani}
 Při převádění analogového signálu do digitální podoby je zapotřebí analogově-digitálního převodníku (ADC, analog to digital converter), který při zpracování signálu pokrývá vzorkování a kvantování \cite{MeyerBaese2014}.
 
 Při vzorkování převodník snímá sledovanou veličinu v pravidelných okamžicích. Frekvence tohoto snímání se nazývá vzorkovací frekvence a uvádí se v Sa/s nebo SPS (samples per second), ve specifikaci pak MSPS (megasamples per second). Ke správnému nastavení vzorkovací frekvence se používá vzorkovací teorém, který říká, že lze signál ze vzorků zpětně rekonstruovat, pokud platí:
@@ -280,11 +287,12 @@ DFT předpokládá, že se analyzovaný úsek periodicky opakuje s periodou rovn
 
 Protože se spektrum navzorkovaného signálu opakuje s periodou $f_s$, horní polovina binů ($k > N/2$) se považuje za záporné frekvence. Bin $N-1$ tak odpovídá frekvenci $-f_s/N$, bin $N-2$ frekvenci $-2f_s/N$ a tak dále. U reálného signálu je horní polovina spektra komplexně sdružená s dolní polovinou a nenese žádnou novou informaci. Užitečné je proto pouze pásmo $0$ až $f_s/2$, což odpovídá vzorkovacímu teorému \cite[s. 419]{MeyerBaese2014}. U komplexního signálu, jaký vzniká například při číslicové konverzi dolů (viz kap. \ref{sec:ddc}), se kladné a záporné frekvence liší, a všech $N$ binů proto nese informaci v celém pásmu od $-f_s/2$ do $f_s/2$.
 
-Přímý výpočet DFT vyžaduje řádově $N^2$ operací \cite[s. 424]{MeyerBaese2014}. Proto se v praxi používá rychlá Fourierova transformace (FFT, Fast Fourier Transform), což je skupina efektivních algoritmů dávajících shodný výsledek s výrazně menším počtem operací. Nejpoužívanější algoritmus radix-2 potřebuje přibližně $\frac{N}{2}\log_2 N$ základních operací \cite[tab. 6.3]{MeyerBaese2014}, pro $N = 8192$ tedy přibližně 53 tisíc místo 67 milionů. Vyžaduje délku $N$ rovnou mocnině dvou, proto zadání uvažuje délky 4096 nebo 8192. Díky své efektivitě lze FFT realizovat v FPGA jako průběžně zpracovávanou (streaming) FFT, která počítá spektra průběžně přímo z datového toku \cite[kap. 3]{Zadani}.
+Přímý výpočet DFT vyžaduje řádově $N^2$ operací \cite[s. 424]{MeyerBaese2014}. Proto se v praxi používá rychlá Fourierova transformace (FFT, Fast Fourier Transform), což je skupina efektivních algoritmů dávajících shodný výsledek s výrazně menším počtem operací. Nejpoužívanější algoritmus radix-2 potřebuje přibližně $\frac{N}{2}\log_2 N$ základních operací \cite[tab. 6.3]{MeyerBaese2014}, pro $N = 8192$ tedy přibližně 53 tisíc místo 67 milionů. Vyžaduje délku $N$ rovnou mocnině dvou, proto zadání uvažuje délky 4096 nebo 8192. Díky své efektivitě lze FFT realizovat v FPGA jako průběžně zpracovávanou (streaming) FFT, která počítá spektra z bloků vzorků následujících bezprostředně za sebou \cite[kap. 3]{Zadani}.
 
 
 
 \subsection{Únik spektra a okénkové funkce}
+\label{sec:okna}
 Pokud analyzovaný úsek neobsahuje celistvý počet period některé složky signálu, vznikne při jeho periodickém opakování na hranici úseků skok. Skoková změna obsahuje široké spektrum frekvencí, a energie složky se proto rozprostře i do okolních binů. Tento jev se nazývá únik spektra (leakage) \cite[s. 419]{MeyerBaese2014}. Omezuje se vynásobením měřených vzorků $x[n]$ okénkovou funkcí, která se k okrajům úseku plynule blíží nule, a skok na hranici tak odstraní. Okna se liší šířkou hlavního laloku, tedy schopností rozlišit blízké frekvence, a úrovní postranních laloků, tedy mírou úniku spektra. Okno s nižšími postranními laloky má zároveň širší hlavní lalok \cite[s. 189]{MeyerBaese2014}. Pro tuto práci je volba okna podstatná, protože únik silné složky může zakrýt slabé parazitní složky, jejichž úroveň se při hodnocení SFDR (viz kap. \ref{sec:char_kvality_signalu}) sleduje. 
 
 
@@ -321,10 +329,10 @@ Celkový výkon šumu se přitom nemění, pouze se rozdělí do většího poč
 
 
 \section{SPILL monitoring}
-Pro získání zpětné vazby pro odladění provozních parametrů urychlovače je potřeba kvalitu extrahovaného svazku měřit. Pro tyto potřeby je instalováno vícero měřicích systémů jejichž technologie se neustále vyvijí. Tato kapitola se zabývá těmito systémy a hlouběji probírá sběr a přípravu dat pro systém relevantní pro tuto práci.
+Pro získání zpětné vazby pro odladění provozních parametrů urychlovače je potřeba kvalitu extrahovaného svazku měřit. Pro tyto potřeby je instalováno vícero měřicích systémů jejichž technologie se neustále vyvíjí. Tato kapitola se zabývá těmito systémy a hlouběji probírá sběr a přípravu dat pro systém relevantní pro tuto práci.
 
 \subsection{Monitory spill na SPS}
-Pro měření kvality extrahovaného svazku je implementováno na SPS a extrakčním vývodu TT20 vícero komplexních monitorů:
+Pro měření kvality extrahovaného svazku je implementováno na SPS a extrakční lince TT20 vícero komplexních monitorů:
 
 \begin{enumerate}
 	\item \textbf{Beam Secondary emission Intensity (BSI)} -- monitor intenzity svazku. Protony prolétají velmi tenkou titanovou fólií (tloušťka přibližně $12\,\text{\textmu m}$) a vyrážejí z ní sekundární elektrony, jejichž počet je úměrný počtu prolétajících protonů \cite[kap. 1]{N23}. Monitor tvoří jedna titanová signálová fólie a dvě hliníkové fólie s předpětím až $200\,\text{V}$ \cite{FSMstatus2023}. BSI je v současnosti provozním monitorem spillu SPS, jeho šířka pásma je ale omezena na několik kHz \cite[kap. 1]{N23}. Měří proto celkovou intenzitu vyvedeného svazku a její pomalé změny, nikoli rychlou časovou strukturu spillu.
@@ -335,7 +343,7 @@ Pro měření kvality extrahovaného svazku je implementováno na SPS a extrakč
 \begin{figure}[htp]
 	\centering
 	\includegraphics[width=0.8\textwidth]{pict/SPILL_monitor_photo.png}
-	\caption{Photo of the SPILL monitor installed at position BTV.210352 \cite{DAQ_Belohrad}.} 
+	\caption{Photo of the SPILL monitor installed at position BTV.210352. Source: CERN \cite{DAQ_Belohrad}.} 
 	\label{fig:DAQ_photo}
 \end{figure}
 
@@ -346,23 +354,23 @@ Optické přechodové záření (OTR, Optical Transition Radiation) je puls elek
 
 Průchod tenkou diagnostickou fólií svazek nevyhnutelně mírně rozptýlí a zhorší jeho kvalitu. Dějí se při tom tři hlavní fyzikální jevy:
 \begin{itemize}
-	\item \textbf{Coulombův rozptyl (rozostření svazku):} Kladně nabité částice (např. protony) prolétají kolem kladně nabitých jader atomů kovu ve fólii. Elektromagnetické síly je navzájem odpuzují, čímž se dráha letících protonů nepatrně odchýlí. Svazek se tak po průletu mírně „rozšíří“ do stran a ztratí svou původní ostrost (zvětší se jeho divergence) \cite{PDG2024}.
+	\item \textbf{Coulombův rozptyl (rozostření svazku):} Kladně nabité částice (např. protony) prolétají kolem kladně nabitých jader atomů kovu ve fólii. Elektromagnetické síly je navzájem odpuzují, čímž se dráha letících protonů nepatrně odchýlí. Svazek se tak po průletu mírně „rozšíří“ do stran a ztratí svou původní ostrost (zvětší se jeho divergence) \cite[kap. 34.3]{PDG2024}.
 	
-	\item \textbf{Ionizační ztráty (zpomalení a zahřívání):} Částice při průletu fólií působí svým elektrickým polem na elektrony v atomech a vyrážejí je z nich, fólii tedy ionizují. Předají jim tím zlomek své kinetické energie, o kterou prolétající částice přijdou a samotná fólie se zahřeje \cite{PDG2024}. Při extrémních energiích urychlovače SPS je ale tento úbytek vzhledem k energii svazku zanedbatelný.
+	\item \textbf{Ionizační ztráty (zpomalení a zahřívání):} Částice při průletu fólií působí svým elektrickým polem na elektrony v atomech a vyrážejí je z nich, fólii tedy ionizují. Předají jim tím zlomek své kinetické energie, o kterou prolétající částice přijdou a samotná fólie se zahřeje \cite[kap. 34.2]{PDG2024}. Při extrémních energiích urychlovače SPS je ale tento úbytek vzhledem k energii svazku zanedbatelný.
 	
-	\item \textbf{Jaderné srážky (ztráta částic):} Malá část protonů podstoupí jadernou interakci s atomy fólie. Při ní vznikají sekundární částice a původní proton je ze svazku ztracen \cite{PDG2024}.
+	\item \textbf{Jaderné srážky (ztráta částic):} Malá část protonů podstoupí jadernou interakci s atomy fólie. Při ní vznikají sekundární částice a původní proton je ze svazku ztracen.
 \end{itemize}
 
-Právě proto se OTR fólie vyrábějí z co nejlehčích kovů (často titan nebo hliník) a jsou extrémně tenké \cite{DAQ_Belohrad}. V případě vyváděného svazku (spill) projdou částice touto fólií pouze jednou na své konečné cestě k experimentu. Zmíněné drobné znehodnocení svazku je tak pro fyziky přijatelné, protože získají jeho přesný časový a prostorový profil.
+Právě proto se OTR fólie vyrábějí z kovů jako jsou například titan nebo hliník a jsou extrémně tenké \cite[kap. 2]{DAQ_Belohrad}. V případě vyváděného svazku (spill) projdou částice touto fólií pouze jednou na své konečné cestě k experimentu. Zmíněné drobné znehodnocení svazku je tak pro fyziky přijatelné, protože získají časový průběh jeho intenzity.
 
 
 
 \subsection{Fotonásobič a analogová úprava signálu}
 \label{sec:analog}
 
-Optické přechodové záření, vznikající na fólii monitoru, zachycuje fotonásobič (PMT, Photomultiplier Tube) Hamamatsu H3378-50 \cite[kap. 2]{DAQ_Belohrad}. Fotonásobič převádí dopadající světlo na elektrický proud, jehož velikost sleduje intenzitu světla, a tedy i intenzitu svazku. Pro měření spillu je podstatná jeho rychlost. Náběžná hrana anodového pulzu je $0{,}8\,\text{ns}$ \cite[kap. 1]{N23}. Fotonásobič je napájen vysokým napětím v řádu jednotek kV a jeho výstupní proud nesmí překročit $0{,}2\,\text{mA}$ \cite[kap. 4]{N23}. Citlivost fotonásobiče postupně klesá vlivem záření ze ztrát svazku, což bylo jedním z důvodů přemístění monitoru na méně exponovanou pozici \cite[kap. 3.1, 6]{N23}.
+Optické přechodové záření, vznikající na fólii monitoru, zachycuje fotonásobič (PMT, Photomultiplier Tube) Hamamatsu H3378-50 \cite[kap. 2]{DAQ_Belohrad}. Fotonásobič převádí dopadající světlo na elektrický proud, jehož velikost sleduje intenzitu světla, a tedy i intenzitu svazku. Pro měření spillu je podstatná jeho rychlost. Náběžná hrana anodového pulzu je $0{,}8\,\text{ns}$ \cite[kap. 1]{N23}. Takto krátká náběžná hrana odpovídá velké analogové šířce pásma, a fotonásobič proto frekvence zájmu neomezuje. Fotonásobič je napájen vysokým napětím v řádu jednotek kV a jeho výstupní proud nesmí překročit $0{,}2\,\text{mA}$ \cite[kap. 4]{N23}. Na původním místě monitoru docházelo k vysokým ztrátám svazku. Ztracené částice pravděpodobně dopadaly přímo na fotonásobič a vytvářely v něm parazitní signál, který překryl měřený signál \cite[kap. 3.1]{N23}. Monitor byl proto přemístěn dále po směru svazku na pozici BTV.210352 \cite[kap. 2]{DAQ_Belohrad}, kde byla naměřena přibližně desetkrát nižší dávka záření \cite[kap. 6]{N23}.
 
-Šířku pásma celého řetězce, tedy fotonásobiče, zesilovače a dlouhého kabelu, ověřilo laboratorní měření s pulzním laserem. Frekvenční odezva řetězce zůstává nad úrovní 	$-3\,\text{dB}$ až přes $200\,\text{MHz}$ \cite[kap. 4, obr. 9]{N23}. Řetězec tak pokrývá všechny frekvence zájmu uvedené v tab. \ref{tab:frekvence_zajmu} kromě složky $800\,\text{MHz}$, která se zpracovává zvlášť.
+Šířku pásma ověřilo laboratorní měření s pulzním laserem na srovnatelné sestavě fotonásobiče, zesilovače a dlouhého kabelu. Frekvenční odezva řetězce zůstává nad úrovní 	$-3\,\text{dB}$ až přes $200\,\text{MHz}$ \cite[kap. 4, obr. 9]{N23}. Řetězec tak pokrývá všechny frekvence zájmu uvedené v tab. \ref{tab:frekvence_zajmu} kromě složky $800\,\text{MHz}$, která se zpracovává zvlášť.
 
 Signál z fotonásobiče dále zpracovává jednotka úpravy signálu, umístěná přímo u monitoru (viz obr. \ref{fig:analog_retezec}). Za vstupním oddělovacím zesilovačem s impedancí $50\,\Omega$ se signál dělí do dvou cest \cite[kap. 4.1.2]{DAQ_Belohrad}:
 
@@ -381,7 +389,7 @@ Signál z fotonásobiče dále zpracovává jednotka úpravy signálu, umístěn
 
 Signál každé cesty se z monitoru v tunelu přenáší k měřicímu systému na povrchu diferenciálně, tedy po dvojici koaxiálních kabelů. Obě cesty tak využívají celkem čtyři kabely Heliflex HCA78-50. Útlum kabelu závisí na frekvenci, například na $300\,\text{MHz}$ činí $2\,\text{dB}$ na $100\,\text{m}$ \cite[kap. 4.1.2]{DAQ_Belohrad}. Diferenciální přenos potlačuje souhlasné rušení, které se do obou kabelů dvojice naindukuje stejně a odečtením se vyruší.
 
-Na povrchu signál přebírá vstupní obvod ADC (ve zdrojích nazývaný ADC front-end). Jeho zesilovače vyrovnávají útlum dlouhých kabelů a zajišťují impedanční zakončení vstupů ADC. V nízkofrekvenční cestě je navíc nastavitelný stejnosměrný posun, kterým se signál umístí do rozsahu ADC. Vysokofrekvenční cesta ho nepotřebuje, protože přenáší pouze střídavý signál. Front-end také napájí jednotku úpravy signálu a je ovládán stejnou linkou UART \cite[kap. 4.1.2]{DAQ_Belohrad}. Oba diferenciální páry jsou navzorkovány dvěma dvojicemi kanálů ADC a výsledný signál každé cesty vzniká až digitálně jako rozdíl dvou kanálů \cite[kap. 4.1.2]{DAQ_Belohrad}. Digitální část měřicího řetězce popisuje následující podkapitola.
+Na povrchu signál přebírá vstupní obvod ADC (ve zdrojích nazývaný ADC front-end). Jeho zesilovače vyrovnávají útlum dlouhých kabelů a zajišťují impedanční zakončení vstupů ADC. V nízkofrekvenční cestě je navíc nastavitelný stejnosměrný posun, kterým se signál umístí do rozsahu ADC. Vysokofrekvenční cesta ho nepotřebuje, protože přenáší pouze střídavý signál. Front-end také napájí jednotku úpravy signálu a obě jednotky jsou ovládány společnou linkou UART \cite[kap. 4.1.2]{DAQ_Belohrad}. Oba diferenciální páry jsou navzorkovány dvěma dvojicemi kanálů ADC a výsledný signál každé cesty vzniká až digitálně jako rozdíl dvou kanálů \cite[kap. 4.1.2]{DAQ_Belohrad}. Digitální část měřicího řetězce popisuje následující podkapitola kap. \ref{sec:daq}.
 
 \section{Aktuálně implementovaný měřicí řetězec}
 \label{sec:daq}
@@ -389,7 +397,7 @@ Na povrchu signál přebírá vstupní obvod ADC (ve zdrojích nazývaný ADC fr
 Tato kapitola popisuje digitální část měřicího řetězce monitoru OTR-PMT, která byla nasazena během technické odstávky YETS 23-24 \cite[kap. 5]{DAQ_Belohrad}. Nejprve je představena hardwarová platforma a formát dat z ADC, poté režimy měření a nakonec omezení současného řešení, ze kterých vychází tato práce.
 
 \subsection{Hardwarová platforma}
-Měřicí systém je postaven na desce VFC (VME FMC Carrier), což je vývojová platforma používaná v CERN pro systémy měření svazku. Deska je umístěna ve VME rámu a jejím jádrem je programovatelné hradlové pole (FPGA) Arria V GX \cite[kap. 4.1.1]{DAQ_Belohrad}. Hlavní parametry systému shrnuje tab. \ref{tab:daq_parametry}.
+Měřicí systém je postaven na desce VFC (VME FMC Carrier), což je vývojová platforma používaná v CERN pro systémy měření svazku. Deska je umístěna ve VME crate a jejím jádrem je programovatelné hradlové pole (FPGA) Arria V GX \cite[kap. 4.1.1]{DAQ_Belohrad}. Hlavní parametry systému shrnuje tab. \ref{tab:daq_parametry}.
 
 \begin{table}[htbp]
 	\centering
@@ -415,14 +423,14 @@ Měřicí systém je postaven na desce VFC (VME FMC Carrier), což je vývojová
 
 Analogově-číslicový převodník je realizován modulem IAM FMC-500, který se na desku VFC připojuje konektorem FMC. Modul má čtyři kanály se vzorkovací frekvencí $500\,\text{MSPS}$ a analogovou šířkou pásma $600\,\text{MHz}$ \cite{DAQ_Belohrad}.
 
-Pro dlouhé záznamy v pomalém režimu je systém doplněn zadním modulem (RTM, Rear Transition Module) s pamětmi SSRAM, připojeným přes zadní konektor VME. Řízení systému a výpočet spekter zajišťuje počítač MEN A25 ve stejném VME rámu \cite[kap. 4.1.2]{DAQ_Belohrad}. Pro práci je důležité hlavně FPGA Arria V, které je cílovým obvodem, pro který je navrhován model SDR.
+Pro dlouhé záznamy v pomalém režimu je systém doplněn zadním modulem (RTM, Rear Transition Module) s pamětmi SSRAM, připojeným přes zadní konektor VME. Řízení systému a výpočet spekter zajišťuje počítač MEN A25 ve stejném VME crate \cite[kap. 4.1.2]{DAQ_Belohrad}. Pro práci je důležité hlavně FPGA Arria V, které je cílovým obvodem, pro který je navrhován model SDR.
 
 \subsection{Formát dat a rozhraní ADC}
 \label{sec:format_dat}
 
 ADC předává data do FPGA sériovým rozhraním JESD204B po osmi vysokorychlostních linkách. Data přicházejí v rámcích o délce 256 bitů s taktem $125\,\text{MHz}$, tedy jeden rámec každých $8\,\text{ns}$. Každý rámec obsahuje čtyři po sobě jdoucí vzorky z každého ze čtyř kanálů. Vzorek má 14 bitů a je zarovnán vlevo v šestnáctibitovém slově, dva nejnižší bity jsou tedy nulové \cite[kap. 4.1.2]{DAQ_Belohrad}. Vzorky jsou kódovány ve dvojkovém doplňku \cite[kap. 4]{Zadani}.
 
-Čtyři vzorky v jednom rámci přímo vyplývají z poměru vzorkovací frekvence a taktu rozhraní, protože $500\,\text{MSPS} / 125\,\text{MHz} = 4$. Šířka rámce tomu odpovídá: $4\ \text{vzorky} \times 4\ \text{kanály} \times 16\ \text{bitů} = 256\ \text{bitů}$. FPGA proto nedostává jeden vzorek za takt, ale čtyři současně, a celé zpracování signálu musí racovat paralelně se čtyřmi vzorky. Z tohoto důvodu zadání požaduje, aby model SDR zpracovával čtyři vzorky v jednom taktu \cite[kap. 4]{Zadani}.
+Čtyři vzorky v jednom rámci přímo vyplývají z poměru vzorkovací frekvence a taktu rozhraní, protože $500\,\text{MSPS} / 125\,\text{MHz} = 4$. Šířka rámce tomu odpovídá: $4\ \text{vzorky} \times 4\ \text{kanály} \times 16\ \text{bitů} = 256\ \text{bitů}$. FPGA proto nedostává jeden vzorek za takt, ale čtyři současně, a celé zpracování signálu musí pracovat paralelně se čtyřmi vzorky. Z tohoto důvodu zadání požaduje, aby model SDR zpracovával čtyři vzorky v jednom taktu \cite[kap. 4]{Zadani}.
 
 Za přijímacím rozhraním následují bloky výběru kanálů. Ty umožňují zpracovávat jeden kanál, libovolnou dvojici kanálů, nebo diferenciální pár \cite[kap. 4.1.2]{DAQ_Belohrad}. Právě takto vzniká signál každé z analogových cest popsaných v kap. \ref{sec:analog}.
 
@@ -451,7 +459,7 @@ $100\,\text{ms}$ \cite[kap. 3.1]{DAQ_Belohrad}.
 \end{table}
 
 \begin{description}
-	\item[Pomalý režim] průměruje příchozí data na nižší vzorkovací frekvenci. Požadovaná šířka pásma 0,1 MHz odpovídá vzorkovací frekvenci alespoň 200 kHz \cite[kap. 3.2]{DAQ_Belohrad}. Pomalý režim proto průměruje příchozí data na nižší vzorkovací frekvenci, kterou lze nastavit v rozsahu $100\,\text{kHz}$ až přibližně $4\,\text{MHz}$ a ukládá je do pamětí SSRAM na modulu RTM. Při současné kapacitě $64\,\text{Mbit}$ lze celý spill zaznamenat se vzorkovací frekvencí přibližně $800\,\text{kHz}$ \cite[kap. 4.1.2, 5]{DAQ_Belohrad}, což odpovídá pásmu do $400\,\text{kHz}$ \cite[kap. 2]{Zadani}.
+	\item[Pomalý režim] Slouží ke sledování zvlnění napájecích zdrojů. Požadovaná šířka pásma 0,1 MHz odpovídá vzorkovací frekvenci alespoň 200 kHz \cite[kap. 3.2]{DAQ_Belohrad}. Pomalý režim proto průměruje příchozí data na nižší vzorkovací frekvenci, kterou lze nastavit v rozsahu $100\,\text{kHz}$ až přibližně $4\,\text{MHz}$ a ukládá je do pamětí SSRAM na modulu RTM. Při současné kapacitě $64\,\text{Mbit}$ lze celý spill zaznamenat se vzorkovací frekvencí přibližně $800\,\text{kHz}$ \cite[kap. 4.1.2, 5]{DAQ_Belohrad}, což odpovídá pásmu do $400\,\text{kHz}$ \cite[kap. 2]{Zadani}.
 
 	\item[Rychlý režim] ukládá data se vzorkovací frekvencí $500$, $250$ nebo $125\,\text{MSPS}$ do pamětí DDR. Nižší frekvence vznikají průměrováním dvou nebo čtyř vzorků. Při $500\,\text{MSPS}$ pojmou paměti nejvýše přibližně $1\,\text{s}$ záznamu \cite[kap. 4.1.2]{DAQ_Belohrad}.
 
@@ -511,7 +519,16 @@ Softwarově definované rádio (SDR) je koncept z oblasti rádiové komunikace, 
 \begin{equation}
 	\cos a \cdot \cos b = \tfrac12\left[\cos(a-b) + \cos(a+b)\right]
 \end{equation}
-Složku na součtu frekvencí lze snadno odfiltrovat. Rozdílová složka je ale problematická. Pokud je $f_\text{NCO} = 200\,\text{MHz}$, posune se složka signálu $201\,\text{MHz}$ na $201 - 200 = 1\,\text{MHz}$ a složka $199\,\text{MHz}$ na $199 - 200 = -1\,\text{MHz}$. Protože je kosinus sudá funkce, platí $\cos(-x) = \cos(x)$, a obě složky se proto objeví na stejné frekvenci $1\,\text{MHz}$. Po vynásobení samotným kosinem tak nelze rozlišit, zda složka ležela nad, nebo pod $f_\text{NCO}$. Proto se signál násobí dvěma signály v kvadratuře, kosinem a záporným sinem. Výsledkem je komplexní signál se složkou ve fázi ($I$) a kvadraturní složkou ($Q$), který odpovídá násobení komplexní exponenciálou \cite[s. 516--517, obr. 7.35, 7.36]{MeyerBaese2014}:
+Pro složku signálu o frekvenci $f$ je $a = 2\pi f n / f_s$ a pro oscilátor $b = 2\pi f_\text{NCO} n / f_s$. Po dosazení platí:
+\begin{equation}
+	\begin{split}
+		\cos\left(2\pi f \frac{n}{f_s}\right) \cos\left(2\pi f_\text{NCO} \frac{n}{f_s}\right)
+		= \tfrac12 \Big[ &\cos\left(2\pi (f - f_\text{NCO}) \frac{n}{f_s}\right) \\
+		+ &\cos\left(2\pi (f + f_\text{NCO}) \frac{n}{f_s}\right) \Big]
+	\end{split}
+	\label{eq:soucin_kosinu}
+\end{equation}
+Složku na součtu frekvencí $f + f_\text{NCO}$ lze snadno odfiltrovat. Složka na rozdílu frekvencí $f - f_\text{NCO}$ je ale problematická. Pokud je $f_\text{NCO} = 200\,\text{MHz}$, posune se složka signálu $201\,\text{MHz}$ na $201 - 200 = 1\,\text{MHz}$ a složka $199\,\text{MHz}$ na $199 - 200 = -1\,\text{MHz}$. Protože je kosinus sudá funkce, platí $\cos(-x) = \cos(x)$, a obě složky se proto objeví na stejné frekvenci $1\,\text{MHz}$. Po vynásobení samotným kosinem tak nelze rozlišit, zda složka ležela nad, nebo pod $f_\text{NCO}$. Proto se signál násobí dvěma signály v kvadratuře, kosinem a záporným sinem. Výsledkem je komplexní signál se složkou ve fázi ($I$) a kvadraturní složkou ($Q$), který odpovídá násobení komplexní exponenciálou \cite[s. 516--517, obr. 7.35, 7.36]{MeyerBaese2014}:
 \begin{equation}
 	y[n] = x[n]\, e^{-j 2\pi f_\text{NCO} n / f_s}
 	\label{eq:ddc}
@@ -552,7 +569,6 @@ Protože FPGA zpracovává čtyři vzorky v jednom taktu (viz kap. \ref{sec:form
 
 \subsection{Komplexní směšovač}
 \label{sec:smesovac}
-
 Komplexní směšovač realizuje vztah \eqref{eq:ddc}. Protože je vstupní signál reálný, rozpadá se komplexní násobení na dvě reálná násobení \cite[s. 516, obr. 7.35]{MeyerBaese2014}:
 \begin{equation}
 	I[n] = x[n] \cos\varphi[n], \qquad Q[n] = -x[n] \sin\varphi[n]
@@ -562,13 +578,12 @@ Pro každý vzorek jsou tedy potřeba dvě násobičky, a protože se v každém
 
 \subsection{Filtrace a decimace}
 \label{sec:filtrace}
-
 Po směšování leží sledované pásmo kolem nulové frekvence a zabírá jen malou část celého pásma. Vzorkovací frekvenci lze proto snížit decimací. Tím se zmenší množství dat pro FFT a při stejném počtu bodů $N$ se zjemní frekvenční rozlišení (viz kap. \ref{sec:dft}).
 
 Decimace činitelem $R$ znamená ponechat jen každý $R$-tý vzorek. Nová vzorkovací frekvence je $f_s/R$. Složky ležící mimo nové pásmo by se při decimaci překlopily do užitečného pásma. Tento aliasing je nevratný, a decimaci proto musí předcházet dolní propust, která tyto složky potlačí \cite[s. 305, obr. 5.1, 5.2]{MeyerBaese2014}. Následující podkapitoly popisují dva typy filtrů, které se k tomu používají.
 
 \subsubsection{FIR filtry}
-
+\label{sec:fir}
 Filtr s konečnou impulzní odezvou (FIR, Finite Impulse Response) o délce $L$ počítá výstup jako vážený součet posledních $L$ vstupních vzorků:
 \begin{equation}
 	y[n] = \sum_{k=0}^{L-1} h[k]\, x[n-k],
@@ -592,10 +607,9 @@ Při velkých decimačních činitelích se decimace provádí ve více stupníc
 
 \subsection{FFT a průběžný výpočet spektra}
 \label{sec:fft}
+Spektrum decimovaného signálu se počítá diskrétní Fourierovou transformací (viz kap. \ref{sec:dft}) pomocí algoritmu FFT \cite[kap. 6.2]{MeyerBaese2014}. Zadání požaduje FFT o délce $N = 4096$ nebo $8192$ bodů \cite[kap. 4]{Zadani}. FFT pracuje po blocích, tedy načte $N$ vzorků, vypočítá z nich jedno spektrum a pokračuje dalším blokem. Průběžná (streaming) architektura zpracovává bloky bezprostředně za sebou \cite[s. 458]{MeyerBaese2014}, a navenek se proto jeví jako nepřetržitá. Protože se spektrum počítá z konečného úseku signálu, zařazuje se před FFT násobení okénkovou funkcí, které omezuje únik spektra (viz kap. \ref{sec:okna}). Na výstup se posílají jen amplitudy vybraných frekvencí a jejich okolí \cite[kap. 4]{Zadani}.
 
-Spektrum decimovaného signálu se počítá diskrétní Fourierovou transformací (viz kap. \ref{sec:dft}) pomocí algoritmu FFT \cite[kap. 6.2]{MeyerBaese2014}. Zadání požaduje FFT o délce $N = 4096$ nebo $8192$ bodů \cite[kap. 4]{Zadani}. Na rozdíl od výpočtu nad uloženým záznamem zpracovává průběžná (streaming) FFT nepřetržitý tok vzorků \cite[s. 458]{MeyerBaese2014} a na výstup posílá jen amplitudy vybraných frekvencí a jejich okolí \cite[kap. 4]{Zadani}. Vhodnou architekturu FFT pro FPGA popisuje kap. \ref{sec:fpga}.
-
-Šířka frekvenční přihrádky a doba výpočtu jednoho spektra závisí na vzorkovací frekvenci po decimaci $f_\text{out}$:
+Šířka binu a doba záznamu pro jedno spektrum závisí na vzorkovací frekvenci po decimaci $f_\text{out}$:
 \begin{equation}
 	\Delta f = \frac{f_\text{out}}{N},
 	\qquad
@@ -614,8 +628,8 @@ Tab. \ref{tab:sdr_parametry} uvádí tyto hodnoty pro obě pásma ze zadání a 
 		Šířka pásma & $50\,\text{MHz}$ & $5\,\text{kHz}$ \\
 		Decimační činitel $R$ & 10 & $10^5$ \\
 		Vzorkovací frekvence $f_\text{out}$ & $50\,\text{MHz}$ & $5\,\text{kHz}$ \\
-		Šířka přihrádky $\Delta f$ & $12{,}2\,\text{kHz}$ & $1{,}22\,\text{Hz}$ \\
-		Doba jednoho spektra $T_\text{FFT}$ & $81{,}9\,\text{\textmu s}$ & $0{,}82\,\text{s}$ \\
+		Šířka binu $\Delta f$ & $12{,}2\,\text{kHz}$ & $1{,}22\,\text{Hz}$ \\
+		Doba záznamu $T_\text{FFT}$ & $81{,}9\,\text{\textmu s}$ & $0{,}82\,\text{s}$ \\
 		\hline
 	\end{tabular}
 \end{table}
@@ -640,9 +654,9 @@ Při výpočtech bitová šířka roste. Součin dvou čísel má šířku rovno
 
 Aby bitová šířka nerostla s každým stupněm řetězce, je nutné ji průběžně zmenšovat. V praxi se uvnitř jednoho výpočtu, například při sčítání součinů ve FIR filtru, ponechává plná šířka a zmenšuje se až jeho výsledek. Každé zmenšení totiž zmenší přesnost a přidá šum, a proto se provádí co nejméněkrát.
 
-Prosté oříznutí (truncation) je nejlevnější, protože bity se jen zahodí. Ve dvojkovém doplňku mají všechny bity kromě nejvyššího kladnou váhu \cite[s. 59]{MeyerBaese2014}. Jejich zahozením se proto hodnota vždy zmenší nebo nezmění, a oříznutí tak zaokrouhluje vždy dolů. Chyba leží v rozsahu $-\Delta$ až $0$ a její průměr $-\Delta/2$ se v signálu projeví jako stejnosměrná složka. Zaokrouhlení k nejbližší hodnotě tuto složku nevytváří, stojí však jednu sčítačku navíc. Oba postupy přidávají kvantizační šum stejně jako převodník (viz kap. \ref{sec:kvantovani}). Oříznutí se proto používá tam, kde stejnosměrná složka nevadí, a zaokrouhlení tam, kde by zkreslila měřený signál.
+Prosté oříznutí (truncation) je nejlevnější, protože bity se jen zahodí. Ve dvojkovém doplňku mají všechny bity kromě nejvyššího kladnou váhu \cite[s. 59]{MeyerBaese2014}. Jejich zahozením se proto hodnota vždy zmenší nebo nezmění, a oříznutí tak zaokrouhluje vždy dolů. Chyba leží v rozsahu $-\Delta$ až $0$ a její průměr $-\Delta/2$ se v signálu projeví jako stejnosměrná složka. Zaokrouhlení k nejbližší hodnotě tuto složku nevytváří, stojí však jednu sčítačku navíc. Oba postupy přidávají kvantizační šum stejně jako převodník (viz kap. \ref{sec:kvantovani}). Oříznutí se proto používá tam, kde stejnosměrná složka nevadí, a zaokrouhlení tam, kde by zkreslila měřený signál. V řetězci SDR je to důležité hlavně za směšovačem, kde by se stejnosměrná složka ve spektru překryla se složkou signálu na frekvenci $f_\text{NCO}$.
 
-Horní bity se v praxi dimenzují s rezervou, takzvanými ochrannými bity, aby k přetečení vůbec nedošlo \cite[s. 108]{MeyerBaese2014}. Kde rezerva nestačí, například při zúžení sběrnice před dalším stupněm, hodnota se do nové šířky nemusí vejít. Výsledek se pak buď omezí na nejbližší zobrazitelnou hodnotu (saturace), nebo přeskočí na opačný konec rozsahu (přetečení dokola) \cite[s. 108]{MeyerBaese2014}. Saturace signál pouze zploští, zatímco přetečení dokola v něm způsobí skok a ve spektru široké pásmo parazitních složek. Při zmenšování bitové šířky se proto obvykle používá saturace. 
+Horní bity se v praxi dimenzují s rezervou, takzvanými ochrannými bity, aby k přetečení vůbec nedošlo \cite[s. 108]{MeyerBaese2014}. Kde rezerva nestačí, například při zúžení sběrnice před dalším stupněm, hodnota se do nové šířky nemusí vejít. Výsledek se pak buď omezí na nejbližší zobrazitelnou hodnotu (saturace), nebo přeskočí na opačný konec rozsahu (přetečení dokola) \cite[s. 108]{MeyerBaese2014}. Saturace signál pouze zploští, zatímco přetečení dokola v něm způsobí skok a ve spektru široké pásmo parazitních složek. Proto se při zmenšování bitové šířky obvykle používá saturace. Její nevýhodou je, že se projeví jen několika falešnými spektrálními čarami, a chyba tak může zůstat skrytá. Při ladění řetězce proto může být vhodnější ponechat přetečení, které je v časovém průběhu dobře viditelné.
 
 
 Model, který počítá se stejnými celými čísly, šířkami a způsobem zaokrouhlení jako hardware, se nazývá bit-true model. Jeho výstup se shoduje s výstupem FPGA bit po bitu, a návrh lze proto ověřit ještě před implementací.
@@ -670,7 +684,3 @@ Deska VFC je osazena obvodem Arria V GX se 115 tisíci logickými elementy a $15
 
 
 Například tabulka s 1024 položkami o šířce 8 bitů zabere přibližně jeden blok M10K. Banka čtyř oscilátorů s výstupy sinus i kosinus však potřebuje ve své plné velikosti osm takových tabulek.
-
-
-
-
