@@ -2,22 +2,22 @@
 \phantomsection
 \addcontentsline{toc}{chapter}{Introduction}
 
-\section{Urychlovač SPS a slow extrakce}
+\section{The SPS accelerator and slow extraction}
 
-Urychlovač částic je zařízení, které pomocí elektromagnetických polí urychluje nabité částice. Takové částice se pak mohou pohybovat rychlostí, která je blízká rychlosti světla. Urychlovače se využívají zejména ve zdravotnictví, průmyslu a výzkumu. Ve zdravotnictví slouží zejména v onkologii k cílenému ozařování nádorové tkáně \cite[s. 1]{Bryant1994}, nebo k výrobě radioizotopů. V rámci průmyslu se používají převážně ve výrobních postupech mikroelektroniky, kde lze vidět například iontové implantace a mikrolitografii \cite[s. 1, 11]{Bryant1994}. Ve vědecké sféře se pak v rámci experimentů z oblasti částicové fyziky tyto urychlené částice nechávají narážet do sebe nebo do pevného terče, ať už za účelem zkoumání nových částic, antihmoty, či zkoumání vlastností hmoty při vysokých energiích.
+A particle accelerator is a device which accelerates charged particles with the help of electromagnetic fields. These particles can then move at speeds close to the speed of light. Accelerators are used primarily in healthcare, industry and research. In healthcare, they are used mainly in oncology for the targeted irradiation of tumour tissue \cite[p. 1]{Bryant1994}, or for the production of radioisotopes. In industry, they are predominantly used in microelectronics manufacturing processes, such as ion implantation and microlithography \cite[pp. 1, 11]{Bryant1994}. In the scientific sphere, as part of experiments in particle physics, these accelerated particles are made to collide with one another or with a fixed target, whether for the purpose of investigating new particles, antimatter, or the properties of matter at high energies.
 
-Existují dva hlavní typy urychlovačů:
+
+There are two main types of particle accelerators:
 \begin{enumerate}
-	\item \textbf{Lineární urychlovač (Linac)} - Částice se pohybují po přímé dráze skrz sérii rezonančních dutin. Vysokofrekvenční elektrické pole je postupně urychluje, zatímco magnetické pole slouží pouze k udržení úzkého profilu paprsku. Výhodou je, že dráha částic není zakřivená. Nabité částice totiž při zakřivení dráhy vyzařují část své energie, kterou je pak nutné znovu dodávat. To je významné zejména u lehkých částic, jako jsou elektrony \cite[s. 14]{Bryant1994}.
-	\item \textbf{Kruhový urychlovač} - Částice obíhají v uzavřené vakuové trubici. Silné dipólové elektromagnety zakřivují jejich dráhu, takže částice mohou stejným urychlovacím úsekem s elektrickým polem projít mnohokrát. To umožňuje dosáhnout extrémních energií na menším prostoru.
+	\item \textbf{Linear accelerator (Linac)} – Particles travel along a straight path through a series of resonant cavities. A high-frequency electric field gradually accelerates them, whilst the magnetic field serves only to maintain a narrow beam profile. The advantage is that the particles’ path is not curved. When the path is curved, charged particles radiate part of their energy, which must then be replenished. This is particularly significant for light particles such as electrons \cite[p. 14]{Bryant1994}.
+	\item \textbf{Circular accelerator} – Particles circulate within a closed vacuum tube. Strong dipole electromagnets curve their path, so that the particles can pass through the same accelerating section with an electric field many times. This makes it possible to achieve extreme energies within a smaller space.
 \end{enumerate}
 
-Tato kapitola dále popisuje princip synchrotronu, komplex urychlovačů CERN a urychlovač SPS. Kapitola končí vysvětlením pomalé rezonanční extrakce.
+This chapter will describe the principle of a synchrotron, the CERN accelerator complex and the Super Proton Synchrotron in further detail. The chapter ends with an explanation of slow resonant extraction.
 
 
-
-\subsection{Princip synchrotronu}
-Synchrotrony jsou kruhové urychlovače, které urychlují částice v uzavřené dráze. Skládají se z následujících částí (obr. \ref{fig:schema_synchrotron}):
+\subsection{Principle of synchtotron}
+Synchrotrons are circular accelerators which accelerate particles along a closed path. They consist of the following parts (Fig. \ref{fig:schema_synchrotron}):
 
 \begin{figure}[htbp]
 	\centering
@@ -26,45 +26,44 @@ Synchrotrony jsou kruhové urychlovače, které urychlují částice v uzavřen�
 	\label{fig:schema_synchrotron}
 \end{figure}
 
-\subsubsection{RF dutiny}
-Pro zrychlení částic je potřeba elektrické pole. Aby však částice obíhala po uzavřené dráze, nelze použít statické elektrické pole, protože by se částice po jedné periodě ocitla na místě se stejným potenciálem a celková práce by byla nulová. Je tedy třeba použít střídavé elektrického pole. Pole kmitá frekvencí:
+\subsubsection{RF cavities}
+For the particles to accelerate, an electric field is needed. However a static electrical field cannot be used for a particle following a closed path, because after one revolution the particle would end up at a point with the same potential and the total work would be equal to zero. It is then imperative, to use alternating electrical field. The field alternates with frequency that is equal to:
 \begin{equation}
 	f_\text{RF} = h\,f_\text{rev}
 \end{equation}
 \vspace{0.5em}
-\noindent kde je: \\
+\noindent where: \\
 \begin{tabular}{l l l}
-	$f_\text{RF}$ & frekvence kmitů elektrického pole v dutinách & $[\text{Hz}]$ \\
-	$f_\text{rev}$ & oběžná frekvence částice & $[\text{Hz}]$ \\
-	$h$ & harmonické číslo (h) & $[-]$ \\
+	$f_\text{RF}$ & frequency of electrical field oscillation in the cavities & $[\text{Hz}]$ \\
+	$f_\text{rev}$ & revolution frequency of the particle & $[\text{Hz}]$ \\
+	$h$ & harmonic number (h) & $[-]$ \\
 \end{tabular}
 
-Harmonické číslo je bezrozměrné celé číslo, které říká, kolikrát pole v dutině zakmitá během jednoho oběhu částice. Během každé periody míří pole část času ve směru pohybu částic a urychluje je. Zbytek periody míří proti němu a částice by brzdilo \cite[s. 11, obr. 9]{Tecker2020}. Částice proto musí dutinou prolétat jen v té části periody, kdy je pole urychluje. Takových stabilních míst je po obvodu urychlovače právě $h$ a jsou rozmístěna rovnoměrně \cite[s. 5]{Tecker2020}. Svazek tak není po obvodu rozložen rovnoměrně, ale je rozdělen do shluků (angl. \emph{bunch}), mezi kterými zůstává prázdný prostor. S rostoucí energií částic se frekvence pole i magnetická indukce dipólů mění tak, aby zůstaly synchronní s jejich oběhem \cite[s. 4--5]{Tecker2020}. Odtud pochází název synchrotron.
+The harmonic number is a dimensionless integer that says how many times the field in the cavity oscillates during one revolution of the particle. During every period, the field points part of the time in the direction of the movement of the particles and accelerates them. The rest of the time it points against the movement and would decelerate them \cite[p. 11, Fig. 9]{Tecker2020}. The particles must therefore pass through the cavity only when the field accelerates them. There are exactly $h$ such stable points along the circumference of the accelerator, and they are evenly distributed \cite[p. 5]{Tecker2020}. The beam is therefore not evenly distributed along the circumference, but is divided into \emph{bunches}, with empty space between them. As the energy of the particles increases, both the field frequency and the magnetic induction of the dipoles change so as to remain synchronous with their revolution \cite[pp. 4--5]{Tecker2020}. This is where the name ‘synchrotron’ comes from.
 
-Synchrotron tedy svou podstatou neurychluje spojitý proud částic, ale jednotlivé shluky.  Pro získání spojitého proudu je třeba před extrakcí shluky rozpustit (viz kap. \ref{sec:pomala_extrakce}) a kvalitu výsledného svazku je potřeba měřit (viz kap. \ref{sec:spill}). Pohled na RF dutinu je na obr. \ref{fig:rf_cavity}.
-
+By its very nature, therefore, a synchrotron does not accelerate a continuous stream of particles, but rather individual bunches. To obtain a continuous beam, the bunches must be dispersed prior to extraction (see Sec. \ref{sec:pomala_extrakce}) and the quality of the resulting beam must be measured (see Sec. \ref{sec:spill}). A view of the RF cavity is shown in Fig. \ref{fig:rf_cavity}.
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.8\textwidth]{pict/SPS_rf_cavity.jpg}
-	\caption{RF cavity removed from SPS to be upgraded during the Long shutdown 2 (LS2), Source: CERN Document Server \cite{rf_cavity_pict}.} 
+	\caption{RF cavity removed from SPS to be upgraded during the Long shutdown 2 (LS2). Source: CERN Document Server \cite{rf_cavity_pict}.} 
 	\label{fig:rf_cavity}
 \end{figure}
 
 
-\subsubsection{Dipóly}
-Dipóly jsou elektromagnety se dvěma magnetickými póly, které ohýbají svazek tak, aby obíhal po uzavřené dráze urychlovače. Magnetická síla působí kolmo na směr pohybu částice, proto dráhu pouze zakřivuje a energii částice nemění. Urychlování zajišťují výhradně RF dutiny \cite[kap. 1]{Tecker2020}.
+\subsubsection{Dipoles}
+Dipoles are electromagnets with two magnetic poles. They bend the beam so that it follows the closed path of the accelerator. The magnetic force acts perpendicular to the direction of motion of the particle. The energy of the particle is therefore unaffected and only the direction changes. Acceleration is provided solely by the RF cavities \cite[Sec. 1]{Tecker2020}.
 
-Poloměr ohybu $\rho$ v dipólu souvisí s hybností částice $p$, jejím nábojem $q$ a magnetickou indukcí $B$ vztahem \cite{Tecker2020}:
+The radius of curvature $\rho$ in a dipole is related to the particle’s momentum $p$, its charge $q$ and the magnetic induction $B$ by the relation \cite{Tecker2020}:
 \begin{equation}
 	p = qB\rho
 \end{equation}
-Protože je dráha v synchrotronu pevně daná, musí magnetická indukce dipólů růst úměrně s hybností urychlovaných částic. V SPS roste hybnost protonů pro experimenty v North Area na $400\,\text{GeV}/c$ \cite{Velotti, N23}, magnetická indukce dipólů se tedy během cyklu několikanásobně zvýší.
+As the path in the synchrotron is fixed, the magnetic induction of the dipoles must increase in proportion to the momentum of the accelerated particles. In the SPS, the momentum of the protons for experiments in the North Area increases to $400\,\text{GeV}/c$ \cite{Velotti, N23}, the magnetic induction of the dipoles therefore increases several-fold during the cycle.
 
-\subsubsection{Kvadrupóly a betatronové kmity}
+\subsubsection{Quadrupoles and betatron oscillations}
 \label{sec:kvadrupoly}
-Žádná částice ze svazku se nepohybuje po ideální dráze, každá se mírně odchyluje polohou i směrem letu. Bez vnějšího působení by se tedy postupně vychylovala, až by narazila do stěny vakuové trubice. Částice proto k ideální dráze vracejí kvadrupólové magnety, tedy magnety se čtyřmi póly, které na svazek působí podobně jako optické čočky \cite{cern_how_accelerator_works}. Tomuto soustřeďování svazku se říká fokusace. Pole kvadrupólu je na ose nulové a roste lineárně s výchylkou částice, takže na ni působí silou úměrnou výchylce, podobně jako pružina \cite{Holzer2018}. Kvadrupól však vždy fokusuje pouze v jedné rovině a ve druhé svazek rozostřuje. Fokusace v obou rovinách se proto dosahuje střídáním fokusujících a defokusujících kvadrupólů, jejichž celkový účinek je fokusující \cite[s. 152]{Holzer2018} (viz obr. \ref{fig:kvadrupoly}). Plyne to z toho, že síla kvadrupólu roste s výchylkou. Fokusující kvadrupól přiblíží částici k ose, a do defokusujícího kvadrupólu tak částice vstupuje s menší výchylkou a odkloní se méně. Rozostření je proto slabší než předchozí zaostření.
+No particle in the beam follows the ideal path. Each one deviates slightly in position and direction of flight. Without external influence, the deviation would gradually grow until the particle hit the wall of the vacuum tube. Quadrupoles return particles to their ideal path. Quadrupoles are magnets with four poles, which have a similar effect on the beam as optical lenses have on light \cite{cern_how_accelerator_works}. This concetration of the bunch is callsed focusation. The magnetic field of the quadrupole is equal to zero along the axis and increases linearly with the particle's displacement, so that a force proportional to the displacement acts on the particle, much like a spring \cite{Holzer2018}. However, a quadrupole always focuses in only one plane and defocuses the beam in the other. Focusing in both planes is therefore achieved by alternating focusing and defocusing quadrupoles, the overall effect of which is focusing \cite[p. 152]{Holzer2018} (see Fig. \ref{fig:kvadrupoly}). This follows from the fact that the force of a quadrupole increases with displacement. A focusing quadrupole brings the particle closer to the axis, so that the particle enters the defocusing quadrupole with a with a smaller displacement and is deflected less. The defocusing is therefore weaker than the previous focusing.
 
-Nejmenší opakující se úsek magnetické struktury tvoří fokusující kvadrupól, úsek bez fokusace, defokusující kvadrupól a opět úsek bez fokusace. Tento úsek se nazývá FODO buňka \cite{Holzer2018}. V úsecích bez fokusace jsou umístěny dipóly. Prstenec SPS je rozdělen na šest shodných úseků, tzv. sextantů, z nichž každý obsahuje 18 FODO buněk \cite[kap. IV.A]{Etisken2023}.
+The smallest repeating section of the magnetic structure consists of a focusing quadrupole, a non-focusing section, a defocusing quadrupole and, once again, a non-focusing section. This section is called a FODO cell \cite{Holzer2018}. Dipoles are located in the non-focusing sections. The SPS ring is divided into six identical sections, known as sextants, each of which contains 18 FODO cells \cite[Sec. IV.A]{Etisken2023}.
 
 
 
@@ -73,453 +72,430 @@ Nejmenší opakující se úsek magnetické struktury tvoří fokusující kvadr
 	\begin{subfigure}[b]{0.48\textwidth}
 		\centering
 		\includegraphics[width=\textwidth]{pict/quadrupole_diagram.png}
-		\caption{Dvojice kvadrupólů s opačnou polaritou \cite{LHCcloser}.}
+		\caption{A pair of quadrupoles with opposite polarities \cite{LHCcloser}.}
 		\label{fig:kvadrupol_schema}
 	\end{subfigure}
 	\hfill
 	\begin{subfigure}[b]{0.48\textwidth}
 		\centering
 		\includegraphics[width=\textwidth]{pict/SPS_quadrupole.png}
-		\caption{Defokusující kvadrupól QD.12910 v tunelu SPS. Zdroj: D. Bělohrad, CERN.}
+		\caption{Defocusing quadrupole QD.12910 in the SPS tunnel. Source: D. Bělohrad, CERN.}
 		\label{fig:kvadrupol_foto}
 	\end{subfigure}
-	\caption{Kvadrupólové magnety. Ve schématu (a) znázorňují černé šipky
-		siločáry magnetického pole a červené šipky síly působící na proton.}
+	\caption{Quadrupole magnets. In schematic (a) the black arrows represent the  magnetic field lines and the red arrows represent the forces acting on a proton.}
 	\label{fig:kvadrupoly}
 \end{figure}
 
-Vratná síla kvadrupólů způsobuje, že částice kolem ideální dráhy příčně kmitají. Tyto kmity se nazývají betatronové\footnote{Název pochází z betatronu, kruhového urychlovače elektronů. Písmeno beta zde označuje elektron \cite{illinois_betatron}. Pojem betatronové kmity se ustálil po publikaci článku Kersta a Serbera v roce 1941 \cite[s. 7]{Bryant1994}.} a počet betatronových kmitů během jednoho oběhu se nazývá \emph{tune} a značí se $Q$ \cite[s. 155]{Holzer2018}. Na hodnotě tune závisí stabilita svazku. Pokud se tune blíží zlomku $n/1$, $n/2$ nebo $n/3$, kde $n$ je celé číslo, nastane rezonance \cite{Holzer2018, Velotti}. Částice pak naráží na stejnou poruchu magnetického pole vždy ve stejné fázi svého kmitu. Účinky poruchy se proto nevyruší, ale sčítají, a amplituda kmitů roste. 
+The restoring force of the quadrupoles causes the particles to oscillate transversely around the ideal path. These oscillations are called betatron oscillations.\footnote{The name derives from the betatron, a circular electron accelerator. The letter beta here refers to the electron \cite{illinois_betatron}. The term ‘betatron oscillations’ became established following the publication of an article by Kerst and Serber in 1941 \cite[p. 7]{Bryant1994}.} The number of betatron oscillations during a single revolution is called the \emph{tune} and is denoted by $Q$ \cite[p. 155]{Holzer2018}. The stability of the beam depends on the value of the tune. If the tune approaches a fraction $n/1$, $n/2$ or $n/3$, where $n$ is an integer, resonance occurs \cite{Holzer2018, Velotti}. The particle then encounters the same magnetic field perturbation at the same phase of its oscillation every time. Consequently, the effects of the perturbation do not cancel each other out but add together, and the amplitude of the oscillations increases.
 
-Fokusační síla kvadrupólu je nepřímo úměrná hybnosti částice. Částice s vyšší hybností je proto fokusována slaběji a má nižší tune než částice s nominální hybností \cite[s. 164--165]{Holzer2018}. Závislost tune na hybnosti se nazývá chromaticita:
+The focusing strength of a quadrupole is inversely proportional to the momentum of the particle. Particles with higher momentum are therefore focused more weakly and have a lower tune than particles with nominal momentum \cite[pp. 164--165]{Holzer2018}. The dependance of the tune on momentum is called chromaticity:
 \begin{equation}
 	\xi = \frac{\Delta Q}{\Delta p / p},
 \end{equation}
-Chromaticita je bez korekce záporná \cite[ch. 4.2]{Holzer2018}. (V literatuře se také označuje jako $Q'$)
+Without correction, chramaticity is negative \cite[Sec. 4.2]{Holzer2018}. (In literature, it is also denoted by $Q'$)
 
-\subsubsection{Sextupóly}
-Sextupóly pracují na podobném principu jako kvadrupóly, jsou to ale nelineární magnety. Působící síla na částici zde roste s druhou mocninou výchylky od osy (viz obr. \ref{fig:sextupole_diagram}). Sextupóly se využívají ke dvěma účelům: korigují chromaticitu způsobenou kvadrupóly (viz kap. \ref{sec:kvadrupoly}) a při pomalé extrakci budí rezonanci (viz kap. \ref{sec:pomala_extrakce}).
+\subsubsection{Sextupoles}
+Sextupoles operate on a similar principle to quadrupoles, but they are non-linear magnets. The force exerted on a particle increases with the square of the displacement from the axis (see Fig. \ref{fig:sextupole_diagram}). Sextupoles are used for two purposes: they correct the chromaticity caused by quadrupoles (see Sec. \ref{sec:kvadrupoly}) and, during slow extraction, they excite the resonance (see Sec. \ref{sec:pomala_extrakce}).
 
-Sextupóly jsou umístěny v místech, kde částice s různou hybností
-procházejí v různé vzdálenosti od osy. Protože jejich fokusační účinek
-roste s výchylkou, působí na každou částici jako kvadrupól s jinou
-silou. Částicím s vyšší hybností fokusaci přidají, částicím s nižší
-hybností uberou, a rozdíly způsobené kvadrupóly tak vyrovnají
-\cite[ch. 4.2]{Holzer2018}.
+Sextupoles are positioned at points where particles, each with a different momentum, pass at different distances from the axis. As their focusing effect increases with deflection, they act on each particle as a quadrupole with a different force. They increase the focusing of particles with higher momentum and decrease it for particles with lower momentum, thereby compensating for the differences caused by the quadrupoles \cite[Sec. 4.2]{Holzer2018}.
 
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.5\textwidth]{pict/Magnetic_field_of_an_idealized_sextupole.png}
-	\caption{Magnetic field of an idealized sextupole, transverse to the beam direction By Andre.holzner, CC BY-SA 3.0, via Wikimedia Commons\cite{wiki_sextupole}} 
+	\caption{Magnetic field of an idealized sextupole, transverse to the beam direction. By Andre.holzner, CC BY-SA 3.0, via Wikimedia Commons\cite{wiki_sextupole}} 
 	\label{fig:sextupole_diagram}
 \end{figure}
 
 
 
-\subsection{Komplex urychlovačů CERN}
-V komplexu CERN (Organisation européenne pour la recherche nucléaire) je provozováno vícero lineárních a kruhových urychlovačů. V rámci výzkumných experimentů je potřeba zapojit celou kaskádu urychlovačů, kde každý urychlovač urychlí protony na postupně větší a větší energii. Konec této kaskády tvoří Large Hadron Collider (LHC), kde energie částic může dosahovat až $6{,}8\,\text{TeV}$ \cite{cern_accelerator_complex}. 
+\subsection{The CERN Accelerator Complex}
+The CERN (Organisation européenne pour la recherche nucléaire, European Organisation for Nuclear Research) complex includes several linear and circular accelerators. Research experiments require the use of the entire accelerator cascade, in which each accelerator accelerates protons to progressively higher energies. The Large Hadron Collider (LHC) forms the end of this cascade, where particle energies can reach up to $6.8\,\text{TeV}$ \cite{cern_accelerator_complex}. 
 
-Mezi nejznámější urychlovače se řadí Proton synchrotron s obvodem $628\,\text{m}$ \cite{gml_prednaska}, Super Proton Synchrotron s obvodem $6{,}9\,\text{km}$ \cite[kap. IV.A]{Etisken2023} a Large Hadron Collider s obvodem $27\,\text{km}$ \cite{cern_LHC}.
+Among the best-known accelerators are the Proton Synchrotron with a circumference of $628\,\text{m}$ \cite{gml_prednaska}, the Super Proton Synchrotron with a circumference of $6.9\,\text{km}$ \cite[Sec. IV.A]{Etisken2023} and the Large Hadron Collider with a circumference of $27\,\text{km}$ \cite{cern_LHC}.
 
-Celý proces začíná u záporných vodíkových iontů H$^-$, tedy atomů vodíku s jedním elektronem navíc. Lineární urychlovač Linac4 je urychlí na energii $160\,\text{MeV}$. Při injekci do Proton Synchrotron Boosteru (PSB) se z iontů odstraní oba elektrony, takže dále pokračují jen protony. PSB je urychlí na $2\,\text{GeV}$ a předá do Proton Synchrotronu (PS). Z něj protony s energií až $26\,\text{GeV}$ putují do Super Proton Synchrotronu (SPS), kde dosahují energie až $450\,\text{GeV}$ \cite{cern_accelerator_complex}.
+The whole process begins with negative hydrogen ions H$^-$, i.e. hydrogen atoms with one extra electron. The Linac4 linear accelerator accelerates them to an energy of $160\,\text{MeV}$. Upon injection into the Proton Synchrotron Booster (PSB), both electrons are stripped from the ions, so that only protons continue on. The PSB accelerates them to $2\,\text{GeV}$ and transfers them to the Proton Synchrotron (PS). From there, protons with energies of up to $26\,\text{GeV}$ travel to the Super Proton Synchrotron (SPS), where they reach energies of up to $450\,\text{GeV}$ \cite{cern_accelerator_complex}.
 
-Částice se urychlují pro různé experimenty, které vyžadují, aby měly určité parametry. Proto ne vždy je potřeba urychlovat částice až na úroveň LHC, často tedy jsou částice, nebo svazky částic, odváděny už dříve. Podrobněji je to znázorněno na obr. \ref{fig:cern_komplex_schema}.
+Particles are accelerated for various experiments that require them to have specific parameters. Therefore, it is not always necessary to accelerate particles up to LHC levels. Often, particles or particle beams are diverted at an earlier stage. This is illustrated in more detail in Fig. \ref{fig:cern_komplex_schema}.
 
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=1\textwidth]{pict/cern_accelerator_complex.png}
-	\caption{Schéma komplexu urychlovačů CERN. Zdroj: CERN \cite{cern_accelerator_complex}.}
+	\caption{Schematic of the CERN accelerator complex. Source: CERN \cite{cern_accelerator_complex}.}
 	\label{fig:cern_komplex_schema}
 \end{figure}
 
 \subsection{Super Proton Synchrotron}
-Super Proton Synchrotron je kruhový urychlovač o obvodu $6911{,}5\,\text{m}$ \cite[kap. IV.A]{Etisken2023}. Protony v něm dosahují energie až $450\,\text{GeV}$ \cite{cern_accelerator_complex} a obíhají s frekvencí $f_\text{rev} = 43{,}38\,\text{kHz}$ \cite[tab. 1]{N23}.
+The Super Proton Synchrotron (SPS) is a circular particle accelerator with a circumference of $6911.5\,\text{m}$ \cite[Sec. IV.A]{Etisken2023}. Protons reach energies up to $450\,\text{GeV}$ \cite{cern_accelerator_complex} and orbit with a frequency of $f_\text{rev} = 43.38\,\text{kHz}$ \cite[Tab. 1]{N23}.
 
-SPS je posledním urychlovačem v řetězci injektorů LHC, ale jeho hlavními uživateli jsou experimenty s pevným terčem v oblasti North Area \cite{Velotti} (viz obr. \ref{fig:cern_komplex_schema}). Pro LHC jsou
-protony urychlovány na $450\,\text{GeV}$, pro experimenty v North Area na
-$400\,\text{GeV}$ \cite{Velotti}.
+The SPS is the last accelerator in the LHC injector chain, but its main users are the fixed-target experiments in the North Area \cite{Velotti} (see Fig. \ref{fig:cern_komplex_schema}). For the LHC, protons are accelerated to $450\,\text{GeV}$, and for the experiments in the North Area to $400\,\text{GeV}$ \cite{Velotti}.
 
-\subsection{Pomalá rezonanční extrakce}
+\subsection{Slow resonant extraction}
 \label{sec:pomala_extrakce}
 
-Svazek lze z kruhového urychlovače vyvést dvěma způsoby. Při rychlé extrakci vychýlí celý svazek během jediného oběhu tzv. kicker, tedy dipólový magnet určený pro pulzní provoz, jehož pole naběhne během velmi krátké doby. Aby náběh pole nezasáhl částice, musí být ve svazku mezera odpovídající délky \cite[tab. 1]{N23}. SPS takto plní LHC a dodává svazek také experimentům AWAKE a HiRadMat \cite{Velotti}. Experimenty v oblasti North Area však vyžadují, aby byly protony na terč dodávány co nejrovnoměrněji, tedy s co nejvyšším tzv. \emph{duty factorem} (viz kap. \ref{sec:spill}). Pro ně se používá pomalá extrakce, při níž se svazek vyvádí postupně po dobu několika sekund \cite{Velotti}.
+The beam can be extracted from a circular accelerator in two ways. In fast extraction, the whole beam is deflected during a single revolution by a so-called kicker, a dipole magnet designed for pulsed operation, whose field rises in a very short time. To ensure that the rising field does not affect any particles, there must be a gap of corresponding length in the beam \cite[Tab. 1]{N23}. This is how the SPS fills the LHC and also supplies the beam to the AWAKE and HiRadMat experiments \cite{Velotti}. Experiments in the North Area, however, require the protons to be delivered to the target as evenly as possible, i.e. with the highest possible so-called \emph{duty factor} (see Sec. \ref{sec:spill}). For these experiments, slow extraction is used, in which the beam is extracted gradually over several seconds \cite{Velotti}.
 
-Pro pomalou extrakci se v SPS využívá třetinová rezonance (\emph{third-integer resonance}), kterou budí extrakční sextupólové magnety \cite{Velotti}. Síla sextupólu roste s kvadrátem výchylky částice \cite[kap. 4.2]{Holzer2018}, takže při každém průletu částici mírně vychýlí. Horizontální tune svazku se nastaví v těsném okolí hodnoty $80/3 \approx 26{,}67$, konkrétně na $\nu_x = 26{,}66$ a vertikální na $\nu_y = 26{,}58$ \cite{Velotti}. Částice se pak v sextupólech objevuje po každých třech obězích přibližně ve stejné fázi svého betatronového kmitu. Jejich působení se proto nevyruší, ale sčítá, a amplituda kmitů roste (viz obr. \ref{fig:rezonance_faze}).
+For slow extraction, the SPS utilises a third-integer resonance, which is excited by the extraction sextupole magnets \cite{Velotti}. The sextupole force increases with the square of the particle’s displacement \cite[Sec. 4.2]{Holzer2018}, and the particle is deflected slightly on each pass. The horizontal tune of the beam is set close to the value $80/3 \approx 26.67$, specifically to $\nu_x = 26.66$, and the vertical tune to $\nu_y = 26.58$ \cite{Velotti}. The particles then appear in the sextupoles after every three orbits at approximately the same phase of their betatron oscillation. Their effects therefore do not cancel each other out, but add together, and the amplitude of the oscillations increases (see Fig. \ref{fig:rezonance_faze}).
 
 \begin{figure}[ht]
 	\centering
 	\includegraphics[width=0.9\textwidth]{pict/rezonance_faze.png}
-	\caption{Vývoj polohy částice ve fázovém prostoru po jednotlivých obězích při působení jednoho sextupólu. a) Tune je násobkem $1/3$, příspěvky se sčítají a amplituda roste. b) Tune není násobkem $1/3$, příspěvky se vyruší. Převzato z \cite[obr. 2.5]{sextupole_resonance_obrazek}.}
+	\caption{Evolution of a particle’s position in phase space over successive orbits under the influence of a single sextupole. a) Tune is a multiple of $1/3$, the contributions add up and the amplitude increases. b) Tune is not a multiple of $1/3$, the contributions cancel each other out. Taken from \cite[Fig. 2.5]{sextupole_resonance_obrazek}.}
 	\label{fig:rezonance_faze}
 \end{figure}
 
-Protože síla sextupólů roste s výchylkou, rezonance ovlivňuje především částice s velkou amplitudou kmitů. Ve fázovém prostoru, tedy v rovině tvořené polohou a úhlem částice, tak vznikne stabilní oblast ohraničená hranicí nazývanou separatrix. Částice uvnitř této oblasti zůstávají na stabilních trajektoriích (viz obr. \ref{fig:separatrix_diagram}). Částicím vně oblasti amplituda s každými třemi oběhy roste, až dosáhnou elektrostatického septa, což je rovina tenkých uzemněných drátků za separatrix, za kterou se dále nachází elektroda na vysokém napětí. Částice, které překročí hranici drátků, jsou odkloněny elektrickým polem do extrakčního kanálu \cite{Velotti}. Další vychýlení, potřebné pro vstup do přenosové linky TT20, zajistí magnetická septa MST a MSE \cite{Velotti}. Tímto způsobem lze vyvést až $4\cdot10^{13}$ protonů za jeden spill \cite{Velotti}.
+As the force of the sextupoles increases with displacement, the resonance primarily affects particles with large oscillation amplitudes. In phase space, i.e. the plane formed by the position and angle of a particle, a stable region is thus created, bounded by the \emph{separatrix}. Particles inside the separatrix remain on stable trajectories (see Fig. \ref{fig:separatrix_diagram}). Particles outside the separatrix follow unstable trajectories. Their amplitude grows with every three revolutions until they reach the electrostatic septum. The electrostatic septum is a plane of thin grounded wires outside the separatrix, behind which a high-voltage electrode is located. Particles that cross the plane of the wires are deflected by the electric field into the extraction channel \cite{Velotti}. The further deflection required to enter the TT20 transfer line is provided by the magnetic septa MST and MSE \cite{Velotti}. In this way, it is possible to extract up to $4\cdot10^{13}$ protons in one spill \cite{Velotti}.
 
 \begin{figure}[ht]
 	\centering
 	\includegraphics[width=0.5\textwidth]{pict/separatrix_diagram.png}
-	\caption{Horizontální fázový prostor v místě elektrostatického septa.
-		Šedé křivky jsou stabilní trajektorie uvnitř separatrix (červeně
-		čárkovaně). Modré body ukazují částici, která separatrix překročí,
-		její amplituda roste a přeskočí stěnu septa (černě). Plné body
-		odpovídají každému třetímu oběhu. Výřez z \cite[fig. 1]{Niedermayer2024}.}
+	\caption{Horizontal phase space at the location of the electrostatic septum. The grey curves are stable trajectories inside the separatrix (red dashed line). The blue points indicate a particle that crosses the separatrix. Its amplitude increases and it jumps over the septum wall (black). The solid points correspond to every third orbit. Cropped from \cite[Fig. 1]{Niedermayer2024}.}
 	\label{fig:separatrix_diagram}
 \end{figure}
 
-Velikost stabilní oblasti závisí na tom, jak blízko je tune rezonanci. Tune závisí na síle kvadrupólů, a lze ho proto měnit nastavením jejich proudu. Během extrakce se síla kvadrupólů plynule mění, stabilní oblast se zmenšuje a částice z ní postupně vystupují \cite{Velotti}. Každá částice má tune závislý na své hybnosti, a rezonance se tak dosahuje postupně pro částice s různou hybností \cite{Velotti}. Svazek je tím vyváděn
-rovnoměrně po dobu několika sekund.
+The size of the stable region depends on how close the tune is to the resonance. The tune depends on the strength of the quadrupoles and can therefore be varied by adjusting their current. During extraction, the strength of the quadrupoles varies continuously, the stable region shrinks and the particles gradually exit it \cite{Velotti}. Each particle has a tune that depends on its momentum, and resonance is thus achieved gradually for particles with different momenta \cite{Velotti}. The beam is thereby extracted uniformly over a period of several seconds.
 
-Aby měl svazek pro tento proces dostatečně široké rozložení hybností, provádí se před extrakcí tzv. RF gymnastika, která rozložení hybností rovnoměrně rozprostře \cite{Velotti}.
-Skládá se ze tří kroků \cite{Velotti}:
+For the beam to have a sufficiently wide momentum spread, so-called RF gymnastics are performed before the extraction. They distribute the momenta evenly \cite{Velotti}.
+The RF gymnastics consist of three steps \cite{Velotti}:
 \begin{enumerate}
-	\item fáze urychlovacího pole se přepne do nestabilní polohy a ponechá se v ní po dobu 0,3 ms,
-	\item fáze se vrátí do nominální polohy na dobu 2,25 ms,
-	\item napětí všech urychlovacích dutin se nastaví na nulu.
+	\item The phase of the accelerating field is switched to an unstable position and is left there for $0.3\,\text{ms}$.
+	\item The phase is returned to its nominal position for $2.25\,\text{ms}$.
+	\item The voltage of all accelerating cavities is set to zero.
 \end{enumerate}
-Bez urychlovacího napětí se shluky rozplynou do spojitého proudu (debunchování). Tím se omezí modulace vyvedeného svazku na frekvenci urychlovacího pole $200\,\text{MHz}$ \cite{Velotti}.
+Without the accelerating voltage the bunches are spread out to form a continuous current (debunching). This reduces the modulation of the extracted beam at the accelerating field frequency of $200\,\text{MHz}$ \cite{Velotti}.
 
-Rychlost extrakce je velmi citlivá na přesnou hodnotu tune. Jakékoli zvlnění proudu v kvadrupólových magnetech se projeví jako modulace intenzity vyvedeného svazku \cite[s. 2]{Niedermayer2024} (viz kap. \ref{sec:spill}).
+The extraction rate is highly sensitive to the exact value of the tune. Any ripple in the current through the quadrupole magnets will manifest as a modulation in the intensity of the extracted beam \cite[p. 2]{Niedermayer2024} (see Sec. \ref{sec:spill}).
 
-\subsection{Spill a frekvence zájmu}
+\subsection{Spill and frequencies of interest}
 \label{sec:spill}
 
-Spill je souvislý tok protonů vyvedených z SPS během jedné pomalé extrakce. V současném provozu trvá $4{,}8\,\text{s}$ \cite{DAQ_Belohrad, N23}, což při oběhové frekvenci $43{,}38\,\text{kHz}$ odpovídá přibližně $2\cdot10^5$ oběhům. Specifikace počítá s tím, že délka spillu nepřesáhne $10\,\text{s}$ \cite{DAQ_Belohrad} a pro budoucí experimenty může být kratší, až $1\,\text{s}$ \cite{N23}.
+A spill is a continuous flow of protons extracted from the SPS during one slow extraction. In current operating conditions, the duration is $4.8\,\text{s}$ \cite{DAQ_Belohrad, N23}, which corresponds to approximately $2\cdot10^5$ revolutions at a revolution frequency of $43.38\,\text{kHz}$. The specification assumes that the duration of the spill does not exceed $10\,\text{s}$ \cite{DAQ_Belohrad}. In future experiments, it may be even shorter, down to $1\,\text{s}$ \cite{N23}.
 
-Ideální spill má konstantní proud částic. Rychlost extrakce je závislá na velikosti separatrix a ta je velmi citlivá na přesnou hodnotu tune (viz \ref{sec:pomala_extrakce}) \cite{Niedermayer2024}. Tune závisí na proudu v kvadrupólových magnetech, takže zvlnění jejich napájecích zdrojů se projeví jako modulace intenzity spillu. Monitory spillu na SPS proto běžně zaznamenávají složku $50\,\text{Hz}$ a její harmonické složky, na kterých se projeví napájení magnetů \cite{N23}.
+An ideal spill has a constant current of particles. The extraction rate depends on the size of the separatrix, which is highly sensitive to the exact tune value (see Sec. \ref{sec:pomala_extrakce}) \cite{Niedermayer2024}. The tune depends on the electric current in the quadrupole magnets, so any ripple in their power supplies appears as a modulation of the spill intensity. Because of that, spill monitors at the SPS usually record a $50\,\text{Hz}$ component and its harmonics, which are caused by the power supplies of the magnets \cite{N23}.
 
-Kvalita spillu se obvykle vyjadřuje tzv. duty factorem, který porovnává průměrný počet vyvedených částic za krátký časový úsek s jeho kolísáním. Hodnota 1 odpovídá dokonale rovnoměrnému spillu, nižší hodnoty pak odpovídají spillu s výraznými špičkami \cite{Niedermayer2024}. Každá spektrální složka spillu duty factor snižuje a protože jediné číslo neříká, na jaké frekvenci spill kolísá, sleduje se kromě něj i frekvenční spektrum spillu. Znalost spektra spillu a jeho vývoje v čase je proto důležitá pro optimalizaci extrakce \cite{Zadani}.
+Spill quality is usually expressed by the so-called duty factor, which compares the average number of extracted particles in a short time window with its fluctuations. A duty factor of 1 corresponds to a perfectly uniform spill, while lower values correspond to a spill with distinctive spikes \cite{Niedermayer2024}. Every spectral component of the spill reduces the duty factor. Since one number does not say at which frequency the spill fluctuates, the frequency spectrum of the spill is observed as well. Knowledge of the spill spectrum and its development over time is important for the optimisation of the extraction \cite{Zadani}.
 
-Frekvence, které jsou ve spektru spillu z provozního hlediska podstatné,
-shrnuje tab. \ref{tab:frekvence_zajmu}.
+The frequencies in the spill spectrum that are important for operation are summarised in Tab. \ref{tab:frekvence_zajmu}.
 
 \begin{table}[htbp]
 	\centering
-	\caption{Frekvence zájmu ve spillu \cite[tab. 1]{N23}.}
+	\caption{Frequencies of interest in the spill \cite[Tab. 1]{N23}.}
 	\label{tab:frekvence_zajmu}
 	\begin{tabular}{ll}
 		\hline
-		Frekvence & Původ \\
+		Frequency & Origin \\
 		\hline
-		10 Hz -- 10 kHz (50 Hz) & zvlnění napájecích zdrojů \\
-		43,38 kHz a harmonické   & oběh svazku v SPS\\
-		477 kHz                  & struktura z PS \\
+		10 Hz -- 10 kHz (50 Hz) & power supply ripple \\
+		43.38 kHz and harmonics  & beam revolution in the SPS\\
+		477 kHz                  & structure from the PS \\
 		200 MHz                  & RF capture \\
 		800 MHz                  & RF longitudinal blow-up \\
 		\hline
 	\end{tabular}
 \end{table}
 
-Složky od napájecích zdrojů vznikají mechanismem popsaným výše. 
+The components from the power supplies are caused by the mechanism described above.
 
-Oběhová frekvence SPS a její harmonické složky jsou důsledkem nerovnoměrného zaplnění obvodu urychlovače. Svazek tvoří dvě injekce o délce $10{,}5\,\mu\text{s}$ oddělené mezerou $1{,}05\,\mu\text{s}$ \cite{N23}. Mezera je nutná kvůli kickerům, jejichž magnetické pole nenaběhne okamžitě. Částice, které by kickerem prolétaly během náběhu pole, by byly vychýleny jen částečně a nesledovaly by zamýšlenou trajektorii. Mezera proto odpovídá době náběhu kickerů, které svazek odvádějí do absorbéru \cite[tab. 1]{N23}. Aby součet odpovídal době oběhu, musí mezera následovat za každou injekcí. Jejich součet $2 \times (10{,}5 + 1{,}05)\,\mu\text{s} = 23{,}1\,\mu\text{s}$ pak přibližně odpovídá době oběhu $1/f_\text{rev} \approx 23{,}05\,\mu\text{s}$, rozdíl je dán zaokrouhlením uvedených hodnot.
+The revolution frequency of the SPS and its harmonics are caused by uneven filling of the accelerator. The beam consists of two injections with a length of $10.5\,\mu\text{s}$, separated by a gap with a length of $1.05\,\mu\text{s}$ \cite{N23}. The gap is needed because of the kickers, whose magnetic field does not rise instantly. Particles passing through the kicker during its rise time would be only partially deflected and would not follow the intended path. Therefore, the gap corresponds to the rise time of the kickers, which divert the beam to the beam dump \cite[Tab. 1]{N23}. For the total to match the revolution period, a gap must follow each injection. The sum $2 \times (10.5 + 1.05)\,\mu\text{s} = 23.1\,\mu\text{s}$ then approximately corresponds to the revolution period $1/f_\text{rev} \approx 23.05\,\mu\text{s}$. The difference is caused by the rounding of the given values.
 
-Částice se vyvádějí na místě elektrostatického septa (viz kap. \ref{sec:pomala_extrakce}). Dvakrát za oběh tak septem po dobu $1{,}05\,\mu\text{s}$ neprocházejí žádné částice, není co vyvést, a intenzita spillu poklesne. Vzniká tak periodická modulace s oběhovou frekvencí.
+The particles are extracted at the location of the electrostatic septum (see Sec. \ref{sec:pomala_extrakce}). Twice per revolution, no particles pass through the septum for a duration of $1.05\,\mu\text{s}$. As there is nothing to extract, the intensity of the spill falls. This causes a periodic modulation at the revolution frequency.
 
-Tuto modulaci omezuje RF gymnastika a následné vypnutí dutin (viz kap. \ref{sec:pomala_extrakce}). Bez urychlovacího napětí obíhají částice s různou hybností s různou dobou oběhu \cite[s. 6]{Tecker2020}. Některé se proto postupně předbíhají, jiné opožďují, a svazek se rozprostře i do mezer. Čím širší je rozložení hybností, tím lépe se mezery zaplní a tím menší je kolísání počtu vyvedených částic.
+This modulation is limited by the RF gymnastics and by switching off the cavities afterwards (see Sec. \ref{sec:pomala_extrakce}). Without the accelerating voltage, particles with different momenta have a different revolution period \cite[p. 6]{Tecker2020}. Because of that, some particles gradually get ahead, others fall behind, and the beam spreads into the empty spaces. The wider the momentum spread is, the better the empty spaces are filled and the smaller the fluctuations in the number of extracted particles are.
 
-Složka $477\,\text{kHz}$ je pozůstatkem časové struktury svazku z injektoru PS \cite{N23}. Obvod PS je zhruba jedenáctinou obvodu SPS ($6{,}9\,\text{km} / 628\,\text{m} \approx 11$), a proto platí $477\,\text{kHz} \approx 11 f_\text{rev}$. Oběhová frekvence PS se tedy shoduje s jedenáctou harmonickou oběhové frekvence SPS.
+The $477\,\text{kHz}$ component is a remnant of the time structure of the beam from the PS injector \cite{N23}. The circumference of the PS is roughly one eleventh of the SPS circumference ($6.9\,\text{km} / 628\,\text{m} \approx 11$), so $477\,\text{kHz} \approx 11 f_\text{rev}$. The revolution frequency of the PS is therefore the same as the eleventh harmonic of the SPS revolution frequency.
 
-Složka $200\,\text{MHz}$ odpovídá frekvenci střídání polarit elektrického pole u hlavního urychlovacího RF systému SPS \cite{N23}. Pokud debunchování svazku před extrakcí není dokonalé, zůstane ve spillu struktura s periodou $5\,\text{ns}$ a ve spektru je znatelná amplituda na této frekvenci \cite{Velotti, DAQ_Belohrad}. 
+The $200\,\text{MHz}$ component corresponds to the frequency at which the polarity of the electric field alternates in the main accelerating RF system of the SPS \cite{N23}. If the debunching of the beam before the extraction is not perfect, a structure with a period of $5\,\text{ns}$ remains in the spill, and a noticeable amplitude appears in the spectrum at this frequency \cite{Velotti, DAQ_Belohrad}.
 
-SPS je dále vybaven RF systémem $800\,\text{MHz}$ pro řízené zvětšení podélné emitance svazku (longitudinal blow-up) \cite[tab. 1]{N23}. Tato složka ale leží mimo rozsah práce.
+The SPS also has an $800\,\text{MHz}$ RF system for a controlled increase of the longitudinal emittance of the beam (longitudinal blow-up) \cite[Tab. 1]{N23}. However, this component is outside the scope of this thesis.
 
-Hlavní frekvence zájmu v rámci této práce bude $200\,\text{MHz}$. Všechny frekvence zájmu ale pokrývají rozsah od desítek hertzů po stovky megahertzů, tedy přes sedm řádů. To klade značné nároky na měřicí systém, jehož princip popisují kap. \ref{sec:analog} a \ref{sec:daq}.
+The main frequency of interest in this thesis is $200\,\text{MHz}$. However, all the frequencies of interest cover a range from tens of hertz to hundreds of megahertz, which is more than seven orders of magnitude. This puts high demands on the measurement system, whose principle is described in Sec. \ref{sec:analog} and \ref{sec:daq}.
 
 
-\section{Základy číslicového zpracování signálu}
-Popis měřicího řetězce v dalších kapitolách vyžaduje základní pojmy číslicového zpracování signálu. Teorie je ale využita napříč celou prací.
+\section{Basics of digital signal processing}
+The description of the measurement chain in the following chapters requires basic terms of digital signal processing. However, the theory is used throughout the whole thesis.
 
-\subsection{Vzorkování a kvantování}
+\subsection{Sampling and quantization}
 \label{sec:kvantovani}
-Při převádění analogového signálu do digitální podoby je zapotřebí analogově-digitálního převodníku (ADC, analog to digital converter), který při zpracování signálu pokrývá vzorkování a kvantování \cite{MeyerBaese2014}.
+To convert an analogue signal into digital form, an analogue-to-digital converter (ADC) is needed. In signal processing, ADC covers sampling and quantization \cite{MeyerBaese2014}.
 
-Při vzorkování převodník snímá sledovanou veličinu v pravidelných okamžicích. Frekvence tohoto snímání se nazývá vzorkovací frekvence a uvádí se v Sa/s nebo SPS (samples per second), ve specifikaci pak MSPS (megasamples per second). Ke správnému nastavení vzorkovací frekvence se používá vzorkovací teorém, který říká, že lze signál ze vzorků zpětně rekonstruovat, pokud platí:
+During sampling, the converter scans the observed quantity in regular intervals. The frequency of this capturing is called the sampling rate and is given in Sa/s or SPS (samples per second), in the specification then in MSPS (megasamples per second). To set the sampling rate correctly, the sampling theorem is used. It says that the signal can be reconstructed from the samples, if:
 \begin{equation}
 	f_s > 2f_\text{max}
 \end{equation}
-\noindent kde $f_{s}$ je vzorkovací frekvence a $f_\text{max}$ je největší frekvence, která se vyskytuje ve snímaném signálu. Frekvence $f_s/2$ se nazývá Nyquistova frekvence \cite{MeyerBaese2014}.
+\noindent where $f_{s}$ is the sampling rate and $f_\text{max}$ is the highest frequency that appears in the captured signal. The frequency $f_s/2$ is called the Nyquist frequency \cite{MeyerBaese2014}.
 
-Složky signálu s frekvencí vyšší než $f_s/2$ se po navzorkování nedají odlišit od složek uvnitř pásma $0$ až $f_s/2$ a překryjí se s nimi. Tento jev se nazývá aliasing. Při běžném vzorkování se proto signál před vzorkováním i před každým snížením vzorkovací frekvence filtruje dolní propustí \cite[s. 305]{MeyerBaese2014}. Protože skutečný filtr nepotlačí složky nad $f_s/2$ skokově, volí se vzorkovací frekvence s rezervou vyšší než $2 f_\text{max}$.
+After sampling, signal components with a frequency higher than $f_s/2$ cannot be distinguished from the components inside the band from $0$ to $f_s/2$, and they overlap with them. This effect is called aliasing. In most cases, the signal is filtered by a low-pass filter before sampling and also before every reduction of the sampling rate to prevent aliasing \cite[p. 305]{MeyerBaese2014}. A real filter does not cut off sharply at $f_s/2$, so the sampling rate is chosen with some margin, i.e. higher than $2 f_\text{max}$.
 
-Aliasing lze ale také využít. Pokud pásmová propust ponechá jen úzké pásmo kolem frekvence zájmu, stačí vzorkovací frekvence vyšší než dvojnásobek šířky tohoto pásma, ne jeho nejvyšší frekvence \cite[s. 31]{Mitola1995}. Pásmo se pak při vzorkování přesune na nižší frekvenci. Tento postup se nazývá \emph{undersampling} \cite[s. 520]{MeyerBaese2014}. Převodník k tomu musí mít analogovou šířku pásma nad frekvencí zpracovávaného signálu. Současný měřicí systém podvzorkování nevyužívá, protože to neumožňuje analogová šířka pásma modulu ADC ani dlouhé koaxiální kabely mezi monitorem a měřicím systémem \cite[kap. 4.1]{DAQ_Belohrad}.
+However, aliasing can also be useful. If a band-pass filter leaves only a narrow band around the frequency of interest, the sampling rate only has to be higher than twice the width of this band, not twice its highest frequency \cite[p. 31]{Mitola1995}. The band is then moved to a lower frequency during sampling. This method is called \emph{undersampling} \cite[p. 520]{MeyerBaese2014}. For this, the analogue bandwidth of the converter must be above the frequency of the processed signal. The current measurement system does not use undersampling, because the analogue bandwidth of the ADC module and the long coaxial cables between the monitor and the measurement system do not allow it \cite[Sec. 4.1]{DAQ_Belohrad}.
 
-Poté se procesem, který se nazývá kvantování, přiřadí snímaný vzorek k nejbližší hodnotě z $2^N$ kvantizačních úrovní, kde $N$ je počet bitů, a předá ji k dalšímu zpracování. 
+After that, using a process called quantization, the captured sample is assigned to the nearest of $2^N$ quantization levels, where $N$ is the number of bits, and is passed on for further processing.
 
-Přiřazením k nejbližší hodnotě vzniká chyba, která se nazývá kvantizační. Pro převodník s rozsahem $U_\text{pp} = 2\,\text{V}$ s rozlišením $N = 4$ bitů by byl rozdíl mezi sousedními hodnotami, tzv. kvantizační krok, roven:
+Assigning the sample to the nearest value creates an error, which is called the quantization error. For a converter with a range of $U_\text{pp} = 2\,\text{V}$ and a resolution of $N = 4$ bits, the difference between two neighbouring values, the so-called quantization step, would be:
 \begin{equation}
 	\Delta = \frac{U_{pp}}{2^N} = \frac{2\,\text{V}}{16} = 0{,}125\,\text{V}
 \end{equation}
-Protože se vzorek přiřazuje k nejbližší úrovni, je kvantizační chyba
-maximálně polovinou kroku:
+Because the sample is assigned to the nearest level, the maximum quantization error is half of the step:
 \begin{equation}
 	-\frac{\Delta}{2} \le e \le +\frac{\Delta}{2}
 \end{equation}
-\noindent v uvedeném příkladu tedy $\pm 0{,}0625\,\text{V}$.
+\noindent which is $\pm 0.0625\,\text{V}$ in the given example.
 
-U složitého signálu dopadá každý vzorek na jiné místo mezi úrovněmi, a kvantizační chyba proto kolísá náhodně v celém rozsahu $\pm\Delta/2$. Chová se jako šum (tzv. kvantizační šum), který se přičítá k signálu. Jeho velikost je úměrná kvantizačnímu kroku. Každý bit rozlišení navíc zdvojnásobí počet úrovní a zmenší krok na polovinu, což odpovídá zlepšení odstupu signálu od šumu (SNR) o $20\log_{10} 2 \approx 6{,}02\,\text{dB}$. Pro ideální $N$-bitový převodník a harmonický signál na plném rozsahu platí \cite[s. 2, 5]{KesterMT003}:
+In a complex signal, every sample falls to a different place between the levels, so the quantization error fluctuates randomly in the whole range of $\pm\Delta/2$. It behaves like noise (so-called quantization noise), which is added to the signal. Its size is proportional to the quantization step. Every additional bit of resolution doubles the number of levels and halves the step, which corresponds to an improvement of the signal-to-noise ratio (SNR) by $20\log_{10} 2 \approx 6.02\,\text{dB}$. For an ideal $N$-bit converter and a harmonic signal at full scale, the following applies \cite[pp. 2, 5]{KesterMT003}:
 \begin{equation}
 	\text{SNR}_{\text{ideal}} = 6{,}02\,N + 1{,}76\ \text{dB}
 	\label{eq:snr_ideal}
 \end{equation}
 
-Skutečný převodník vnáší kromě kvantizačního šumu také šum a nelinearity své analogové části, a jeho SNR je proto nižší než u ideálního převodníku se stejným počtem bitů. Kvalita převodníku se proto vyjadřuje efektivním počtem bitů (ENOB, effective number of bits), který je definovaný dále v kap. \ref{sec:char_kvality_signalu}.
+Besides quantization noise, a real converter also adds the noise and nonlinearities of its analogue part. Its SNR is therefore lower than the SNR of an ideal converter with the same number of bits. Because of that, the quality of a converter is expressed by the effective number of bits (ENOB), which is defined later in Sec. \ref{sec:char_kvality_signalu}.
 
-Vzorky mohou být realizovány ve formě dvojkového doplňku, v tomto formátu má nejvyšší bit zápornou váhu, a lze tak zapsat kladné i záporné hodnoty. $N$bitové číslo ve dvojkovém doplňku pokrývá rozsah $-2^{N-1}$ až $2^{N-1}-1$ \cite[s. 59]{MeyerBaese2014}.
+The samples can be represented in two's complement. In this format, the highest bit has a negative weight, so both positive and negative values can be written. An $N$-bit number in two's complement covers the range from $-2^{N-1}$ to $2^{N-1}-1$ \cite[p. 59]{MeyerBaese2014}.
 
 
-\subsection{Diskrétní Fourierova transformace}
+\subsection{Discrete Fourier transform}
 \label{sec:dft}
-Diskrétní Fourierova transformace (DFT) převádí konečný úsek $N$ vzorků signálu $x[n]$ na $N$ hodnot spektra $X[k]$ podle vztahu \cite[s. 418]{MeyerBaese2014}:
+The discrete Fourier transform (DFT) converts a finite section of $N$ samples of the signal $x[n]$ into $N$ values of the spectrum $X[k]$ according to the formula \cite[p. 418]{MeyerBaese2014}:
 \begin{equation}
 	X[k] = \sum_{n=0}^{N-1} x[n]\, e^{-j 2\pi k n / N},
 	\qquad k = 0, 1, \dots, N-1
 \end{equation}
-Hodnoty $X[k]$ jsou komplexní. Jejich absolutní hodnota je úměrná amplitudě složky signálu na dané frekvenci a argument udává její fázi.
+The values $X[k]$ are complex. Their absolute value is proportional to the amplitude of the signal component at the given frequency, and the argument gives its phase.
 
-DFT předpokládá, že se analyzovaný úsek periodicky opakuje s periodou rovnou jeho délce $T = N/f_s$, bez ohledu na to, zda je signál skutečně periodický. Výsledné spektrum se proto skládá z harmonických složek, jejichž frekvence jsou celistvými násobky $1/T$. Každá hodnota $X[k]$, nazývaná frekvenční bin, proto odpovídá frekvenci
+The DFT assumes that the analysed section repeats periodically with a period equal to its length $T = N/f_s$, regardless of whether the signal is really periodic. The resulting spectrum therefore consists of harmonic components, whose frequencies are integer multiples of $1/T$. Every value $X[k]$, called a frequency bin, therefore corresponds to the frequency
 \begin{equation}
 	f_k = \frac{k}{T} = k \frac{f_s}{N},
 \end{equation}
-\noindent kde $k$ je pořadí binu, $N$ počet vzorků a $f_s$ vzorkovací frekvence. Sousední biny jsou od sebe vzdáleny o
+\noindent where $k$ is the index of the bin, $N$ number of samples and $f_s$ sampling frequency. The distance between neighboring bins is determined by:
 \begin{equation}
-	\Delta f = \frac{1}{T} = \frac{f_s}{N},
+	\Delta f = \frac{1}{T} = \frac{f_s}{N}
 \end{equation}
-\noindent což určuje frekvenční rozlišení. Rozlišení tedy závisí pouze na délce analyzovaného úseku. Například $N = 8192$ vzorků při vzorkovací frekvenci $500\,\text{MS/s}$ pokrývá úsek dlouhý $16{,}4\,\mu\text{s}$, a rozlišení je proto přibližně 61 kHz. Jemnějšího rozlišení lze dosáhnout delším úsekem, tedy větším počtem vzorků $N$, nebo nižší vzorkovací frekvencí při stejném $N$. Druhé možnosti využívá decimace v řetězci SDR (viz kap. \ref{sec:ddc}).
+\noindent $\Delta f$ determines the frequency resolution. The resolution therefore depends only on the length of the analysed section. For example, $N = 8192$ samples at a sampling rate of $500\,\text{MS/s}$ cover a section with a length of $16.4\,\mu\text{s}$, so the resolution is approximately 61 kHz. A finer resolution can be achieved by a longer section, which means a larger number of samples $N$, or a lower sampling rate with the same $N$. The second option is used by decimation in the SDR chain (see Sec. \ref{sec:ddc}).
 
-Protože se spektrum navzorkovaného signálu opakuje s periodou $f_s$, horní polovina binů ($k > N/2$) se považuje za záporné frekvence. Bin $N-1$ tak odpovídá frekvenci $-f_s/N$, bin $N-2$ frekvenci $-2f_s/N$ a tak dále. U reálného signálu je horní polovina spektra komplexně sdružená s dolní polovinou a nenese žádnou novou informaci. Užitečné je proto pouze pásmo $0$ až $f_s/2$, což odpovídá vzorkovacímu teorému \cite[s. 419]{MeyerBaese2014}. U komplexního signálu, jaký vzniká například při číslicové konverzi dolů (viz kap. \ref{sec:ddc}), se kladné a záporné frekvence liší, a všech $N$ binů proto nese informaci v celém pásmu od $-f_s/2$ do $f_s/2$.
+Because the spectrum of a sampled signal repeats with a period of $f_s$, the upper half of the bins ($k > N/2$) is considered as negative frequencies. The bin $N-1$ corresponds to the frequency $-f_s/N$, the bin $N-2$ to the frequency $-2f_s/N$ and so on. For a real signal, the upper half of the spectrum is the complex conjugate of the lower half and carries no new information. Because of that, only the band from $0$ to $f_s/2$ is useful, which corresponds to the sampling theorem \cite[p. 419]{MeyerBaese2014}. For a complex signal, which is created for example by digital down-conversion (see Sec. \ref{sec:ddc}), the positive and negative frequencies are different. All $N$ bins then carry unique information in the whole band from $-f_s/2$ to $f_s/2$.
 
-Přímý výpočet DFT vyžaduje řádově $N^2$ operací \cite[s. 424]{MeyerBaese2014}. Proto se v praxi používá rychlá Fourierova transformace (FFT, Fast Fourier Transform), což je skupina efektivních algoritmů dávajících shodný výsledek s výrazně menším počtem operací. Nejpoužívanější algoritmus radix-2 potřebuje přibližně $\frac{N}{2}\log_2 N$ základních operací \cite[tab. 6.3]{MeyerBaese2014}, pro $N = 8192$ tedy přibližně 53 tisíc místo 67 milionů. Vyžaduje délku $N$ rovnou mocnině dvou, proto zadání uvažuje délky 4096 nebo 8192. Díky své efektivitě lze FFT realizovat v FPGA jako průběžně zpracovávanou (streaming) FFT, která počítá spektra z bloků vzorků následujících bezprostředně za sebou \cite[kap. 3]{Zadani}.
+A direct calculation of the DFT requires on the order of $N^2$ operations \cite[p. 424]{MeyerBaese2014}. In practice, the fast Fourier transform (FFT) is used. FFT a group of efficient algorithms that give the same result as DFT with a much smaller number of operations. The most common algorithm, radix-2, needs approximately $\frac{N}{2}\log_2 N$ basic operations \cite[Tab. 6.3]{MeyerBaese2014}, which for $N = 8192$ is approximately 53 thousand instead of 67 million. It requires the length $N$ to be a power of two, so the assignment considers lengths of 4096 or 8192. Thanks to its efficiency, the FFT can be implemented in an FPGA as a streaming FFT, which calculates spectra from blocks of samples that follow immediately one after another \cite[Sec. 3]{Zadani}.
 
-
-
-\subsection{Únik spektra a okénkové funkce}
+\subsection{Spectral leakage and window functions}
 \label{sec:okna}
-Pokud analyzovaný úsek neobsahuje celistvý počet period některé složky signálu, vznikne při jeho periodickém opakování na hranici úseků skok. Skoková změna obsahuje široké spektrum frekvencí, a energie složky se proto rozprostře i do okolních binů. Tento jev se nazývá únik spektra (leakage) \cite[s. 419]{MeyerBaese2014}. Omezuje se vynásobením měřených vzorků $x[n]$ okénkovou funkcí, která se k okrajům úseku plynule blíží nule, a skok na hranici tak odstraní. Okna se liší šířkou hlavního laloku, tedy schopností rozlišit blízké frekvence, a úrovní postranních laloků, tedy mírou úniku spektra. Okno s nižšími postranními laloky má zároveň širší hlavní lalok \cite[s. 189]{MeyerBaese2014}. Pro tuto práci je volba okna podstatná, protože únik silné složky může zakrýt slabé parazitní složky, jejichž úroveň se při hodnocení SFDR (viz kap. \ref{sec:char_kvality_signalu}) sleduje. 
+If the analysed section does not contain an integer number of periods of some signal component, a jump appears at the boundary of the sections when the section is repeated periodically. A step in the signal contains a wide spectrum of frequencies, so the energy of the component spreads into the neighbouring bins. This effect is called spectral leakage \cite[p. 419]{MeyerBaese2014}. It is reduced by multiplying the measured samples $x[n]$ by a window function, which smoothly approaches zero at the edges of the section and removes the jump at the boundary. Windows differ in the width of the main lobe, which determines the ability to distinguish close frequencies, and in the level of the sidelobes, which determines the amount of leakage. A window with lower sidelobes also has a wider main lobe \cite[p. 189]{MeyerBaese2014}. The choice of the window is important for this thesis, because the leakage of a strong component can hide weak spurious components, whose level is observed when evaluating the SFDR (see Sec. \ref{sec:char_kvality_signalu}).
 
-
-
-
-\subsection{Charakteristiky kvality signálu}
+\subsection{Characteristics of signal quality}
 \label{sec:char_kvality_signalu}
-Kvalita číslicového signálu se hodnotí ze spektra získaného pomocí FFT \cite[s.1]{KesterMT003}. Odstup signálu od šumu je
+The quality of a digital signal is evaluated from the spectrum obtained by the FFT \cite[p. 1]{KesterMT003}. The signal-to-noise ratio is
 \begin{equation}
 	\text{SNR} = 20\log_{10}\frac{U_S}{U_N},
 	\label{eq:snr}
 \end{equation}
-\noindent kde $U_S$ je efektivní hodnota signálu a $U_N$ efektivní hodnota šumu. Harmonické složky signálu se do šumu nezapočítávají \cite{KesterMT003}.
+\noindent where $U_S$ is the RMS value of the signal and $U_N$ is the RMS value of the noise. The harmonics of the signal are not counted as noise \cite{KesterMT003}.
 
-Poměr signálu k šumu a zkreslení (SINAD) zahrnuje naopak všechny ostatní složky spektra včetně harmonických, kromě stejnosměrné složky \cite[s. 5]{KesterMT003}. Kvalita převodníku se vyjadřuje efektivním počtem bitů (ENOB, Effective Number of Bits), tedy počtem bitů ideálního převodníku se stejným SINAD. Ze vztahu vyjádřením $N$ a dosazením SINAD za SNR (viz \eqref{eq:snr_ideal}) plyne:
+The signal-to-noise-and-distortion ratio (SINAD), on the other hand, includes all the other components of the spectrum including the harmonics, except for the DC component \cite[p. 5]{KesterMT003}.
+\begin{equation}
+	\text{SINAD} = 20\log_{10}\frac{U_S}{\sqrt{U_N^2 + U_D^2}},
+	\label{eq:sinad}
+\end{equation}
+\noindent where $U_D$ is the RMS value of the harmonic components.
+
+The quality of a converter is expressed by the effective number of bits (ENOB), which is the number of bits of an ideal converter with the same SINAD. By replacing the SNR with the SINAD in \eqref{eq:snr_ideal} and expressing $N$, we get:
 \begin{equation}
 	\begin{split}
-		\text{SINAD} &= 6{,}02 \cdot \text{ENOB} + 1{,}76\,\text{dB} \\
-		\text{ENOB}  &= \frac{\text{SINAD} - 1{,}76\,\text{dB}}{6{,}02\,\text{dB}}
+		\text{SINAD} &= 6.02 \cdot \text{ENOB} + 1.76\,\text{dB} \\
+		\text{ENOB}  &= \frac{\text{SINAD} - 1.76\,\text{dB}}{6.02\,\text{dB}}
 	\end{split}
 	\label{eq:enob}
 \end{equation}
-\cite[s. 5, rov. 1]{KesterMT003}. Vztah platí pro signál na plném rozsahu převodníku \cite[s. 6]{KesterMT003}.
+\cite[p. 5, Eq. 1]{KesterMT003}. The formula applies to a signal at the full scale of the converter \cite[p. 6]{KesterMT003}.
 
-Dynamický rozsah bez parazitních složek (SFDR, Spurious-Free Dynamic Range) je poměr efektivní hodnoty signálu a nejsilnější parazitní složky, bez ohledu na to, kde ve spektru leží a zda jde o harmonickou složku \cite[s. 3]{KesterMT003}. Udává se buď vzhledem ke skutečné amplitudě signálu v dBc, nebo vzhledem k plnému rozsahu v dBFS. Obě hodnoty se shodují jen tehdy, když je signál na plném rozsahu. Zadání této práce požaduje SFDR výsledného spektra alespoň $65\,\text{dBFS}$ \cite[kap. 4]{Zadani}.
+The spurious-free dynamic range (SFDR) is the ratio of the RMS value of the signal to the strongest spurious component, no matter where in the spectrum it is and if it is a harmonic component \cite[p. 3]{KesterMT003}. It is given either relative to the actual amplitude of the signal in dBc (decibels relative to the carrier, i.e. the actual level of the measured signal), or relative to the full scale in dBFS (decibels relative to full scale). Both values are the same only when the signal is at full scale. The assignment of this thesis requires the SFDR of the resulting spectrum to be at least $65\,\text{dBFS}$ \cite[Sec. 4]{Zadani}.
 
-Hodnota SNR podle \eqref{eq:snr_ideal} zahrnuje šum v celém pásmu $0$ až $f_s/2$. FFT však rozdělí toto pásmo do $N/2$ binů a do každého binu připadne jen část šumu. Šumové pozadí ve spektru proto leží pod úrovní SNR o zisk zpracování \cite[s. 2]{KesterMT003}:
+The SNR value according to \eqref{eq:snr_ideal} includes the noise in the whole band from $0$ to $f_s/2$. However, the FFT divides this band into $N/2$ bins, and only a part of the noise falls into each bin. The noise floor in the spectrum is therefore below the SNR level by the process gain \cite[p. 2]{KesterMT003}:
 \begin{equation}
 	G = 10\log_{10}\frac{N}{2}\ \text{dB}.
 	\label{eq:process_gain}
 \end{equation}
-Celkový výkon šumu se přitom nemění, pouze se rozdělí do většího počtu binů. Pro $N = 8192$ je zisk přibližně $36\,\text{dB}$. Ve spektru lze proto rozpoznat i složky, které jsou slabší než celkový šum převodníku. Na stejném principu stojí filtrace a decimace v řetězci SDR (viz kap. \ref{sec:ddc}), která odstraní šum mimo sledované pásmo.
+The total noise power does not change, it is only divided into a larger number of bins. For $N = 8192$, the gain is approximately $36\,\text{dB}$. Because of that, components weaker than the total noise of the converter can also be recognised in the spectrum. Filtering and decimation in the SDR chain (see Sec. \ref{sec:ddc}), which remove the noise outside the observed band, are based on the same principle.
 
 
 
-\section{SPILL monitoring}
-Pro získání zpětné vazby pro odladění provozních parametrů urychlovače je potřeba kvalitu extrahovaného svazku měřit. Pro tyto potřeby je instalováno vícero měřicích systémů jejichž technologie se neustále vyvíjí. Tato kapitola se zabývá těmito systémy a hlouběji probírá sběr a přípravu dat pro systém relevantní pro tuto práci.
+\section{Spill monitoring}
+To get feedback for tuning the operating parameters of the accelerator, the quality of the extracted beam must be measured. For this purpose, several measurement systems are installed, and their technology is constantly being developed. This chapter describes these systems and focuses in more detail on the data acquisition and preparation for the system that is relevant for this thesis.
 
-\subsection{Monitory spill na SPS}
-Pro měření kvality extrahovaného svazku je implementováno na SPS a extrakční lince TT20 vícero komplexních monitorů:
+\subsection{Spill monitors at the SPS}
+To measure the quality of the extracted beam, several complex monitors are installed at the SPS and in the TT20 extraction line:
 
 \begin{enumerate}
-	\item \textbf{Beam Secondary emission Intensity (BSI)} -- monitor intenzity svazku. Protony prolétají velmi tenkou titanovou fólií (tloušťka přibližně $12\,\text{\textmu m}$) a vyrážejí z ní sekundární elektrony, jejichž počet je úměrný počtu prolétajících protonů \cite[kap. 1]{N23}. Monitor tvoří jedna titanová signálová fólie a dvě hliníkové fólie s předpětím až $200\,\text{V}$ \cite{FSMstatus2023}. BSI je v současnosti provozním monitorem spillu SPS, jeho šířka pásma je ale omezena na několik kHz \cite[kap. 1]{N23}. Měří proto celkovou intenzitu vyvedeného svazku a její pomalé změny, nikoli rychlou časovou strukturu spillu.
-	\item \textbf{Diamond Beam Loss Monitor (dBLM)} -- Diamantový detektor pracující 	na principu ionizační komory. Neměří přímo vyvedený svazek, ale částice ztracené v oblasti extrakce, které při průchodu diamantem vytvářejí páry elektron--díra. Předpětí tyto náboje odvádí k elektrodám a vzniká tak měřitelný proud. Jako monitor spillu lze dBLM použít jen tehdy, když časový průběh ztrát odpovídá intenzitě vyvedeného svazku. Nevýhodou je nízká úroveň signálu a délka záznamu maximálně 2,4 ms \cite{N23}.
-	\item \textbf{Optical Transition Radiation Fast Spill Monitor (OTR-FSM, OTR-PMT)} -- Monitor využívá optické přechodové záření, které vzniká při průchodu svazku tenkou kovovou fólií (viz kap. \ref{sec:otr}), a zachycuje ho rychlým fotonásobičem. Řetězec fotonásobiče, zesilovače a kabelu přenáší frekvence až přes $200\,\text{MHz}$ \cite[kap. 4]{N23}. Je proto jediným z uvedených monitorů, kterým lze sledovat i složku $200\,\text{MHz}$. Složku $800\,\text{MHz}$ lze zpracovat samostatnou cestou se směšováním, zatím však není jisté, zda optické přechodové záření v tomto pásmu poskytne dostatečný signál \cite[kap. 4.1]{DAQ_Belohrad}. Monitor je na obr. \ref{fig:DAQ_photo}.
+	\item \textbf{Beam Secondary emission Intensity (BSI)} -- a beam intensity monitor. Protons pass through a very thin titanium foil (thickness of approximately $12\,\text{\textmu m}$) and knock out secondary electrons, whose number is proportional to the number of passing protons \cite[Sec. 1]{N23}. The monitor consists of one titanium signal foil and two aluminium foils with a bias voltage of up to $200\,\text{V}$ \cite{FSMstatus2023}. The BSI is currently the operational spill monitor of the SPS, but its bandwidth is limited to several kHz \cite[Sec. 1]{N23}. Because of that, it measures the total intensity of the extracted beam and its slow changes, not the fast time structure of the spill.
+	\item \textbf{Diamond Beam Loss Monitor (dBLM)} -- a diamond detector, which works on the principle of an ionisation chamber. It does not measure the extracted beam directly, but the particles lost in the extraction area. When these particles pass through the diamond, they create electron--hole pairs. The bias voltage moves these charges to the electrodes and a measurable current is created. The dBLM can be used as a spill monitor only when the time evolution of the losses corresponds to the intensity of the extracted beam. Its disadvantages are a low signal level and a maximum record length of 2.4 ms \cite{N23}.
+	\item \textbf{Optical Transition Radiation Fast Spill Monitor (OTR-FSM, OTR-PMT)} -- the monitor uses optical transition radiation, which is created when the beam passes through a thin metal foil (see Sec. \ref{sec:otr}), and captures it with a fast photomultiplier. The chain of the photomultiplier, amplifier and cable transmits frequencies up to more than $200\,\text{MHz}$ \cite[Sec. 4]{N23}. It is therefore the only one of the listed monitors that can also observe the $200\,\text{MHz}$ component. The $800\,\text{MHz}$ component can be processed by a separate path with mixing, but it is not yet certain if the optical transition radiation provides a sufficient signal in this band \cite[Sec. 4.1]{DAQ_Belohrad}. The monitor is shown in Fig. \ref{fig:DAQ_photo}.
 \end{enumerate}
 
 \begin{figure}[htp]
 	\centering
 	\includegraphics[width=0.8\textwidth]{pict/SPILL_monitor_photo.png}
-	\caption{Photo of the SPILL monitor installed at position BTV.210352. Source: CERN \cite{DAQ_Belohrad}.} 
+	\caption{Photo of the spill monitor installed at position BTV.210352. Source: CERN \cite{DAQ_Belohrad}.}
 	\label{fig:DAQ_photo}
 \end{figure}
 
 
-\subsection{Optické přechodové záření}
+\subsection{Optical transition radiation}
 \label{sec:otr}
-Optické přechodové záření (OTR, Optical Transition Radiation) je puls elektromagnetického záření, který vznikne ve chvíli, kdy rychlá nabitá částice překročí hranici dvou prostředí s různými dielektrickými vlastnostmi. V praxi urychlovačů k tomu dochází typicky tehdy, když částice letící vakuem proletí tenkou kovovou fólií \cite{OTR_sedlacek}. Když se letící proton blíží ke kovovému povrchu, jeho elektrické pole přitahuje volné elektrony v kovu. Na povrchu proti protonu se tak hromadí zrcadlový náboj. Vzniká tak pomyslný elektrický dipól, jehož pole se s přibližováním rychle mění. V okamžiku, kdy proton protne povrch fólie, se toto pole náhle přeskupí. Tato skoková změna elektromagnetického pole se uvolní do prostoru jako vyzářená elektromagnetická vlna \cite[kap. 34.7]{PDG2024}. Pro diagnostiku se využívá viditelná část tohoto záření, kterou zachycuje fotonásobič \cite[kap. 1]{N23}.
+Optical transition radiation (OTR) is a pulse of electromagnetic radiation, which is created when a fast charged particle crosses the boundary between two media with different dielectric properties. In accelerators, this typically happens when a particle travelling through a vacuum passes through a thin metal foil \cite{OTR_sedlacek}. When the proton approaches the metal surface, its electric field attracts free electrons in the metal. A mirror charge therefore accumulates on the surface opposite to the proton. This creates an imaginary electric dipole, whose field changes quickly as the proton approaches. At the moment when the proton crosses the surface of the foil, this field suddenly rearranges. This sudden change of the electromagnetic field is released into space as a radiated electromagnetic wave \cite[Sec. 34.7]{PDG2024}. For diagnostics, the visible part of this radiation is used, which is captured by a photomultiplier \cite[Sec. 1]{N23}.
 
-Průchod tenkou diagnostickou fólií svazek nevyhnutelně mírně rozptýlí a zhorší jeho kvalitu. Dějí se při tom tři hlavní fyzikální jevy:
+When the beam passes through a thin diagnostic foil, it is always slightly scattered and its quality gets worse. Three main physical effects take place:
 \begin{itemize}
-	\item \textbf{Coulombův rozptyl (rozostření svazku):} Kladně nabité částice (např. protony) prolétají kolem kladně nabitých jader atomů kovu ve fólii. Elektromagnetické síly je navzájem odpuzují, čímž se dráha letících protonů nepatrně odchýlí. Svazek se tak po průletu mírně „rozšíří“ do stran a ztratí svou původní ostrost (zvětší se jeho divergence) \cite[kap. 34.3]{PDG2024}.
+	\item \textbf{Coulomb scattering (defocusing of the beam):} Positively charged particles (e.g. protons) fly around the positively charged nuclei of the metal atoms in the foil. Electromagnetic forces push them away from each other, so the path of the protons is slightly deflected. After passing through the foil, the beam is therefore slightly wider and less sharp (its divergence increases) \cite[Sec. 34.3]{PDG2024}.
 	
-	\item \textbf{Ionizační ztráty (zpomalení a zahřívání):} Částice při průletu fólií působí svým elektrickým polem na elektrony v atomech a vyrážejí je z nich, fólii tedy ionizují. Předají jim tím zlomek své kinetické energie, o kterou prolétající částice přijdou a samotná fólie se zahřeje \cite[kap. 34.2]{PDG2024}. Při extrémních energiích urychlovače SPS je ale tento úbytek vzhledem k energii svazku zanedbatelný.
+	\item \textbf{Ionisation losses (slowing down and heating):} When particles pass through the foil, their electric field acts on the electrons in the atoms and knocks them out, so the foil is ionised. The particles give the electrons a fraction of their kinetic energy, and the foil heats up \cite[Sec. 34.2]{PDG2024}. However, at the extreme energies of the SPS, this loss is negligible compared to the energy of the beam.
 	
-	\item \textbf{Jaderné srážky (ztráta částic):} Malá část protonů podstoupí jadernou interakci s atomy fólie. Při ní vznikají sekundární částice a původní proton je ze svazku ztracen.
+	\item \textbf{Nuclear collisions (loss of particles):} A small part of the protons undergoes a nuclear interaction with the atoms of the foil. Secondary particles are created and the original proton is lost.
 \end{itemize}
 
-Právě proto se OTR fólie vyrábějí z kovů jako jsou například titan nebo hliník a jsou extrémně tenké \cite[kap. 2]{DAQ_Belohrad}. V případě vyváděného svazku (spill) projdou částice touto fólií pouze jednou na své konečné cestě k experimentu. Zmíněné drobné znehodnocení svazku je tak pro fyziky přijatelné, protože získají časový průběh jeho intenzity.
+This is why OTR foils are made of metals such as titanium or aluminium and are extremely thin \cite[Sec. 2]{DAQ_Belohrad}. In the case of the extracted beam (spill), the particles pass through this foil only once on their final way to the experiment. This small degradation of the beam is therefore acceptable, because in return the time evolution of its intensity is obtained.
 
 
 
-\subsection{Fotonásobič a analogová úprava signálu}
+\subsection{Photomultiplier and analogue signal conditioning}
 \label{sec:analog}
 
-Optické přechodové záření, vznikající na fólii monitoru, zachycuje fotonásobič (PMT, Photomultiplier Tube) Hamamatsu H3378-50 \cite[kap. 2]{DAQ_Belohrad}. Fotonásobič převádí dopadající světlo na elektrický proud, jehož velikost sleduje intenzitu světla, a tedy i intenzitu svazku. Pro měření spillu je podstatná jeho rychlost. Náběžná hrana anodového pulzu je $0{,}8\,\text{ns}$ \cite[kap. 1]{N23}. Takto krátká náběžná hrana odpovídá velké analogové šířce pásma, a fotonásobič proto frekvence zájmu neomezuje. Fotonásobič je napájen vysokým napětím v řádu jednotek kV a jeho výstupní proud nesmí překročit $0{,}2\,\text{mA}$ \cite[kap. 4]{N23}. Na původním místě monitoru docházelo k vysokým ztrátám svazku. Ztracené částice pravděpodobně dopadaly přímo na fotonásobič a vytvářely v něm parazitní signál, který překryl měřený signál \cite[kap. 3.1]{N23}. Monitor byl proto přemístěn dále po směru svazku na pozici BTV.210352 \cite[kap. 2]{DAQ_Belohrad}, kde byla naměřena přibližně desetkrát nižší dávka záření \cite[kap. 6]{N23}.
+The optical transition radiation created on the foil of the monitor is captured by a Hamamatsu H3378-50 photomultiplier tube (PMT) \cite[Sec. 2]{DAQ_Belohrad}. The photomultiplier converts the incoming light into an electric current. The size of the current follows the intensity of the light, and therefore also the intensity of the beam. For spill measurements, its speed is important. The rise time of the anode pulse is $0.8\,\text{ns}$ \cite[Sec. 1]{N23}. Such a short rise time corresponds to a large analogue bandwidth, so the photomultiplier does not limit the frequencies of interest. The photomultiplier is powered by a high voltage in the order of kilovolts, and its output current must not exceed $0.2\,\text{mA}$ \cite[Sec. 4]{N23}. At the original location of the monitor, there were high beam losses. Engineers at CERN believe, that the particles were hitting the photomultiplier directly and creating a parasitic signal in it, which overshadowed the measured signal \cite[Sec. 3.1]{N23}. Because of that, the monitor was moved further downstream to position BTV.210352 \cite[Sec. 2]{DAQ_Belohrad}, where an approximately ten times lower radiation dose was measured \cite[Sec. 6]{N23}.
 
-Šířku pásma ověřilo laboratorní měření s pulzním laserem na srovnatelné sestavě fotonásobiče, zesilovače a dlouhého kabelu. Frekvenční odezva řetězce zůstává nad úrovní 	$-3\,\text{dB}$ až přes $200\,\text{MHz}$ \cite[kap. 4, obr. 9]{N23}. Řetězec tak pokrývá všechny frekvence zájmu uvedené v tab. \ref{tab:frekvence_zajmu} kromě složky $800\,\text{MHz}$, která se zpracovává zvlášť.
+The bandwidth was verified by a laboratory measurement with a pulsed laser on a comparable setup of a photomultiplier, an amplifier and a long cable. The frequency response of the chain stays above $-3\,\text{dB}$ up to more than $200\,\text{MHz}$ \cite[Sec. 4, Fig. 9]{N23}. The chain therefore covers all the frequencies of interest listed in Tab. \ref{tab:frekvence_zajmu} except for the $800\,\text{MHz}$ component, which is processed separately.
 
-Signál z fotonásobiče dále zpracovává jednotka úpravy signálu, umístěná přímo u monitoru (viz obr. \ref{fig:analog_retezec}). Za vstupním oddělovacím zesilovačem s impedancí $50\,\Omega$ se signál dělí do dvou cest \cite[kap. 4.1.2]{DAQ_Belohrad}:
+The signal from the photomultiplier is then processed by the signal conditioning unit, which is located directly at the monitor (see Fig. \ref{fig:analog_retezec}). After the input buffer amplifier with an impedance of $50\,\Omega$, the signal is split into two paths \cite[Sec. 4.1.2]{DAQ_Belohrad}:
 
 \begin{itemize}
-	\item\textbf{Nízkofrekvenční cesta} přenáší pásmo od stejnosměrné složky do $300\,\text{MHz}$. Dolní propust omezuje signál na Nyquistovu frekvenci ADC, aby se při vzorkování složky nad ní nepřeklopily do měřeného pásma. 
-	\item\textbf{Vysokofrekvenční cesta} vybírá pásmovou propustí okolí  $800\,\text{MHz}$ se šířkou $100\,\text{MHz}$. Směšovač ji s lokálním oscilátorem\footnote{Oscilátor lze nastavit nad ($925\,\text{MHz}$) nebo pod ($675\,\text{MHz}$) měřenou frekvenci.	Obě varianty dávají $125\,\text{MHz}$ a volí se ta, po jejíž filtraci zůstane nejméně nežádoucích složek \cite[kap. 4.1.2]{DAQ_Belohrad}.} posouvá na $125\,\text{MHz}$, tedy doprostřed pásma ADC, a následná dolní propust $250\,\text{MHz}$ odstraní nežádoucí směšovací produkty.
-	\end{itemize}
-	Obě cesty obsahují zesilovač s nastavitelným ziskem, který se nastavuje softwarově \cite[kap. 4.1.2]{DAQ_Belohrad}. Šum celého řetězce určuje převážně tento první zesilovač u monitoru, protože šum dalších stupňů se přičítá až k zesílenému signálu. Jeho zisk se proto volí tak, aby byl šum celého řetězce co nejmenší, a celkový zisk se dále upravuje zesilovači ve vstupním obvodu ADC.
+	\item\textbf{The low-frequency path} transmits the band from DC to $300\,\text{MHz}$. A low-pass filter limits the signal to the Nyquist frequency of the ADC, so that the components above it do not alias into the measured band during sampling.
+	\item\textbf{The high-frequency path} uses a band-pass filter to select the area around $800\,\text{MHz}$ with a width of $100\,\text{MHz}$. A mixer with a local oscillator\footnote{The oscillator can be set above ($925\,\text{MHz}$) or below ($675\,\text{MHz}$) the measured frequency. Both options give $125\,\text{MHz}$, and the one that leaves the fewest unwanted components after filtering is chosen \cite[Sec. 4.1.2]{DAQ_Belohrad}.} moves it to $125\,\text{MHz}$, which is the middle of the ADC band. The following $250\,\text{MHz}$ low-pass filter removes unwanted mixing products.
+\end{itemize}
+Both paths contain an amplifier with adjustable gain, which is set by software \cite[Sec. 4.1.2]{DAQ_Belohrad}. The noise of the whole chain is mainly determined by this first amplifier at the monitor, because the noise of the next stages is added to the already amplified signal. Its gain is therefore chosen so that the noise of the whole chain is as low as possible, and the total gain is then adjusted by the amplifiers in the ADC front-end.
 
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=1\textwidth]{pict/analog_signal_path.png}
-	\caption{Blokové schéma jednotky úpravy signálu \cite[obr. 4.2]{DAQ_Belohrad}.}
+	\caption{Block diagram of the signal conditioning unit \cite[Fig. 4.2]{DAQ_Belohrad}.}
 	\label{fig:analog_retezec}
 \end{figure}
 
-Signál každé cesty se z monitoru v tunelu přenáší k měřicímu systému na povrchu diferenciálně, tedy po dvojici koaxiálních kabelů. Obě cesty tak využívají celkem čtyři kabely Heliflex HCA78-50. Útlum kabelu závisí na frekvenci, například na $300\,\text{MHz}$ činí $2\,\text{dB}$ na $100\,\text{m}$ \cite[kap. 4.1.2]{DAQ_Belohrad}. Diferenciální přenos potlačuje souhlasné rušení, které se do obou kabelů dvojice naindukuje stejně a odečtením se vyruší.
+The signal of each path is transmitted from the monitor in the tunnel to the measurement system on the surface differentially, which means by a pair of coaxial cables. Both paths together therefore use four Heliflex HCA78-50 cables. The attenuation of the cable depends on frequency. For example, at $300\,\text{MHz}$ it is $2\,\text{dB}$ per $100\,\text{m}$ \cite[Sec. 4.1.2]{DAQ_Belohrad}. The differential transmission suppresses common-mode interference, which is induced equally in both cables of the pair and is cancelled by subtraction.
 
-Na povrchu signál přebírá vstupní obvod ADC (ve zdrojích nazývaný ADC front-end). Jeho zesilovače vyrovnávají útlum dlouhých kabelů a zajišťují impedanční zakončení vstupů ADC. V nízkofrekvenční cestě je navíc nastavitelný stejnosměrný posun, kterým se signál umístí do rozsahu ADC. Vysokofrekvenční cesta ho nepotřebuje, protože přenáší pouze střídavý signál. Front-end také napájí jednotku úpravy signálu a obě jednotky jsou ovládány společnou linkou UART \cite[kap. 4.1.2]{DAQ_Belohrad}. Oba diferenciální páry jsou navzorkovány dvěma dvojicemi kanálů ADC a výsledný signál každé cesty vzniká až digitálně jako rozdíl dvou kanálů \cite[kap. 4.1.2]{DAQ_Belohrad}. Digitální část měřicího řetězce popisuje následující podkapitola kap. \ref{sec:daq}.
+On the surface, the signal enters the ADC front-end. Its amplifiers compensate for the attenuation of the long cables and provide the impedance termination of the ADC inputs. The low-frequency path also has an adjustable DC offset, which places the signal into the range of the ADC. The high-frequency path does not need it, because it transmits only an AC signal. The front-end also powers the signal conditioning unit, and both units are controlled by a common UART line \cite[Sec. 4.1.2]{DAQ_Belohrad}. Both differential pairs are sampled by two pairs of ADC channels, and the resulting signal of each path is created digitally as the difference of two channels \cite[Sec. 4.1.2]{DAQ_Belohrad}. The digital part of the measurement chain is described in Sec. \ref{sec:daq}.
 
-\section{Aktuálně implementovaný měřicí řetězec}
+
+
+\section{Currently implemented measurement chain}
 \label{sec:daq}
 
-Tato kapitola popisuje digitální část měřicího řetězce monitoru OTR-PMT, která byla nasazena během technické odstávky YETS 23-24 \cite[kap. 5]{DAQ_Belohrad}. Nejprve je představena hardwarová platforma a formát dat z ADC, poté režimy měření a nakonec omezení současného řešení, ze kterých vychází tato práce.
+This chapter describes the digital part of the measurement chain of the OTR-PMT monitor, which was installed during the technical stop YETS 23-24 \cite[Sec. 5]{DAQ_Belohrad}. First, the hardware platform and the format of the ADC data are introduced, then the measurement modes, and finally the limitations of the current solution, which are the starting point of this thesis.
 
-\subsection{Hardwarová platforma}
-Měřicí systém je postaven na desce VFC (VME FMC Carrier), což je vývojová platforma používaná v CERN pro systémy měření svazku. Deska je umístěna ve VME crate a jejím jádrem je programovatelné hradlové pole (FPGA) Arria V GX \cite[kap. 4.1.1]{DAQ_Belohrad}. Hlavní parametry systému shrnuje tab. \ref{tab:daq_parametry}.
+\subsection{Hardware platform}
+The measurement system is based on the VFC board (VME FMC Carrier), which is a development platform used at CERN for beam measurement systems. The board is placed in a VME crate and its core is an Arria V GX field-programmable gate array (FPGA) \cite[Sec. 4.1.1]{DAQ_Belohrad}. The main parameters of the system are summarised in Tab. \ref{tab:daq_parametry}.
 
 \begin{table}[htbp]
 	\centering
-	\caption{Parametry měřicího systému VFC s ADC modulem FMC-500
-		podle \cite[tab. 4.1]{DAQ_Belohrad}.}
+	\caption{Parameters of the VFC measurement system with the FMC-500 ADC module according to \cite[Tab. 4.1]{DAQ_Belohrad}.}
 	\label{tab:daq_parametry}
 	\begin{tabular}{ll}
 		\hline
-		Parametr & Hodnota \\
+		Parameter & Value \\
 		\hline
-		FPGA & Arria V GX, 115\,000 logických prvků \\
-		Vnitřní paměť FPGA & $15\,\text{Mbit}$ \\
-		Externí paměť & $2\times 8\,\text{Gbit}$ DDR3 \\
-		Rozhraní k počítači & VME64x (MBLT) \\
-		Vzorkovací frekvence ADC & $500\,\text{MSPS}$ \\
-		Počet kanálů ADC & 4 \\
-		Rozlišení ADC & 14 bitů \\
-		ENOB & $\approx 9{,}5$ \\
-		SFDR & $\geq 70\,\text{dBc}$ pro $f \leq 250\,\text{MHz}$ \\
+		FPGA & Arria V GX, 115\,000 logic elements \\
+		Internal FPGA memory & $15\,\text{Mbit}$ \\
+		External memory & $2\times 8\,\text{Gbit}$ DDR3 \\
+		Interface to the computer & VME64x (MBLT) \\
+		ADC sampling rate & $500\,\text{MSPS}$ \\
+		Number of ADC channels & 4 \\
+		ADC resolution & 14 bits \\
+		ENOB & $\approx 9.5$ \\
+		SFDR & $\geq 70\,\text{dBc}$ for $f \leq 250\,\text{MHz}$ \\
 		\hline
 	\end{tabular}
 \end{table}
 
-Analogově-číslicový převodník je realizován modulem IAM FMC-500, který se na desku VFC připojuje konektorem FMC. Modul má čtyři kanály se vzorkovací frekvencí $500\,\text{MSPS}$ a analogovou šířkou pásma $600\,\text{MHz}$ \cite{DAQ_Belohrad}.
+The analogue-to-digital converter is implemented by the IAM FMC-500 module, which is connected to the VFC board by an FMC connector. The module has four channels with a sampling rate of $500\,\text{MSPS}$ and an analogue bandwidth of $600\,\text{MHz}$ \cite{DAQ_Belohrad}.
 
-Pro dlouhé záznamy v pomalém režimu je systém doplněn zadním modulem (RTM, Rear Transition Module) s pamětmi SSRAM, připojeným přes zadní konektor VME. Řízení systému a výpočet spekter zajišťuje počítač MEN A25 ve stejném VME crate \cite[kap. 4.1.2]{DAQ_Belohrad}. Pro práci je důležité hlavně FPGA Arria V, které je cílovým obvodem, pro který je navrhován model SDR.
+For long records in the slow mode, the system is extended by a Rear Transition Module (RTM) with SSRAM memories, which is connected through the rear VME connector. The control of the system and the calculation of the spectra are done by a MEN A25 computer in the same VME crate \cite[Sec. 4.1.2]{DAQ_Belohrad}. For this thesis, the Arria V FPGA is the most important part, because it is the target device for which the SDR model is designed.
 
-\subsection{Formát dat a rozhraní ADC}
+\subsection{Data format and ADC interface}
 \label{sec:format_dat}
 
-ADC předává data do FPGA sériovým rozhraním JESD204B po osmi vysokorychlostních linkách. Data přicházejí v rámcích o délce 256 bitů s taktem $125\,\text{MHz}$, tedy jeden rámec každých $8\,\text{ns}$. Každý rámec obsahuje čtyři po sobě jdoucí vzorky z každého ze čtyř kanálů. Vzorek má 14 bitů a je zarovnán vlevo v šestnáctibitovém slově, dva nejnižší bity jsou tedy nulové \cite[kap. 4.1.2]{DAQ_Belohrad}. Vzorky jsou kódovány ve dvojkovém doplňku \cite[kap. 4]{Zadani}.
+The ADC sends data to the FPGA through the JESD204B serial interface over eight high-speed lanes. The data arrives in frames with a length of 256 bits with a clock using frequency equal to $125\,\text{MHz}$, which means one frame every $8\,\text{ns}$. Every frame contains four consecutive samples from each of the four channels. A sample has 14 bits and is aligned to the left in a sixteen-bit word, so the two lowest bits are zero \cite[Sec. 4.1.2]{DAQ_Belohrad}. The samples are encoded in two's complement \cite[Sec. 4]{Zadani}.
 
-Čtyři vzorky v jednom rámci přímo vyplývají z poměru vzorkovací frekvence a taktu rozhraní, protože $500\,\text{MSPS} / 125\,\text{MHz} = 4$. Šířka rámce tomu odpovídá: $4\ \text{vzorky} \times 4\ \text{kanály} \times 16\ \text{bitů} = 256\ \text{bitů}$. FPGA proto nedostává jeden vzorek za takt, ale čtyři současně, a celé zpracování signálu musí pracovat paralelně se čtyřmi vzorky. Z tohoto důvodu zadání požaduje, aby model SDR zpracovával čtyři vzorky v jednom taktu \cite[kap. 4]{Zadani}.
+The four samples in one frame follow directly from the ratio of the sampling rate to the interface clock, because $500\,\text{MSPS} / 125\,\text{MHz} = 4$. The width of the frame corresponds to this: $4\ \text{samples} \times 4\ \text{channels} \times 16\ \text{bits} = 256\ \text{bits}$. The FPGA therefore does not receive one sample per clock cycle, but four at the same time, and the whole signal processing must work with four samples in parallel. For this reason, the assignment requires the SDR model to process four samples in one clock cycle \cite[Sec. 4]{Zadani}.
 
-Za přijímacím rozhraním následují bloky výběru kanálů. Ty umožňují zpracovávat jeden kanál, libovolnou dvojici kanálů, nebo diferenciální pár \cite[kap. 4.1.2]{DAQ_Belohrad}. Právě takto vzniká signál každé z analogových cest popsaných v kap. \ref{sec:analog}.
+After the receiving interface, there are channel selection blocks. They make it possible to process one channel, any pair of channels, or a differential pair \cite[Sec. 4.1.2]{DAQ_Belohrad}. This is how the signal of each analogue path described in Sec. \ref{sec:analog} is created.
 
-\subsection{Režimy měření}
+\subsection{Measurement modes}
 \label{sec:rezimy}
 
-Funkční specifikace monitoru rozlišuje tři režimy měření, které se liší
-šířkou pásma a účelem (tab. \ref{tab:rezimy}). Specifikace dále
-požaduje, aby spektra byla během spillu k dispozici nejméně každých
-$100\,\text{ms}$ \cite[kap. 3.1]{DAQ_Belohrad}.
+The functional specification of the monitor defines three measurement modes, which differ in bandwidth and purpose (Tab. \ref{tab:rezimy}). The specification also requires the spectra to be available at least every $100\,\text{ms}$ during the spill \cite[Sec. 3.1]{DAQ_Belohrad}.
 
 \begin{table}[htbp]
 	\centering
-	\caption{Režimy měření podle funkční specifikace,
-		podle \cite[tab. 3.1]{DAQ_Belohrad}.}
+	\caption{Measurement modes according to the functional specification \cite[Tab. 3.1]{DAQ_Belohrad}.}
 	\label{tab:rezimy}
 	\begin{tabular}{llll}
 		\hline
-		Režim & Šířka pásma & Střední frekvence & Účel \\
+		Mode & Bandwidth & Centre frequency & Purpose \\
 		\hline
-		Pomalý & $\geq 0{,}1\,\text{MHz}$ & od $0\,\text{Hz}$ & zvlnění napájecích zdrojů \\
-		Rychlý & $\geq 10\,\text{MHz}$ & $\approx 200\,\text{MHz}$ & kontrola debunchingu \\
-		Ultrarychlý & $\geq 10\,\text{MHz}$ & $\approx 800\,\text{MHz}$ & \emph{Empty-bucket channelling} \cite{DAQ_Belohrad} \\
+		Slow & $\geq 0.1\,\text{MHz}$ & from $0\,\text{Hz}$ & power supply ripple \\
+		Fast & $\geq 10\,\text{MHz}$ & $\approx 200\,\text{MHz}$ & debunching check \\
+		Ultra-fast & $\geq 10\,\text{MHz}$ & $\approx 800\,\text{MHz}$ & \emph{Empty-bucket channelling} \cite{DAQ_Belohrad} \\
 		\hline
 	\end{tabular}
 \end{table}
 
 \begin{description}
-	\item[Pomalý režim] Slouží ke sledování zvlnění napájecích zdrojů. Požadovaná šířka pásma 0,1 MHz odpovídá vzorkovací frekvenci alespoň 200 kHz \cite[kap. 3.2]{DAQ_Belohrad}. Pomalý režim proto průměruje příchozí data na nižší vzorkovací frekvenci, kterou lze nastavit v rozsahu $100\,\text{kHz}$ až přibližně $4\,\text{MHz}$ a ukládá je do pamětí SSRAM na modulu RTM. Při současné kapacitě $64\,\text{Mbit}$ lze celý spill zaznamenat se vzorkovací frekvencí přibližně $800\,\text{kHz}$ \cite[kap. 4.1.2, 5]{DAQ_Belohrad}, což odpovídá pásmu do $400\,\text{kHz}$ \cite[kap. 2]{Zadani}.
-
-	\item[Rychlý režim] ukládá data se vzorkovací frekvencí $500$, $250$ nebo $125\,\text{MSPS}$ do pamětí DDR. Nižší frekvence vznikají průměrováním dvou nebo čtyř vzorků. Při $500\,\text{MSPS}$ pojmou paměti nejvýše přibližně $1\,\text{s}$ záznamu \cite[kap. 4.1.2]{DAQ_Belohrad}.
-
+	\item[The slow mode] is used to observe the ripple of the power supplies. The required bandwidth of 0.1 MHz corresponds to a sampling rate of at least 200 kHz \cite[Sec. 3.2]{DAQ_Belohrad}. The slow mode therefore averages the incoming data to a lower sampling rate, which can be set in the range from $100\,\text{kHz}$ to approximately $4\,\text{MHz}$, and stores them in the SSRAM memories on the RTM module. With the current capacity of $64\,\text{Mbit}$, the whole spill can be recorded at a sampling rate of approximately $800\,\text{kHz}$ \cite[Sec. 4.1.2, 5]{DAQ_Belohrad}, which corresponds to a band of up to $400\,\text{kHz}$ \cite[Sec. 2]{Zadani}.
+	
+	\item[The fast mode] stores data at a sampling rate of $500$, $250$ or $125\,\text{MSPS}$ in the DDR memories. The lower rates are created by averaging two or four samples. At $500\,\text{MSPS}$, the memories can hold at most approximately $1\,\text{s}$ of the record \cite[Sec. 4.1.2]{DAQ_Belohrad}.
+	
 \end{description}
 
-Protože rychlý režim nepokryje celý spill, používá se sekvenční spouštění (obr. \ref{fig:spousteni}). Po spouštěcím signálu následuje počáteční zpoždění a poté zvolený počet záznamů zadané délky, oddělených prodlevou, kdy se data neukládají.  Spouštěcí signál přichází z časovacího systému urychlovače jako upozornění před pomalou extrakcí, a počáteční zpoždění je proto nastaveno na $2\,\text{s}$ \cite[kap. 4.1.2]{DAQ_Belohrad}. Spill je tak zaznamenán po rovnoměrně rozmístěných úsecích. Specifikace požaduje alespoň 10 záznamů o délce alespoň 10 ms \cite[tab. 3.1]{DAQ_Belohrad}. Protože paměť pojme při 500 MSPS celkem přibližně 1 s záznamu, může mít při 10 záznamech každý z nich délku nejvýše přibližně 100 ms.
+Because the fast mode does not cover the whole spill, sequential triggering is used (Fig. \ref{fig:spousteni}). After the trigger signal, there is an initial delay and then a selected number of records of a given length, separated by a pause in which no data are stored. The trigger signal comes from the timing system of the accelerator as a warning before the slow extraction, so the initial delay is set to $2\,\text{s}$ \cite[Sec. 4.1.2]{DAQ_Belohrad}. The spill is therefore recorded in evenly spaced sections. The specification requires at least 10 records with a length of at least 10 ms \cite[Tab. 3.1]{DAQ_Belohrad}. Because the memory can hold approximately 1 s of the record in total at 500 MSPS, each of 10 records can be at most approximately 100 ms long.
 
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.9\textwidth]{pict/triggering_sequence.png}
-	\caption{Sekvenční spouštění rychlého režimu \cite{Zadani}.}
+	\caption{Sequential triggering of the fast mode \cite{Zadani}.}
 	\label{fig:spousteni}
 \end{figure}
 
-Po skončení záznamu se data přes sběrnici VME přenesou do počítače, kde se z nich vypočítají spektra \cite[kap. 4.1.2]{DAQ_Belohrad}.
+After the end of the record, the data are transferred over the VME bus to the computer, where the spectra are calculated \cite[Sec. 4.1.2]{DAQ_Belohrad}.
 
-\subsection{Omezení současného řešení}
+\subsection{Limitations of the current solution}
 \label{sec:omezeni}
 
-Současné řešení vychází z původního požadavku zaznamenávat surová data
-a analyzovat je dodatečně. To vede k několika omezením
-\cite[kap. 2]{Zadani}:
+The current solution is based on the original requirement to record raw data and analyse them later. This leads to several limitations \cite[Sec. 2]{Zadani}:
 \begin{enumerate}
-	\item \textbf{Paměť:} Rychlý režim pojme přibližně $1\,\text{s}$ záznamu, zatímco spill trvá $4{,}8\,\text{s}$. Spill proto nelze zaznamenat celý a je nutné sekvenční spouštění \cite[kap. 4.1.2]{DAQ_Belohrad}.
-	\item \textbf{Přenos dat:} Sběrnice VME umožňuje přenos přibližně $20\,\text{MB/s}$. Vyčtení celé paměti DDR tak teoreticky trvá $100\,\text{s}$ a v praxi přibližně $1{,}5$krát déle. Ostatní rozhraní desky VFC rychlejší přenos neumožňují \cite[kap. 4.1.1, 4.1.2]{DAQ_Belohrad}.
-	\item \textbf{Výpočet:} FPGA nepočítá spektra průběžně, FFT se počítá až v počítači po vyčtení dat \cite[tab. 4.2]{DAQ_Belohrad}.
-	\item \textbf{Odstup signálu od šumu:} Počet vzorků v jednom záznamu omezuje odstup signálu od šumu výsledného spektra \cite[kap. 2]{Zadani}.
+	\item \textbf{Memory:} The fast mode can hold approximately $1\,\text{s}$ of the record, while the spill lasts $4.8\,\text{s}$. Because of that, the whole spill cannot be recorded and sequential triggering is needed \cite[Sec. 4.1.2]{DAQ_Belohrad}.
+	\item \textbf{Data transfer:} The VME bus allows a transfer of approximately $20\,\text{MB/s}$. Reading the whole DDR memory therefore theoretically takes $100\,\text{s}$, and in practice approximately $1.5$ times longer. The other interfaces of the VFC board do not allow a faster transfer \cite[Sec. 4.1.1, 4.1.2]{DAQ_Belohrad}.
+	\item \textbf{Calculation:} The FPGA does not calculate the spectra continuously. The FFT is calculated in the computer after the data are read \cite[Tab. 4.2]{DAQ_Belohrad}.
+	\item \textbf{Signal-to-noise ratio:} The number of samples in one record limits the signal-to-noise ratio of the resulting spectrum \cite[Sec. 2]{Zadani}.
 \end{enumerate}
 
-Provozní praxe přitom ukazuje, že surová data jsou potřeba jen výjimečně a pro každodenní provoz jsou nejdůležitější přesná spektra v okolí frekvencí zájmu \cite[kap. 2]{Zadani}. Pokud by se spektra počítala průběžně přímo v FPGA každých $100\,\text{ms}$ a surová data se neukládala, klesly by nároky na paměť na přibližně $400\,\text{MB}$ \cite[kap. 4.2.2]{DAQ_Belohrad}.
+However, practice shows that raw data is rarely needed. For everyday operation, accurate spectra around the frequencies of interest are the most important \cite[Sec. 2]{Zadani}. If the spectra were calculated directly in the FPGA every $100\,\text{ms}$ and raw data were not stored, the memory requirements would drop to approximately $400\,\text{MB}$ \cite[Sec. 4.2.2]{DAQ_Belohrad}.
 
-Řešením je doplnit do FPGA zpracování signálu technikou softwarově definovaného rádia (SDR). Číslicově řízený oscilátor (NCO) posune pásmo zájmu do základního pásma, filtrace a decimace výrazně sníží objem dat a ze zbylých dat se průběžně počítá FFT \cite[kap. 3]{Zadani}. Operátoři by tak měli na výběr mezi surovými daty a rychle dostupnými spektry. Principy SDR popisuje následující kapitola.
-
-
+The solution is to add signal processing based on software-defined radio (SDR) to the FPGA. A numerically controlled oscillator (NCO) moves the band of interest to the baseband, i.e. around zero frequency, filtering and decimation significantly reduce the amount of data, and the FFT is continuously calculated from the remaining data \cite[Sec. 3]{Zadani}. The operators would then be able to choose between raw data and quickly available spectra. The principles of SDR are described in the following chapter.
 
 
-\section{Softwarově definované rádio}
+
+\section{Software-defined radio}
 \label{sec:sdr}
 
-Softwarově definované rádio (SDR) je koncept z oblasti rádiové komunikace, ve kterém se signál převádí do číslicové podoby širokopásmovým převodníkem a zpracování na mezifrekvenci, v základním pásmu i na úrovni bitového toku probíhá v programovatelných procesorech \cite[s. 26]{Mitola1995}. Jeho charakteristickým znakem je umístění převodníku co nejblíže anténě a realizace funkcí rádia softwarem \cite[s. 27]{Mitola1995}. Jedním z nejnáročnějších kroků je posun zvoleného pásma do základního pásma spolu s filtrací a decimací (podrobněji vysvětleno v kap. \ref{sec:filtrace}). Pro svou výpočetní náročnost se proto často realizuje ve specializovaném hardwaru \cite[s. 31]{Mitola1995}.
+Software-defined radio (SDR) is a concept from the field of radio communication. The signal is first converted to digital form by a wideband converter. All further processing then runs in programmable processors. This includes the processing at the intermediate frequency, in the baseband and at the bitstream level \cite[p. 26]{Mitola1995}. Its typical feature is that the converter is placed as close to the antenna as possible and the functions of the radio are implemented in software \cite[p. 27]{Mitola1995}. One of the most demanding steps is moving the selected band to the baseband together with filtering and decimation (explained in more detail in Sec. \ref{sec:filtrace}). Because it requires so many calculations, it is often implemented in specialised hardware \cite[p. 31]{Mitola1995}.
 
-Řetězec měření spillu má se strukturou SDR mnoho společného. Roli antény zde plní fólie s fotonásobičem, analogovou část tvoří ADC front-end (viz kap. \ref{sec:analog}) a za převodníkem ADC již následuje výhradně číslicové zpracování. Stejně jako se rádio naladí na jinou stanici pouhou změnou softwaru \cite[s. 26]{Mitola1995}, volí se zde frekvence zájmu nastavením číslicově řízeného oscilátoru. Rozdíl je v cíli zpracování. Rádio z naladěného signálu získává přenášený obsah, například hlas nebo data \cite[s. 32]{Mitola1995}, zatímco zde se z vybraného pásma počítá  spektrum. Úkolem je přímo v FPGA vybrat z datového toku ADC úzké pásmo v okolí frekvence zájmu a průběžně z něj počítat spektrum. Řetězec se proto skládá z číslicově řízeného oscilátoru, komplexního směšovače, filtrace s decimací a výpočtu FFT (obr. \ref{fig:sdr_retezec}) \cite{Zadani}.
-
-
+The spill measurement chain has a lot in common with the structure of an SDR. The foil with the photomultiplier plays the role of the antenna, the analogue part is formed by the ADC front-end (see Sec. \ref{sec:analog}), and after the ADC there is only digital processing. In the same way as a radio is tuned to another station just by changing the software \cite[p. 26]{Mitola1995}, the frequency of interest is selected here by adjusting the numerically controlled oscillator. The difference is in the goal of the processing. A radio obtains the transmitted content from the tuned signal, for example voice or data \cite[p. 32]{Mitola1995}, while here the spectrum is calculated from the selected band. The task is to select a narrow band around the frequency of interest from the ADC data stream directly in the FPGA, and to continuously calculate the spectrum from it. The chain therefore consists of a numerically controlled oscillator, a complex mixer, filtering with decimation and the FFT calculation (Fig. \ref{fig:sdr_retezec}) \cite{Zadani}.
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.8\textwidth]{pict/sdr_retezec.pdf}
-	\caption{Blokové schéma řetězce SDR. Každý blok zpracovává čtyři vzorky v jednom taktu.} 
+	\caption{Block diagram of the SDR chain. Every block processes four samples in one clock cycle.}
 	\label{fig:sdr_retezec}
 \end{figure}
 
-
-\subsection{Princip číslicové konverze dolů}
+\subsection{Principle of digital down-conversion}
 \label{sec:ddc}
-
-Číslicová konverze dolů (DDC, Digital Down-Conversion) posune pásmo v okolí zvolené frekvence $f_\text{NCO}$ do okolí nulové frekvence, tedy do základního pásma. Vynásobení signálu harmonickým signálem o frekvenci $f_\text{NCO}$ posune jeho spektrum o $\pm f_\text{NCO}$ \cite[s. 515]{MeyerBaese2014}, což plyne ze vztahu:
+Digital down-conversion (DDC) moves the band around the selected frequency $f_\text{NCO}$ to the area around zero frequency, i.e. to the baseband. Multiplying the signal by a harmonic signal with a frequency of $f_\text{NCO}$ shifts its spectrum by $\pm f_\text{NCO}$ \cite[p. 515]{MeyerBaese2014}, which follows from the formula:
 \begin{equation}
 	\cos a \cdot \cos b = \tfrac12\left[\cos(a-b) + \cos(a+b)\right]
 \end{equation}
-Pro složku signálu o frekvenci $f$ je $a = 2\pi f n / f_s$ a pro oscilátor $b = 2\pi f_\text{NCO} n / f_s$. Po dosazení platí:
+For a signal component with a frequency of $f$, $a = 2\pi f n / f_s$, and for the oscillator, $b = 2\pi f_\text{NCO} n / f_s$. After substitution:
 \begin{equation}
 	\begin{split}
 		\cos\left(2\pi f \frac{n}{f_s}\right) \cos\left(2\pi f_\text{NCO} \frac{n}{f_s}\right)
@@ -528,159 +504,153 @@ Pro složku signálu o frekvenci $f$ je $a = 2\pi f n / f_s$ a pro oscilátor $b
 	\end{split}
 	\label{eq:soucin_kosinu}
 \end{equation}
-Složku na součtu frekvencí $f + f_\text{NCO}$ lze snadno odfiltrovat. Složka na rozdílu frekvencí $f - f_\text{NCO}$ je ale problematická. Pokud je $f_\text{NCO} = 200\,\text{MHz}$, posune se složka signálu $201\,\text{MHz}$ na $201 - 200 = 1\,\text{MHz}$ a složka $199\,\text{MHz}$ na $199 - 200 = -1\,\text{MHz}$. Protože je kosinus sudá funkce, platí $\cos(-x) = \cos(x)$, a obě složky se proto objeví na stejné frekvenci $1\,\text{MHz}$. Po vynásobení samotným kosinem tak nelze rozlišit, zda složka ležela nad, nebo pod $f_\text{NCO}$. Proto se signál násobí dvěma signály v kvadratuře, kosinem a záporným sinem. Výsledkem je komplexní signál se složkou ve fázi ($I$) a kvadraturní složkou ($Q$), který odpovídá násobení komplexní exponenciálou \cite[s. 516--517, obr. 7.35, 7.36]{MeyerBaese2014}:
+The component at the sum of the frequencies $f + f_\text{NCO}$ can be easily filtered out. However, the component at the difference of the frequencies $f - f_\text{NCO}$ is problematic. If $f_\text{NCO} = 200\,\text{MHz}$, the $201\,\text{MHz}$ signal component is shifted to $201 - 200 = 1\,\text{MHz}$ and the $199\,\text{MHz}$ component to $199 - 200 = -1\,\text{MHz}$. Because cosine is an even function, $\cos(-x) = \cos(x)$, both components appear at the same frequency of $1\,\text{MHz}$. After multiplying by the cosine only, it is not possible to tell if the component was above or below $f_\text{NCO}$. Because of that, the signal is multiplied by two signals in quadrature, a cosine and a negative sine. The result is a complex signal with an in-phase component ($I$) and a quadrature component ($Q$), which corresponds to multiplication by a complex exponential \cite[pp. 516--517, Fig. 7.35, 7.36]{MeyerBaese2014}:
 \begin{equation}
 	y[n] = x[n]\, e^{-j 2\pi f_\text{NCO} n / f_s}
 	\label{eq:ddc}
 \end{equation}
-Komplexní signál rozliší kladné i záporné frekvence, tedy složky nad i pod $f_\text{NCO}$.
+A complex signal distinguishes positive and negative frequencies, i.e. the components above and below $f_\text{NCO}$.
 
-Za směšovačem následuje dolní propust, která ponechá jen úzké pásmo kolem nuly, a decimace, která sníží vzorkovací frekvenci \cite[s. 516--517]{MeyerBaese2014}. Po snížení zabírá sledované pásmo šířky $B$ frekvence od $-B/2$ do $B/2$. Komplexní signál se vzorkovací frekvencí $f_\text{out}$ zachytí frekvence od $-f_\text{out}/2$ do $f_\text{out}/2$ (viz kap. \ref{sec:dft}). Stačí proto vzorkovací frekvence rovná šířce sledovaného pásma, $f_\text{out} = B$, tedy poloviční oproti reálnému signálu. Největší použitelný decimační činitel je pak
+The mixer is followed by a low-pass filter, which leaves only a narrow band around zero, and by decimation, which reduces the sampling rate \cite[pp. 516--517]{MeyerBaese2014}. After the reduction, the observed band with a width of $B$ takes up the frequencies from $-B/2$ to $B/2$. A complex signal with a sampling rate of $f_\text{out}$ captures frequencies from $-f_\text{out}/2$ to $f_\text{out}/2$ (see Sec. \ref{sec:dft}). A sampling rate equal to the width of the observed band, $f_\text{out} = B$, is therefore enough, which is half compared to a real signal. The highest usable decimation factor is then
 \begin{equation}
 	R = \frac{f_s}{B}.
 \end{equation}
 
-\subsection{Číslicově řízený oscilátor}
+\subsection{Numerically controlled oscillator}
 \label{sec:nco}
-
-Číslicově řízený oscilátor (NCO, Numerically Controlled Oscillator) generuje vzorky funkcí $\cos$ a $\sin$ pro směšovač. Jeho základem je fázový akumulátor, tedy registr, ke kterému se v každém taktu přičte konstantní přírůstek. Několik nejvyšších bitů akumulátoru slouží jako adresa do tabulky hodnot funkce sinus \cite[s. 32, obr. 1.16]{MeyerBaese2014}. Pro akumulátor o šířce $P$ bitů a přírůstek $\Delta\varphi$ platí:
+The numerically controlled oscillator (NCO) generates samples of the $\cos$ and $\sin$ functions for the mixer. It is based on a phase accumulator, which is a register to which a constant increment is added in every clock cycle. Several of the highest bits of the accumulator are used as an address to a look-up table with values of the sine function \cite[p. 32, Fig. 1.16]{MeyerBaese2014}. For an accumulator with a width of $P$ bits and an increment of $\Delta\varphi$:
 \begin{equation}
 	\varphi[n+1] = \left(\varphi[n] + \Delta\varphi\right) \bmod 2^{P}
 \end{equation}
-Akumulátor přeteče, a vygeneruje tak jednu periodu, vždy po $2^{P}/\Delta\varphi$ vzorcích. Generovaná frekvence a nejmenší krok frekvence jsou proto:
+The accumulator overflows, and therefore generates one period, every $2^{P}/\Delta\varphi$ samples. The generated frequency and the smallest frequency step are therefore:
 \begin{equation}
 	f_\text{NCO} = \frac{\Delta\varphi}{2^{P}}\, f_s
 	\qquad
 	\Delta f_\text{min} = \frac{f_s}{2^{P}}
 	\label{eq:nco}
 \end{equation}
-Například pro $P = 32$ a $f_s = 500\,\text{MSPS}$ je krok frekvence přibližně $0{,}12\,\text{Hz}$.
+For example, for $P = 32$ and $f_s = 500\,\text{MSPS}$, the frequency step is approximately $0.12\,\text{Hz}$.
 
-Fáze se pro adresu tabulky zkracuje na několik nejvyšších bitů a hodnoty v tabulce jsou celá čísla o šířce $A$ bitů, například pro $A = 8$ v rozsahu $\pm 127$ \cite[kap. 4]{Zadani}. Celočíselná implementace NCO vytváří ve spektru parazitní složky a jejich velikost závisí na bitových šířkách i na zvolené frekvenci $f_\text{NCO}$. Zadání proto hledá nejmenší bitové šířky a nejvhodnější frekvence NCO pro každou frekvenci zájmu \cite[kap. 4]{Zadani}. Pokud se fáze opakuje s krátkou periodou, opakuje se i chyba zaokrouhlení a soustředí se do několika výrazných spektrálních čar.
+For the address of the table, the phase is shortened to several highest bits, and the values in the table are integers with a width of $A$ bits, for example in the range of $\pm 127$ for $A = 8$ \cite[Sec. 4]{Zadani}. The integer implementation of the NCO creates false components in the spectrum, and their size depends on the bit widths and also on the selected frequency $f_\text{NCO}$. The assignment therefore looks for the smallest bit widths and the most suitable NCO frequencies for each frequency of interest \cite[Sec. 4]{Zadani}. If the phase repeats with a short period, the rounding error also repeats and concentrates into several distinctive spectral lines.
 
-Paměť pro tabulku je v FPGA omezená. Zadání proto uvažuje architektury, které tabulku neukládají celou \cite[kap. 4]{Zadani}. Používají se řešení založená na zmenšené tabulce, na násobičkách nebo na algoritmu CORDIC, který tabulku nepotřebuje vůbec \cite[s. 43]{MeyerBaese2014}. Protože je funkce sinus souměrná, stačí uložit jen čtvrtinu periody a zbytek odvodit změnou znaménka a obrácením pořadí adres. Další úspory lze dosáhnout rozdělením fáze na hrubou část $A$ a jemnou část $B$. Pro malé $B$ vychází ze součtového vzorce $\sin(A+B) = \sin A \cos B + \cos A \sin B$, kdy $\cos B \approx 1$ a $\sin B \approx B$, vztah
+The memory for the table is limited in the FPGA. The assignment therefore considers architectures that do not store the whole table \cite[Sec. 4]{Zadani}. The solutions used are based on a reduced table, on multipliers, or on the CORDIC algorithm, which does not need the table at all \cite[p. 43]{MeyerBaese2014}. Because the sine function is symmetrical, it is enough to store only a quarter of the period and to get the rest by changing the sign and reversing the order of the addresses. Further savings can be achieved by dividing the phase into a coarse part $A$ and a fine part $B$. For a small $B$, $\cos B \approx 1$ and $\sin B \approx B$, so the sum formula $\sin(A+B) = \sin A \cos B + \cos A \sin B$ becomes
 \begin{equation}
 	\sin(A + B) \approx \sin A + B \cos A.
 \end{equation}
-\noindent takže stačí malá tabulka hodnot $\sin A$ a $\cos A$ a jedna násobička. Úspora paměti se tak vymění za násobičky nebo logiku. Porovnání těchto architektur je jedním z cílů práce.
+\noindent A small table with the values of $\sin A$ and $\cos A$ and one multiplier are therefore enough. Memory is saved at the cost of multipliers or logic. A comparison of these architectures is one of the goals of the thesis.
 
-Protože FPGA zpracovává čtyři vzorky v jednom taktu (viz kap. \ref{sec:format_dat}), musí NCO v každém taktu vytvořit čtyři po sobě jdoucí fáze. Tvoří ho proto banka čtyř oscilátorů se společným akumulátorem, jehož přírůstek je $4\Delta\varphi$. Výstupy jsou vůči sobě posunuty o $0$, $\Delta\varphi$, $2\Delta\varphi$ a $3\Delta\varphi$ \cite[kap. 4]{Zadani}.
+Because the FPGA processes four samples in one clock cycle (see Sec. \ref{sec:format_dat}), the NCO must create four consecutive phases in every clock cycle. It is therefore formed by a bank of four oscillators with a common accumulator, whose increment is $4\Delta\varphi$. The outputs are shifted against each other by $0$, $\Delta\varphi$, $2\Delta\varphi$ and $3\Delta\varphi$ \cite[Sec. 4]{Zadani}.
 
 
-\subsection{Komplexní směšovač}
+\subsection{Complex mixer}
 \label{sec:smesovac}
-Komplexní směšovač realizuje vztah \eqref{eq:ddc}. Protože je vstupní signál reálný, rozpadá se komplexní násobení na dvě reálná násobení \cite[s. 516, obr. 7.35]{MeyerBaese2014}:
+The complex mixer implements the formula \eqref{eq:ddc}. Because the input signal is real, the complex multiplication splits into two real multiplications \cite[p. 516, Fig. 7.35]{MeyerBaese2014}:
 \begin{equation}
 	I[n] = x[n] \cos\varphi[n], \qquad Q[n] = -x[n] \sin\varphi[n]
 \end{equation}
-Pro každý vzorek jsou tedy potřeba dvě násobičky, a protože se v každém taktu zpracují čtyři vzorky, celkem osm. Výsledkem jsou čtyři komplexní vzorky za takt \cite[kap. 4]{Zadani}. Šířka součinu je součtem šířek obou činitelů, tedy $14 + A$ bitů ($2^{14}\cdot2^{A} = 2^{14+A}$). Kolik z nich je skutečně potřeba přenášet dál, určuje šum vstupního signálu. Stanovení potřebných bitových šířek je jedním z cílů této práce.
+Two multipliers are therefore needed for every sample, and because four samples are processed in every clock cycle, eight in total. The result is four complex samples per clock cycle \cite[Sec. 4]{Zadani}. The width of the product is the sum of the widths of both factors, i.e. $14 + A$ bits ($2^{14}\cdot2^{A} = 2^{14+A}$). How many of them really need to be passed on is determined by the noise of the input signal. Determining the required bit widths is one of the goals of this thesis.
 
 
-\subsection{Filtrace a decimace}
+\subsection{Filtering and decimation}
 \label{sec:filtrace}
-Po směšování leží sledované pásmo kolem nulové frekvence a zabírá jen malou část celého pásma. Vzorkovací frekvenci lze proto snížit decimací. Tím se zmenší množství dat pro FFT a při stejném počtu bodů $N$ se zjemní frekvenční rozlišení (viz kap. \ref{sec:dft}).
+After mixing, the observed band is located around zero frequency and takes up only a small part of the whole band. The sampling rate can therefore be reduced by decimation. This reduces the amount of data for the FFT, and with the same number of points $N$, the frequency resolution becomes finer (see Sec. \ref{sec:dft}).
 
-Decimace činitelem $R$ znamená ponechat jen každý $R$-tý vzorek. Nová vzorkovací frekvence je $f_s/R$. Složky ležící mimo nové pásmo by se při decimaci překlopily do užitečného pásma. Tento aliasing je nevratný, a decimaci proto musí předcházet dolní propust, která tyto složky potlačí \cite[s. 305, obr. 5.1, 5.2]{MeyerBaese2014}. Následující podkapitoly popisují dva typy filtrů, které se k tomu používají.
+Decimation by a factor of $R$ means keeping only every $R$-th sample. The new sampling rate is $f_s/R$. During decimation, components outside the new band would appear inside the useful band. This aliasing is irreversible, so a low-pass filter that suppresses these components must be placed before the decimation \cite[p. 305, Fig. 5.1, 5.2]{MeyerBaese2014}. The following sections describe two types of filters that are used for this.
 
-\subsubsection{FIR filtry}
+\subsubsection{FIR filters}
 \label{sec:fir}
-Filtr s konečnou impulzní odezvou (FIR, Finite Impulse Response) o délce $L$ počítá výstup jako vážený součet posledních $L$ vstupních vzorků:
+A finite impulse response (FIR) filter with a length of $L$ calculates its output as a weighted sum of the last $L$ input samples:
 \begin{equation}
 	y[n] = \sum_{k=0}^{L-1} h[k]\, x[n-k],
 	\label{eq:fir}
 \end{equation}
-\noindent kde $x[n]$ je vstupní signál, $y[n]$ výstupní signál, $L$ počet koeficientů (délka filtru) a $h[k]$ koeficienty filtru, označované také jako odbočky (angl. \emph{taps}) \cite[s. 180, rov. (3.2)]{MeyerBaese2014}. Přivede-li se na vstup jediný jednotkový vzorek, projde postupně všemi pozicemi součtu a na výstupu se objeví právě koeficienty $h[0]$ až $h[L-1]$. Koeficienty jsou proto zároveň impulzní odezvou filtru, která je po $L$ vzorcích nulová. Pokud jsou koeficienty souměrné kolem středu, má filtr lineární fázovou charakteristiku a všechny frekvence zpožďuje stejně \cite[kap. 3.2.2]{MeyerBaese2014}.
+\noindent where $x[n]$ is the input signal, $y[n]$ is the output signal, $L$ is the number of coefficients (the filter length) and $h[k]$ are the filter coefficients, also called \emph{taps} \cite[p. 180, Eq. (3.2)]{MeyerBaese2014}. If a single sample is applied to the input, it gradually passes through all positions of the sum, and the coefficients $h[0]$ to $h[L-1]$ appear at the output. The coefficients are therefore also the impulse response of the filter, which is equal to zero after $L$ samples. If the coefficients are symmetrical around the centre, the filter has a linear phase response and delays all frequencies equally \cite[Sec. 3.2.2]{MeyerBaese2014}.
 
-Počet koeficientů určuje, jak strmý může být přechod mezi propustným a nepropustným pásmem a jak silně filtr potlačí nežádoucí složky. Zadání uvažuje filtry s 64 nebo 128 koeficienty a hledá jejich nejmenší počet a mezní frekvenci, při nichž výsledné spektrum dosáhne SFDR alespoň $65\,\text{dBFS}$ \cite[kap. 4]{Zadani}. V FPGA musí být koeficienty vyjádřeny celými čísly a jejich zaokrouhlení mění frekvenční charakteristiku filtru \cite[s. 184]{MeyerBaese2014}.
+The number of coefficients determines how steep the transition between the passband and the stopband can be, and how strongly the filter suppresses unwanted components. The assignment considers filters with 64 or 128 coefficients. It looks for their smallest number and for the cut-off frequency at which the resulting spectrum reaches an SFDR of at least $65\,\text{dBFS}$ \cite[Sec. 4]{Zadani}. In the FPGA, the coefficients must be expressed as integers, and their rounding changes the frequency response of the filter \cite[p. 184]{MeyerBaese2014}.
 
-Při decimaci činitelem $R$ se ponechá jen každý $R$-tý výstupní vzorek a ostatní není nutné počítat. Toho využívá polyfázový rozklad \cite[kap. 5.2]{MeyerBaese2014}. Koeficienty filtru se rozdělí do $R$ skupin podle pořadí: první skupinu tvoří $h[0], h[R], h[2R], \dots$, druhou $h[1], h[R+1], \dots$ a tak dále. Každá skupina tvoří kratší dílčí filtr s $L/R$ koeficienty, který zpracovává jen každý $R$-tý vstupní vzorek. Součet výstupů dílčích filtrů je roven ponechanému výstupu původního filtru. Výsledek je tedy stejný, ale počet násobení na jeden vstupní vzorek klesne z $L$ na $L/R$.
+During decimation by a factor of $R$, only every $R$-th output sample is kept and the others do not have to be calculated. This is used by the polyphase decomposition \cite[Sec. 5.2]{MeyerBaese2014}. The filter coefficients are divided into $R$ groups according to their order: the first group contains $h[0], h[R], h[2R], \dots$, the second $h[1], h[R+1], \dots$ and so on. Every group forms a shorter partial filter with $L/R$ coefficients, which processes only every $R$-th input sample. The sum of the outputs of the partial filters is equal to the kept output of the original filter. The result is therefore the same, but the number of multiplications per input sample drops from $L$ to $L/R$.
 
-\subsubsection{CIC filtry}
-Pro velké decimační činitele je vhodný filtr CIC (Cascaded Integrator-Comb), označovaný také jako Hogenauerův filtr \cite[s. 317]{MeyerBaese2014}. Jde o zvláštní případ FIR filtru, jehož $R$ koeficientů je rovno jedné. Výstup je tedy součtem posledních $R$ vzorků, tedy klouzavým průměrem, tedy bez potřeby násobení.
+\subsubsection{CIC filters}
+For high decimation factors, the CIC (Cascaded Integrator-Comb) filter is suitable, which is also called the Hogenauer filter \cite[p. 317]{MeyerBaese2014}. It is a special case of an FIR filter, whose $R$ coefficients are all equal to one. The output is therefore the sum of the last $R$ samples, i.e. a moving average, and no multiplication is needed.
 
-Součet se nepočítá přímo. Integrátor průběžně sčítá všechny vstupní vzorky podle vztahu $y[n] = y[n-1] + x[n]$. Tzv. hřebenový článek od vzorku odečte jeho hodnotu o $R$ vzorků starší, $y[n] = x[n] - x[n-R]$. Zapojením obou za sebe vznikne právě součet posledních $R$ vzorků. Název hřebenového článku vychází z jeho frekvenční charakteristiky, která má pravidelně rozmístěné nuly na násobcích $f_s/R$, podobně jako zuby hřebenu \cite[kap. 5.3]{MeyerBaese2014}. Mezi integrátor a hřebenový článek se zařazuje decimace, a hřebenový článek proto pracuje už s nižší vzorkovací frekvencí. Filtr tak potřebuje jen jednu sčítačku a jednu odčítačku bez ohledu na velikost $R$, a je proto v FPGA velmi úsporný \cite[s. 318]{MeyerBaese2014}.
+The sum is not calculated directly. The integrator continuously adds up all the input samples according to the formula $y[n] = y[n-1] + x[n]$. The so-called comb section subtracts from a sample its value from $R$ samples before, $y[n] = x[n] - x[n-R]$. By connecting them one after another, exactly the sum of the last $R$ samples is created. The name of the comb section comes from its frequency response, which has regularly spaced zeros at multiples of $f_s/R$, similar to the teeth of a comb \cite[Sec. 5.3]{MeyerBaese2014}. The decimation is placed between the integrator and the comb section, so the comb section already works at the lower sampling rate. The filter therefore needs only one adder and one subtractor no matter how large $R$ is, so it is very efficient in an FPGA \cite[p. 318]{MeyerBaese2014}.
 
-Jeden klouzavý průměr potlačuje nežádoucí frekvence jen slabě. Proto se za sebe řadí $S$ integrátorů a $S$ hřebenových článků. Zesílení filtru při nulové frekvenci je $R^{S}$, a bitová šířka uvnitř filtru proto roste o $S \log_2 R$ bitů \cite[s. 321, rov. (5.23)]{MeyerBaese2014}. Propustné pásmo CIC filtru navíc není ploché a k okrajům klesá.
+One moving average suppresses unwanted frequencies only weakly. Because of that, $S$ integrators and $S$ comb sections are placed one after another. The gain of the filter at zero frequency is $R^{S}$, so the bit width inside the filter grows by $S \log_2 R$ bits \cite[p. 321, Eq. (5.23)]{MeyerBaese2014}. The passband of the CIC filter is also not flat and falls towards the edges.
 
-Při velkých decimačních činitelích se decimace provádí ve více stupních \cite[kap. 5.4]{MeyerBaese2014}. První stupeň obvykle tvoří CIC filtr, který levně sníží vzorkovací frekvenci. Následující FIR filtr pak vyrovná pokles propustného pásma a zajistí strmé potlačení mimo něj \cite[kap. 5.3.6]{MeyerBaese2014}.
+For high decimation factors, the decimation is done in several stages \cite[Sec. 5.4]{MeyerBaese2014}. The first stage is usually a CIC filter, which reduces the sampling rate at a low cost. The following FIR filter then compensates for the drop of the passband and provides a steep suppression outside it \cite[Sec. 5.3.6]{MeyerBaese2014}.
 
 
-\subsection{FFT a průběžný výpočet spektra}
+\subsection{FFT and continuous calculation of the spectrum}
 \label{sec:fft}
-Spektrum decimovaného signálu se počítá diskrétní Fourierovou transformací (viz kap. \ref{sec:dft}) pomocí algoritmu FFT \cite[kap. 6.2]{MeyerBaese2014}. Zadání požaduje FFT o délce $N = 4096$ nebo $8192$ bodů \cite[kap. 4]{Zadani}. FFT pracuje po blocích, tedy načte $N$ vzorků, vypočítá z nich jedno spektrum a pokračuje dalším blokem. Průběžná (streaming) architektura zpracovává bloky bezprostředně za sebou \cite[s. 458]{MeyerBaese2014}, a navenek se proto jeví jako nepřetržitá. Protože se spektrum počítá z konečného úseku signálu, zařazuje se před FFT násobení okénkovou funkcí, které omezuje únik spektra (viz kap. \ref{sec:okna}). Na výstup se posílají jen amplitudy vybraných frekvencí a jejich okolí \cite[kap. 4]{Zadani}.
+The spectrum of the decimated signal is calculated by the discrete Fourier transform (see Sec. \ref{sec:dft}) using the FFT algorithm \cite[Sec. 6.2]{MeyerBaese2014}. The assignment requires an FFT with a length of $N = 4096$ or $8192$ points \cite[Sec. 4]{Zadani}. The FFT works in blocks. It loads $N$ samples, calculates one spectrum from them and continues with the next block. The streaming architecture processes the blocks immediately one after another \cite[p. 458]{MeyerBaese2014}, so from the outside it looks continuous. Because the spectrum is calculated from a finite section of the signal, the signal is multiplied by a window function before the FFT, which reduces spectral leakage (see Sec. \ref{sec:okna}). Only the amplitudes of the selected frequencies and their surroundings are sent to the output \cite[Sec. 4]{Zadani}.
 
-Šířka binu a doba záznamu pro jedno spektrum závisí na vzorkovací frekvenci po decimaci $f_\text{out}$:
+The bin width and the record length for one spectrum depend on the sampling rate after decimation $f_\text{out}$:
 \begin{equation}
 	\Delta f = \frac{f_\text{out}}{N},
 	\qquad
 	T_\text{FFT} = \frac{N}{f_\text{out}}.
 \end{equation}
-Tab. \ref{tab:sdr_parametry} uvádí tyto hodnoty pro obě pásma ze zadání a $N = 4096$.
+Tab. \ref{tab:sdr_parametry} shows these values for both bands from the assignment and $N = 4096$.
 
 \begin{table}[htbp]
 	\centering
-	\caption{Doporučené parametry řetězce SDR pro pásma zadání práce, $N = 4096$.}
+	\caption{Recommended parameters of the SDR chain for the bands from the assignment, $N = 4096$.}
 	\label{tab:sdr_parametry}
 	\begin{tabular}{lcc}
 		\hline
-		& okolí $200\,\text{MHz}$ & okolí $43\,\text{kHz}$ \\
+		& around $200\,\text{MHz}$ & around $43\,\text{kHz}$ \\
 		\hline
-		Šířka pásma & $50\,\text{MHz}$ & $5\,\text{kHz}$ \\
-		Decimační činitel $R$ & 10 & $10^5$ \\
-		Vzorkovací frekvence $f_\text{out}$ & $50\,\text{MHz}$ & $5\,\text{kHz}$ \\
-		Šířka binu $\Delta f$ & $12{,}2\,\text{kHz}$ & $1{,}22\,\text{Hz}$ \\
-		Doba záznamu $T_\text{FFT}$ & $81{,}9\,\text{\textmu s}$ & $0{,}82\,\text{s}$ \\
+		Bandwidth & $50\,\text{MHz}$ & $5\,\text{kHz}$ \\
+		Decimation factor $R$ & 10 & $10^5$ \\
+		Sampling rate $f_\text{out}$ & $50\,\text{MHz}$ & $5\,\text{kHz}$ \\
+		Bin width $\Delta f$ & $12.2\,\text{kHz}$ & $1.22\,\text{Hz}$ \\
+		Record length $T_\text{FFT}$ & $81.9\,\text{\textmu s}$ & $0.82\,\text{s}$ \\
 		\hline
 	\end{tabular}
 \end{table}
 
-Úzké pásmo kolem $43\,\text{kHz}$ dává velmi jemné rozlišení, ale jedno spektrum trvá déle, než je požadovaná perioda $100\,\text{ms}$ (viz kap. \ref{sec:rezimy}). Volba délky FFT a šířky pásma je proto kompromisem mezi frekvenčním a časovým rozlišením.
+The narrow band around $43\,\text{kHz}$ gives a very fine resolution, but one spectrum takes longer than the required period of $100\,\text{ms}$ (see Sec. \ref{sec:rezimy}). The choice of the FFT length and the bandwidth is therefore a compromise between frequency and time resolution.
 
 
 
-
-\section{Implementace v FPGA}
+\section{Implementation in the FPGA}
 \label{sec:fpga}
-Řetězec SDR popsaný v předchozí kapitole má běžet v FPGA desky VFC. Tato kapitola shrnuje specifika a omezení, která z toho plynou pro návrh modelu.
+The SDR chain described in the previous chapter should run in the FPGA of the VFC board. This chapter summarises the specifics and limitations that follow from this for the design of the model.
 
 
-\subsection{Aritmetika v pevné řádové čárce}
+\subsection{Fixed-point arithmetic}
 \label{sec:pevna_carka}
-Výpočty v plovoucí řádové čárce jsou v FPGA náročné na výpočetní zdroje. Zadání proto požaduje, aby celý řetězec pracoval s celými čísly o zvolené bitové šířce \cite[kap. 4]{Zadani}. Desetinné číslo se pak vyjadřuje celým číslem vynásobeným pevným měřítkem $2^{-F}$, kde $F$ je počet bitů za řádovou čárkou. Například hodnoty tabulky NCO v rozsahu $\pm 127$ představují hodnoty sinu v rozsahu $\pm 1$. Záporná čísla se zapisují ve dvojkovém doplňku (viz kap. \ref{sec:kvantovani}).
+Floating-point calculations are demanding on FPGA resources. The assignment therefore requires the whole chain to work with integers of a selected bit width \cite[Sec. 4]{Zadani}. A decimal number is then expressed as an integer multiplied by a fixed scale $2^{-F}$, where $F$ is the number of bits after the binary point. For example, the values of the NCO table in the range of $\pm 127$ represent sine values in the range of $\pm 1$. Negative numbers are written in two's complement (see Sec. \ref{sec:kvantovani}).
+
+During calculations, the bit width grows. The product of two numbers has a width equal to the sum of the widths of the factors (see Sec. \ref{sec:smesovac}). The sum of two numbers can overflow by one bit, so the sum of $L$ numbers needs approximately $\log_2 L$ additional bits \cite[p. 108]{MeyerBaese2014}. The output of an FIR filter with 64 coefficients is therefore 6 bits wider than its products.
+
+To prevent the bit width from growing with every stage of the chain, it has to be reduced along the way. In practice, the full width is kept inside one calculation, for example when adding the products in an FIR filter, and only its result is reduced. Every reduction lowers the precision and adds noise, so it is done as few times as possible.
+
+Simple truncation is the cheapest option, because the bits are just discarded. In two's complement, all bits except for the highest one have a positive weight \cite[p. 59]{MeyerBaese2014}. When they are discarded, the value always gets smaller or stays the same, so truncation always rounds down. The error is in the range from $-\Delta$ to $0$, and its average $-\Delta/2$ appears in the signal as a DC component. Rounding to the nearest value does not create this component, but it costs one additional adder. Both methods add quantization noise in the same way as the converter (see Sec. \ref{sec:kvantovani}). Truncation is therefore used where the DC component does not matter, and rounding where it would distort the measured signal. In the SDR chain, this is important mainly after the mixer, where the DC component would overlap in the spectrum with the signal component at the frequency $f_\text{NCO}$.
+
+In practice, the upper bits are designed with a margin, the so-called guard bits, so that no overflow occurs at all \cite[p. 108]{MeyerBaese2014}. Where the margin is not enough, for example when the bus is narrowed before the next stage, the value may not fit into the new width. The result is then either limited to the nearest value that can be represented (saturation), or it jumps to the opposite end of the range (wrap-around overflow) \cite[p. 108]{MeyerBaese2014}. Saturation only flattens the signal, while wrap-around overflow causes a jump in it and a wide band of spurious components in the spectrum. Because of that, saturation is usually used when the bit width is reduced. Its disadvantage is that it shows up only as a few false spectral lines, so the error can stay hidden. When debugging the chain, it can therefore be better to keep the overflow, which is clearly visible in the time domain.
+
+A model that calculates with the same integers, widths and rounding method as the hardware is called a bit-true model. Its output matches the output of the FPGA bit by bit, so the design can be verified before the implementation.
 
 
-Při výpočtech bitová šířka roste. Součin dvou čísel má šířku rovnou součtu šířek činitelů (viz kap. \ref{sec:smesovac}). Součet dvou čísel může přetéct o jeden bit, a součet $L$ čísel proto potřebuje přibližně $\log_2 L$ bitů navíc \cite[s. 108]{MeyerBaese2014}. Výstup FIR filtru s 64 koeficienty je tak o 6 bitů širší než jeho součiny.
-
-
-Aby bitová šířka nerostla s každým stupněm řetězce, je nutné ji průběžně zmenšovat. V praxi se uvnitř jednoho výpočtu, například při sčítání součinů ve FIR filtru, ponechává plná šířka a zmenšuje se až jeho výsledek. Každé zmenšení totiž zmenší přesnost a přidá šum, a proto se provádí co nejméněkrát.
-
-Prosté oříznutí (truncation) je nejlevnější, protože bity se jen zahodí. Ve dvojkovém doplňku mají všechny bity kromě nejvyššího kladnou váhu \cite[s. 59]{MeyerBaese2014}. Jejich zahozením se proto hodnota vždy zmenší nebo nezmění, a oříznutí tak zaokrouhluje vždy dolů. Chyba leží v rozsahu $-\Delta$ až $0$ a její průměr $-\Delta/2$ se v signálu projeví jako stejnosměrná složka. Zaokrouhlení k nejbližší hodnotě tuto složku nevytváří, stojí však jednu sčítačku navíc. Oba postupy přidávají kvantizační šum stejně jako převodník (viz kap. \ref{sec:kvantovani}). Oříznutí se proto používá tam, kde stejnosměrná složka nevadí, a zaokrouhlení tam, kde by zkreslila měřený signál. V řetězci SDR je to důležité hlavně za směšovačem, kde by se stejnosměrná složka ve spektru překryla se složkou signálu na frekvenci $f_\text{NCO}$.
-
-Horní bity se v praxi dimenzují s rezervou, takzvanými ochrannými bity, aby k přetečení vůbec nedošlo \cite[s. 108]{MeyerBaese2014}. Kde rezerva nestačí, například při zúžení sběrnice před dalším stupněm, hodnota se do nové šířky nemusí vejít. Výsledek se pak buď omezí na nejbližší zobrazitelnou hodnotu (saturace), nebo přeskočí na opačný konec rozsahu (přetečení dokola) \cite[s. 108]{MeyerBaese2014}. Saturace signál pouze zploští, zatímco přetečení dokola v něm způsobí skok a ve spektru široké pásmo parazitních složek. Proto se při zmenšování bitové šířky obvykle používá saturace. Její nevýhodou je, že se projeví jen několika falešnými spektrálními čarami, a chyba tak může zůstat skrytá. Při ladění řetězce proto může být vhodnější ponechat přetečení, které je v časovém průběhu dobře viditelné.
-
-
-Model, který počítá se stejnými celými čísly, šířkami a způsobem zaokrouhlení jako hardware, se nazývá bit-true model. Jeho výstup se shoduje s výstupem FPGA bit po bitu, a návrh lze proto ověřit ještě před implementací.
-
-
-\subsection{Paralelní zpracování více vzorků za takt}
+\subsection{Parallel processing of multiple samples per clock cycle}
 \label{sec:paralelni}
-Převodník dodává $500\,\text{MS/s}$, ale FPGA pracuje s taktem $125\,\text{MHz}$. V každém taktu proto přijdou čtyři vzorky \cite[kap. 4.1.2]{DAQ_Belohrad} a každý blok řetězce je musí zpracovat současně. NCO a směšovač tento požadavek řeší zdvojením hardwaru (viz kap. \ref{sec:nco} a \ref{sec:smesovac}).
+The converter supplies $500\,\text{MS/s}$, but the FPGA works with a clock of $125\,\text{MHz}$. Four samples therefore arrive in every clock cycle \cite[Sec. 4.1.2]{DAQ_Belohrad}, and every block of the chain must process them at the same time. The NCO and the mixer solve this by multiplying the hardware (see Sec. \ref{sec:nco} and \ref{sec:smesovac}).
 
-U FIR filtru by přímé zdvojení znamenalo $4L$ násobení za takt. Polyfázový rozklad (viz kap. \ref{sec:fir}) však počítá jen vzorky ponechané po decimaci, a počet násobení se tak sníží $R$krát. Například pro $L = 64$ a $R = 8$ klesne z 256 na 32 násobení za takt.
+For an FIR filter, multiplying the hardware directly would mean $4L$ multiplications per clock cycle. However, the polyphase decomposition (see Sec. \ref{sec:fir}) calculates only the samples kept after decimation, so the number of multiplications is reduced $R$ times. For example, for $L = 64$ and $R = 8$, it drops from 256 to 32 multiplications per clock cycle.
 
-Decimace je nutná i kvůli FFT. Proud dat na vstupu FFT může mít nejvýše přibližně $200\,\text{MHz}$ \cite[tab. 4.2]{DAQ_Belohrad}, a FFT proto nemůže zpracovávat přímo $500\,\text{MS/s}$.
+Decimation is also necessary because of the FFT. The data stream at the input of the FFT can be at most approximately $200\,\text{MHz}$ \cite[Tab. 4.2]{DAQ_Belohrad}, so the FFT cannot process $500\,\text{MS/s}$ directly.
 
-Aby se výpočet stihl za jeden takt, rozděluje se na kratší kroky oddělené registry \cite[s. 81--82]{MeyerBaese2014}. Tento postup se nazývá zřetězení (pipelining). Zvyšuje počet registrů a zpoždění výstupu, ale nemění výsledek. V FPGA je zřetězení téměř bez nákladů, protože každý logický element obsahuje registr, který by jinak zůstal nevyužitý \cite[s. 82]{MeyerBaese2014}. Výsledek výpočtu se nemění, pouze přichází o několik taktů později.
+To finish the calculation in one clock cycle, it is divided into shorter steps separated by registers \cite[pp. 81--82]{MeyerBaese2014}. This method is called pipelining. It increases the number of registers, but in an FPGA it costs almost nothing, because every logic element contains a register that would otherwise stay unused \cite[p. 82]{MeyerBaese2014}. The result of the calculation does not change, it only arrives several clock cycles later.
 
 
-\subsection{Zdroje FPGA Arria V}
+\subsection{Resources of the Arria V FPGA}
 \label{sec:zdroje}
-Deska VFC je osazena obvodem Arria V GX se 115 tisíci logickými elementy a $15\,\text{Mbit}$ vnitřní paměti \cite[tab. 4.1]{DAQ_Belohrad}. Návrh pracuje se třemi druhy zdrojů \cite[s. 11--12]{MeyerBaese2014}:
+The VFC board uses an Arria V GX device with 115 thousand logic elements and $15\,\text{Mbit}$ of internal memory \cite[Tab. 4.1]{DAQ_Belohrad}. The design works with three types of resources \cite[pp. 11--12]{MeyerBaese2014}:
 \begin{description}
-	\item[Logika:] adaptivní logické moduly (ALM) s tabulkami pro logické funkce a registry. Spotřebují je sčítačky, registry zřetězení a řízení.
-	\item[Paměť:] bloky M10K o kapacitě $10\,\text{kbit}$. Ukládají se do nich tabulky NCO.
-	\item[Bloky DSP:] vestavěné násobičky o šířce až $27 \times 27$ bitů, které lze rozdělit na více menších. Využije je směšovač a FIR filtr.
+	\item[Logic:] adaptive logic modules (ALM) with look-up tables for logic functions and registers. They are used by adders, pipeline registers and control.
+	\item[Memory:] M10K blocks with a capacity of $10\,\text{kbit}$. The NCO tables are stored in them.
+	\item[DSP blocks:] embedded multipliers with a width of up to $27 \times 27$ bits, which can be divided into several smaller ones. They are used by the mixer and the FIR filter.
 \end{description}
 
-
-Například tabulka s 1024 položkami o šířce 8 bitů zabere přibližně jeden blok M10K. Banka čtyř oscilátorů s výstupy sinus i kosinus však potřebuje ve své plné velikosti osm takových tabulek.
+For example, a table with 1024 entries and a width of 8 bits takes up approximately one M10K block. However, a bank of four oscillators with sine and cosine outputs needs eight such tables in their full size.
