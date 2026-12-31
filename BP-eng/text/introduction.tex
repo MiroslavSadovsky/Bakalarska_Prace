@@ -13,10 +13,10 @@ There are two main types of particle accelerators:
 	\item \textbf{Circular accelerator} – Particles circulate within a closed vacuum tube. Strong dipole electromagnets curve their path, so that the particles can pass through the same accelerating section with an electric field many times. This makes it possible to achieve extreme energies within a smaller space.
 \end{enumerate}
 
-This chapter will describe the principle of a synchrotron, the CERN accelerator complex and the Super Proton Synchrotron in further detail. The chapter ends with an explanation of slow resonant extraction.
+This chapter describes the principle of a synchrotron, the CERN accelerator complex and the Super Proton Synchrotron in further detail. The chapter ends with an explanation of slow resonant extraction.
 
 
-\subsection{Principle of synchtotron}
+\subsection{Principle of a synchrotron}
 Synchrotrons are circular accelerators which accelerate particles along a closed path. They consist of the following parts (Fig. \ref{fig:schema_synchrotron}):
 
 \begin{figure}[htbp]
@@ -27,14 +27,15 @@ Synchrotrons are circular accelerators which accelerate particles along a closed
 \end{figure}
 
 \subsubsection{RF cavities}
-For the particles to accelerate, an electric field is needed. However a static electrical field cannot be used for a particle following a closed path, because after one revolution the particle would end up at a point with the same potential and the total work would be equal to zero. It is then imperative, to use alternating electrical field. The field alternates with frequency that is equal to:
+For the particles to accelerate, an electric field is needed. However, a static electric field cannot be used for a particle following a closed path, because after one revolution the particle would end up at a point with the same potential and the total work would be equal to zero. It is therefore necessary to use an alternating electric field. The field oscillates with a frequency equal to:
 \begin{equation}
 	f_\text{RF} = h\,f_\text{rev}
+	\label{eq:RF_cavities_frequency}
 \end{equation}
 \vspace{0.5em}
 \noindent where: \\
 \begin{tabular}{l l l}
-	$f_\text{RF}$ & frequency of electrical field oscillation in the cavities & $[\text{Hz}]$ \\
+	$f_\text{RF}$ & frequency of the electric field oscillation in the cavities & $[\text{Hz}]$ \\
 	$f_\text{rev}$ & revolution frequency of the particle & $[\text{Hz}]$ \\
 	$h$ & harmonic number (h) & $[-]$ \\
 \end{tabular}
@@ -45,7 +46,7 @@ By its very nature, therefore, a synchrotron does not accelerate a continuous st
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.8\textwidth]{pict/SPS_rf_cavity.jpg}
-	\caption{RF cavity removed from SPS to be upgraded during the Long shutdown 2 (LS2). Source: CERN Document Server \cite{rf_cavity_pict}.} 
+	\caption{RF cavity removed from SPS to be upgraded during the Long Shutdown 2 (LS2). Source: CERN Document Server \cite{rf_cavity_pict}.} 
 	\label{fig:rf_cavity}
 \end{figure}
 
@@ -57,11 +58,11 @@ The radius of curvature $\rho$ in a dipole is related to the particle’s moment
 \begin{equation}
 	p = qB\rho
 \end{equation}
-As the path in the synchrotron is fixed, the magnetic induction of the dipoles must increase in proportion to the momentum of the accelerated particles. In the SPS, the momentum of the protons for experiments in the North Area increases to $400\,\text{GeV}/c$ \cite{Velotti, N23}, the magnetic induction of the dipoles therefore increases several-fold during the cycle.
+As the path in the synchrotron is fixed, the magnetic induction of the dipoles must increase in proportion to the momentum of the accelerated particles. In the SPS, the momentum of the protons for experiments in the North Area increases to $400\,\text{GeV}/c$ \cite{Velotti, N23}, so the magnetic induction of the dipoles increases several-fold during the cycle.
 
 \subsubsection{Quadrupoles and betatron oscillations}
 \label{sec:kvadrupoly}
-No particle in the beam follows the ideal path. Each one deviates slightly in position and direction of flight. Without external influence, the deviation would gradually grow until the particle hit the wall of the vacuum tube. Quadrupoles return particles to their ideal path. Quadrupoles are magnets with four poles, which have a similar effect on the beam as optical lenses have on light \cite{cern_how_accelerator_works}. This concetration of the bunch is callsed focusation. The magnetic field of the quadrupole is equal to zero along the axis and increases linearly with the particle's displacement, so that a force proportional to the displacement acts on the particle, much like a spring \cite{Holzer2018}. However, a quadrupole always focuses in only one plane and defocuses the beam in the other. Focusing in both planes is therefore achieved by alternating focusing and defocusing quadrupoles, the overall effect of which is focusing \cite[p. 152]{Holzer2018} (see Fig. \ref{fig:kvadrupoly}). This follows from the fact that the force of a quadrupole increases with displacement. A focusing quadrupole brings the particle closer to the axis, so that the particle enters the defocusing quadrupole with a with a smaller displacement and is deflected less. The defocusing is therefore weaker than the previous focusing.
+No particle in the beam follows the ideal path. Each one deviates slightly in position and direction of flight. Without external influence, the deviation would gradually grow until the particle hit the wall of the vacuum tube. Quadrupoles return particles to their ideal path. Quadrupoles are magnets with four poles, which have a similar effect on the beam as optical lenses have on light \cite{cern_how_accelerator_works}. This concentration of the beam is called focusing. The magnetic field of the quadrupole is equal to zero along the axis and increases linearly with the particle's displacement, so that a force proportional to the displacement acts on the particle, much like a spring \cite{Holzer2018}. However, a quadrupole always focuses in only one plane and defocuses the beam in the other. Focusing in both planes is therefore achieved by alternating focusing and defocusing quadrupoles, the overall effect of which is focusing \cite[p. 152]{Holzer2018} (see Fig. \ref{fig:kvadrupoly}). This follows from the fact that the force of a quadrupole increases with displacement. A focusing quadrupole brings the particle closer to the axis, so that the particle enters the defocusing quadrupole with a smaller displacement and is deflected less. The defocusing is therefore weaker than the previous focusing.
 
 The smallest repeating section of the magnetic structure consists of a focusing quadrupole, a non-focusing section, a defocusing quadrupole and, once again, a non-focusing section. This section is called a FODO cell \cite{Holzer2018}. Dipoles are located in the non-focusing sections. The SPS ring is divided into six identical sections, known as sextants, each of which contains 18 FODO cells \cite[Sec. IV.A]{Etisken2023}.
 
@@ -82,33 +83,33 @@ The smallest repeating section of the magnetic structure consists of a focusing 
 		\caption{Defocusing quadrupole QD.12910 in the SPS tunnel. Source: D. Bělohrad, CERN.}
 		\label{fig:kvadrupol_foto}
 	\end{subfigure}
-	\caption{Quadrupole magnets. In schematic (a) the black arrows represent the  magnetic field lines and the red arrows represent the forces acting on a proton.}
+	\caption{Quadrupole magnets. In schematic (a), the black arrows represent the magnetic field lines and the red arrows represent the forces acting on a proton.}
 	\label{fig:kvadrupoly}
 \end{figure}
 
 The restoring force of the quadrupoles causes the particles to oscillate transversely around the ideal path. These oscillations are called betatron oscillations.\footnote{The name derives from the betatron, a circular electron accelerator. The letter beta here refers to the electron \cite{illinois_betatron}. The term ‘betatron oscillations’ became established following the publication of an article by Kerst and Serber in 1941 \cite[p. 7]{Bryant1994}.} The number of betatron oscillations during a single revolution is called the \emph{tune} and is denoted by $Q$ \cite[p. 155]{Holzer2018}. The stability of the beam depends on the value of the tune. If the tune approaches a fraction $n/1$, $n/2$ or $n/3$, where $n$ is an integer, resonance occurs \cite{Holzer2018, Velotti}. The particle then encounters the same magnetic field perturbation at the same phase of its oscillation every time. Consequently, the effects of the perturbation do not cancel each other out but add together, and the amplitude of the oscillations increases.
 
-The focusing strength of a quadrupole is inversely proportional to the momentum of the particle. Particles with higher momentum are therefore focused more weakly and have a lower tune than particles with nominal momentum \cite[pp. 164--165]{Holzer2018}. The dependance of the tune on momentum is called chromaticity:
+The focusing strength of a quadrupole is inversely proportional to the momentum of the particle. Particles with higher momentum are therefore focused more weakly and have a lower tune than particles with nominal momentum \cite[pp. 164--165]{Holzer2018}. The dependence of the tune on momentum is called chromaticity:
 \begin{equation}
 	\xi = \frac{\Delta Q}{\Delta p / p},
 \end{equation}
-Without correction, chramaticity is negative \cite[Sec. 4.2]{Holzer2018}. (In literature, it is also denoted by $Q'$)
+Without correction, chromaticity is negative \cite[Sec. 4.2]{Holzer2018}. In the literature, it is also denoted by $Q'$.
 
 \subsubsection{Sextupoles}
 Sextupoles operate on a similar principle to quadrupoles, but they are non-linear magnets. The force exerted on a particle increases with the square of the displacement from the axis (see Fig. \ref{fig:sextupole_diagram}). Sextupoles are used for two purposes: they correct the chromaticity caused by quadrupoles (see Sec. \ref{sec:kvadrupoly}) and, during slow extraction, they excite the resonance (see Sec. \ref{sec:pomala_extrakce}).
 
-Sextupoles are positioned at points where particles, each with a different momentum, pass at different distances from the axis. As their focusing effect increases with deflection, they act on each particle as a quadrupole with a different force. They increase the focusing of particles with higher momentum and decrease it for particles with lower momentum, thereby compensating for the differences caused by the quadrupoles \cite[Sec. 4.2]{Holzer2018}.
+Sextupoles are positioned at points where particles, each with a different momentum, pass at different distances from the axis. As their focusing effect increases with displacement, they act on each particle as a quadrupole of a different strength. They increase the focusing of particles with higher momentum and decrease it for particles with lower momentum, thereby compensating for the differences caused by the quadrupoles \cite[Sec. 4.2]{Holzer2018}.
 
 \begin{figure}[htbp]
 	\centering
 	\includegraphics[width=0.5\textwidth]{pict/Magnetic_field_of_an_idealized_sextupole.png}
-	\caption{Magnetic field of an idealized sextupole, transverse to the beam direction. By Andre.holzner, CC BY-SA 3.0, via Wikimedia Commons\cite{wiki_sextupole}} 
+	\caption{Magnetic field of an idealized sextupole, transverse to the beam direction. By Andre.holzner, CC BY-SA 3.0, via Wikimedia Commons \cite{wiki_sextupole}.} 
 	\label{fig:sextupole_diagram}
 \end{figure}
 
 
 
-\subsection{The CERN Accelerator Complex}
+\subsection{The CERN accelerator complex}
 The CERN (Organisation européenne pour la recherche nucléaire, European Organisation for Nuclear Research) complex includes several linear and circular accelerators. Research experiments require the use of the entire accelerator cascade, in which each accelerator accelerates protons to progressively higher energies. The Large Hadron Collider (LHC) forms the end of this cascade, where particle energies can reach up to $6.8\,\text{TeV}$ \cite{cern_accelerator_complex}. 
 
 Among the best-known accelerators are the Proton Synchrotron with a circumference of $628\,\text{m}$ \cite{gml_prednaska}, the Super Proton Synchrotron with a circumference of $6.9\,\text{km}$ \cite[Sec. IV.A]{Etisken2023} and the Large Hadron Collider with a circumference of $27\,\text{km}$ \cite{cern_LHC}.
@@ -125,7 +126,7 @@ Particles are accelerated for various experiments that require them to have spec
 \end{figure}
 
 \subsection{Super Proton Synchrotron}
-The Super Proton Synchrotron (SPS) is a circular particle accelerator with a circumference of $6911.5\,\text{m}$ \cite[Sec. IV.A]{Etisken2023}. Protons reach energies up to $450\,\text{GeV}$ \cite{cern_accelerator_complex} and orbit with a frequency of $f_\text{rev} = 43.38\,\text{kHz}$ \cite[Tab. 1]{N23}.
+The Super Proton Synchrotron (SPS) is a circular particle accelerator with a circumference of $6911.5\,\text{m}$ \cite[Sec. IV.A]{Etisken2023}. Protons reach energies of up to $450\,\text{GeV}$ \cite{cern_accelerator_complex} and orbit at a frequency of $f_\text{rev} = 43.38\,\text{kHz}$ \cite[Tab. 1]{N23}.
 
 The SPS is the last accelerator in the LHC injector chain, but its main users are the fixed-target experiments in the North Area \cite{Velotti} (see Fig. \ref{fig:cern_komplex_schema}). For the LHC, protons are accelerated to $450\,\text{GeV}$, and for the experiments in the North Area to $400\,\text{GeV}$ \cite{Velotti}.
 
@@ -134,7 +135,7 @@ The SPS is the last accelerator in the LHC injector chain, but its main users ar
 
 The beam can be extracted from a circular accelerator in two ways. In fast extraction, the whole beam is deflected during a single revolution by a so-called kicker, a dipole magnet designed for pulsed operation, whose field rises in a very short time. To ensure that the rising field does not affect any particles, there must be a gap of corresponding length in the beam \cite[Tab. 1]{N23}. This is how the SPS fills the LHC and also supplies the beam to the AWAKE and HiRadMat experiments \cite{Velotti}. Experiments in the North Area, however, require the protons to be delivered to the target as evenly as possible, i.e. with the highest possible so-called \emph{duty factor} (see Sec. \ref{sec:spill}). For these experiments, slow extraction is used, in which the beam is extracted gradually over several seconds \cite{Velotti}.
 
-For slow extraction, the SPS utilises a third-integer resonance, which is excited by the extraction sextupole magnets \cite{Velotti}. The sextupole force increases with the square of the particle’s displacement \cite[Sec. 4.2]{Holzer2018}, and the particle is deflected slightly on each pass. The horizontal tune of the beam is set close to the value $80/3 \approx 26.67$, specifically to $\nu_x = 26.66$, and the vertical tune to $\nu_y = 26.58$ \cite{Velotti}. The particles then appear in the sextupoles after every three orbits at approximately the same phase of their betatron oscillation. Their effects therefore do not cancel each other out, but add together, and the amplitude of the oscillations increases (see Fig. \ref{fig:rezonance_faze}).
+For slow extraction, the SPS utilises a third-integer resonance, which is excited by the extraction sextupole magnets \cite{Velotti}. The sextupole force increases with the square of the particle’s displacement \cite[Sec. 4.2]{Holzer2018}, and the particle is deflected slightly on each pass. The horizontal tune of the beam is set close to the value $80/3 \approx 26.67$, specifically to $Q_x = 26.66$, and the vertical tune to $Q_y = 26.58$ \cite{Velotti}. The particles then appear in the sextupoles after every three orbits at approximately the same phase of their betatron oscillation. Their effects therefore do not cancel each other out, but add together, and the amplitude of the oscillations increases (see Fig. \ref{fig:rezonance_faze}).
 
 \begin{figure}[ht]
 	\centering
@@ -161,7 +162,7 @@ The RF gymnastics consist of three steps \cite{Velotti}:
 	\item The phase is returned to its nominal position for $2.25\,\text{ms}$.
 	\item The voltage of all accelerating cavities is set to zero.
 \end{enumerate}
-Without the accelerating voltage the bunches are spread out to form a continuous current (debunching). This reduces the modulation of the extracted beam at the accelerating field frequency of $200\,\text{MHz}$ \cite{Velotti}.
+Without the accelerating voltage, the bunches are spread out to form a continuous current (debunching). This reduces the modulation of the extracted beam at the accelerating field frequency of $200\,\text{MHz}$ \cite{Velotti}.
 
 The extraction rate is highly sensitive to the exact value of the tune. Any ripple in the current through the quadrupole magnets will manifest as a modulation in the intensity of the extracted beam \cite[p. 2]{Niedermayer2024} (see Sec. \ref{sec:spill}).
 
@@ -195,11 +196,11 @@ The frequencies in the spill spectrum that are important for operation are summa
 
 The components from the power supplies are caused by the mechanism described above.
 
-The revolution frequency of the SPS and its harmonics are caused by uneven filling of the accelerator. The beam consists of two injections with a length of $10.5\,\mu\text{s}$, separated by a gap with a length of $1.05\,\mu\text{s}$ \cite{N23}. The gap is needed because of the kickers, whose magnetic field does not rise instantly. Particles passing through the kicker during its rise time would be only partially deflected and would not follow the intended path. Therefore, the gap corresponds to the rise time of the kickers, which divert the beam to the beam dump \cite[Tab. 1]{N23}. For the total to match the revolution period, a gap must follow each injection. The sum $2 \times (10.5 + 1.05)\,\mu\text{s} = 23.1\,\mu\text{s}$ then approximately corresponds to the revolution period $1/f_\text{rev} \approx 23.05\,\mu\text{s}$. The difference is caused by the rounding of the given values.
+The components at the revolution frequency of the SPS and its harmonics are caused by uneven filling of the accelerator. The beam consists of two injections with a length of $10.5\,\mu\text{s}$, separated by a gap with a length of $1.05\,\mu\text{s}$ \cite{N23}. The gap is needed because of the kickers, whose magnetic field does not rise instantly. Particles passing through the kicker during its rise time would be only partially deflected and would not follow the intended path. Therefore, the gap corresponds to the rise time of the kickers, which divert the beam to the beam dump \cite[Tab. 1]{N23}. For the total to match the revolution period, a gap must follow each injection. The sum $2 \times (10.5 + 1.05)\,\mu\text{s} = 23.1\,\mu\text{s}$ then approximately corresponds to the revolution period $1/f_\text{rev} \approx 23.05\,\mu\text{s}$. The difference is caused by the rounding of the given values.
 
-The particles are extracted at the location of the electrostatic septum (see Sec. \ref{sec:pomala_extrakce}). Twice per revolution, no particles pass through the septum for a duration of $1.05\,\mu\text{s}$. As there is nothing to extract, the intensity of the spill falls. This causes a periodic modulation at the revolution frequency.
+The particles are extracted at the location of the electrostatic septum (see Sec. \ref{sec:pomala_extrakce}). Twice per revolution, no particles pass through the septum for a duration of $1.05\,\mu\text{s}$. As there is nothing to extract, the intensity of the spill falls. This causes a periodic modulation at the revolution frequency and its harmonics.
 
-This modulation is limited by the RF gymnastics and by switching off the cavities afterwards (see Sec. \ref{sec:pomala_extrakce}). Without the accelerating voltage, particles with different momenta have a different revolution period \cite[p. 6]{Tecker2020}. Because of that, some particles gradually get ahead, others fall behind, and the beam spreads into the empty spaces. The wider the momentum spread is, the better the empty spaces are filled and the smaller the fluctuations in the number of extracted particles are.
+This modulation is limited by the RF gymnastics and by switching off the cavities afterwards (see Sec. \ref{sec:pomala_extrakce}). Without the accelerating voltage, particles with different momenta have different revolution periods \cite[p. 6]{Tecker2020}. Because of that, some particles gradually get ahead, others fall behind, and the beam spreads into the gaps. The wider the momentum spread is, the better the gaps are filled and the smaller the fluctuations in the number of extracted particles are.
 
 The $477\,\text{kHz}$ component is a remnant of the time structure of the beam from the PS injector \cite{N23}. The circumference of the PS is roughly one eleventh of the SPS circumference ($6.9\,\text{km} / 628\,\text{m} \approx 11$), so $477\,\text{kHz} \approx 11 f_\text{rev}$. The revolution frequency of the PS is therefore the same as the eleventh harmonic of the SPS revolution frequency.
 
@@ -213,11 +214,11 @@ The main frequency of interest in this thesis is $200\,\text{MHz}$. However, all
 \section{Basics of digital signal processing}
 The description of the measurement chain in the following chapters requires basic terms of digital signal processing. However, the theory is used throughout the whole thesis.
 
-\subsection{Sampling and quantization}
+\subsection{Sampling and quantisation}
 \label{sec:kvantovani}
-To convert an analogue signal into digital form, an analogue-to-digital converter (ADC) is needed. In signal processing, ADC covers sampling and quantization \cite{MeyerBaese2014}.
+To convert an analogue signal into digital form, an analogue-to-digital converter (ADC) is needed. In signal processing, the ADC covers sampling and quantisation \cite{MeyerBaese2014}.
 
-During sampling, the converter scans the observed quantity in regular intervals. The frequency of this capturing is called the sampling rate and is given in Sa/s or SPS (samples per second), in the specification then in MSPS (megasamples per second). To set the sampling rate correctly, the sampling theorem is used. It says that the signal can be reconstructed from the samples, if:
+During sampling, the converter captures the observed quantity at regular intervals. The frequency of this process is called the sampling rate and is given in Sa/s or SPS (samples per second), in the specification then in MSPS (megasamples per second). To set the sampling rate correctly, the sampling theorem is used. It says that the signal can be reconstructed from the samples if:
 \begin{equation}
 	f_s > 2f_\text{max}
 \end{equation}
@@ -227,27 +228,37 @@ After sampling, signal components with a frequency higher than $f_s/2$ cannot be
 
 However, aliasing can also be useful. If a band-pass filter leaves only a narrow band around the frequency of interest, the sampling rate only has to be higher than twice the width of this band, not twice its highest frequency \cite[p. 31]{Mitola1995}. The band is then moved to a lower frequency during sampling. This method is called \emph{undersampling} \cite[p. 520]{MeyerBaese2014}. For this, the analogue bandwidth of the converter must be above the frequency of the processed signal. The current measurement system does not use undersampling, because the analogue bandwidth of the ADC module and the long coaxial cables between the monitor and the measurement system do not allow it \cite[Sec. 4.1]{DAQ_Belohrad}.
 
-After that, using a process called quantization, the captured sample is assigned to the nearest of $2^N$ quantization levels, where $N$ is the number of bits, and is passed on for further processing.
+After that, using a process called quantisation, the captured sample is assigned to the nearest of $2^N$ quantisation levels, where $N$ is the number of bits, and is passed on for further processing.
 
-Assigning the sample to the nearest value creates an error, which is called the quantization error. For a converter with a range of $U_\text{pp} = 2\,\text{V}$ and a resolution of $N = 4$ bits, the difference between two neighbouring values, the so-called quantization step, would be:
+Assigning the sample to the nearest value creates an error, which is called the quantisation error. For a converter with a range of $U_\text{pp} = 2\,\text{V}$ and a resolution of $N = 4$ bits, the difference between two neighbouring values, the so-called quantisation step, would be:
 \begin{equation}
-	\Delta = \frac{U_{pp}}{2^N} = \frac{2\,\text{V}}{16} = 0{,}125\,\text{V}
+	\Delta = \frac{U_{pp}}{2^N} = \frac{2\,\text{V}}{16} = 0.125\,\text{V}
 \end{equation}
-Because the sample is assigned to the nearest level, the maximum quantization error is half of the step:
+Because the sample is assigned to the nearest level, the maximum quantisation error is half of the step:
 \begin{equation}
 	-\frac{\Delta}{2} \le e \le +\frac{\Delta}{2}
 \end{equation}
 \noindent which is $\pm 0.0625\,\text{V}$ in the given example.
 
-In a complex signal, every sample falls to a different place between the levels, so the quantization error fluctuates randomly in the whole range of $\pm\Delta/2$. It behaves like noise (so-called quantization noise), which is added to the signal. Its size is proportional to the quantization step. Every additional bit of resolution doubles the number of levels and halves the step, which corresponds to an improvement of the signal-to-noise ratio (SNR) by $20\log_{10} 2 \approx 6.02\,\text{dB}$. For an ideal $N$-bit converter and a harmonic signal at full scale, the following applies \cite[pp. 2, 5]{KesterMT003}:
+In a complicated signal, every sample falls to a different place between the levels, so the quantisation error fluctuates randomly in the whole range of $\pm\Delta/2$. It behaves like noise (so-called quantisation noise), which is added to the signal. Its size is proportional to the quantisation step. Every additional bit of resolution doubles the number of levels and halves the step, which corresponds to an improvement of the signal-to-noise ratio (SNR) by $20\log_{10} 2 \approx 6.02\,\text{dB}$. For an ideal $N$-bit converter and a harmonic signal at full scale, the following applies \cite[pp. 2, 5]{KesterMT003}:
 \begin{equation}
-	\text{SNR}_{\text{ideal}} = 6{,}02\,N + 1{,}76\ \text{dB}
+	\text{SNR}_{\text{ideal}} = 6.02\,N + 1.76\ \text{dB}
 	\label{eq:snr_ideal}
 \end{equation}
 
-Besides quantization noise, a real converter also adds the noise and nonlinearities of its analogue part. Its SNR is therefore lower than the SNR of an ideal converter with the same number of bits. Because of that, the quality of a converter is expressed by the effective number of bits (ENOB), which is defined later in Sec. \ref{sec:char_kvality_signalu}.
+Besides quantisation noise, a real converter also adds the noise and nonlinearities of its analogue part. Its SNR is therefore lower than the SNR of an ideal converter with the same number of bits. Because of that, the quality of a converter is expressed by the effective number of bits (ENOB), which is defined later in Sec. \ref{sec:char_kvality_signalu}.
 
-The samples can be represented in two's complement. In this format, the highest bit has a negative weight, so both positive and negative values can be written. An $N$-bit number in two's complement covers the range from $-2^{N-1}$ to $2^{N-1}-1$ \cite[p. 59]{MeyerBaese2014}.
+
+\subsection{Two's complement}
+\label{sec:dvojkovy_doplnek}
+Signed integers are often represented in \emph{two's complement}. In this format, the most significant bit (MSB) has a negative weight and therefore determines the sign of the number, while all the other bits have a positive weight. The value of an $N$-bit number with bits $x_{N-1} \dots x_0$ is \cite[p. 59]{MeyerBaese2014}:
+\begin{equation}
+	X = -x_{N-1}\,2^{N-1} + \sum_{n=0}^{N-2} x_n\,2^n
+	\label{eq:twos_complement}
+\end{equation}
+The range is therefore from $-2^{N-1}$ to $2^{N-1}-1$. If the MSB is 1, the number is negative, if it is 0, the number is positive or zero.
+
+The sign of a number is changed by inverting all bits and adding one. For example, for $N = 4$, the number 5 is written as $0101$. After the inversion ($1010$) and adding one, the result is $1011$, which according to \eqref{eq:twos_complement} is $-8 + 2 + 1 = -5$. The same procedure converts $-5$ back to 5.
 
 
 \subsection{Discrete Fourier transform}
@@ -263,15 +274,15 @@ The DFT assumes that the analysed section repeats periodically with a period equ
 \begin{equation}
 	f_k = \frac{k}{T} = k \frac{f_s}{N},
 \end{equation}
-\noindent where $k$ is the index of the bin, $N$ number of samples and $f_s$ sampling frequency. The distance between neighboring bins is determined by:
+\noindent where $k$ is the index of the bin, $N$ is the number of samples and $f_s$ is the sampling rate. The distance between neighbouring bins is:
 \begin{equation}
-	\Delta f = \frac{1}{T} = \frac{f_s}{N}
+	\Delta f = \frac{1}{T} = \frac{f_s}{N}.
 \end{equation}
-\noindent $\Delta f$ determines the frequency resolution. The resolution therefore depends only on the length of the analysed section. For example, $N = 8192$ samples at a sampling rate of $500\,\text{MS/s}$ cover a section with a length of $16.4\,\mu\text{s}$, so the resolution is approximately 61 kHz. A finer resolution can be achieved by a longer section, which means a larger number of samples $N$, or a lower sampling rate with the same $N$. The second option is used by decimation in the SDR chain (see Sec. \ref{sec:ddc}).
+\noindent This value determines the frequency resolution. The resolution therefore depends only on the length of the analysed section. For example, $N = 8192$ samples at a sampling rate of $500\,\text{MS/s}$ cover a section with a length of $16.4\,\mu\text{s}$, so the resolution is approximately 61 kHz. A finer resolution can be achieved by a longer section, which means a larger number of samples $N$, or a lower sampling rate with the same $N$. The second option is used by decimation in the SDR chain (see Sec. \ref{sec:ddc}).
 
 Because the spectrum of a sampled signal repeats with a period of $f_s$, the upper half of the bins ($k > N/2$) is considered as negative frequencies. The bin $N-1$ corresponds to the frequency $-f_s/N$, the bin $N-2$ to the frequency $-2f_s/N$ and so on. For a real signal, the upper half of the spectrum is the complex conjugate of the lower half and carries no new information. Because of that, only the band from $0$ to $f_s/2$ is useful, which corresponds to the sampling theorem \cite[p. 419]{MeyerBaese2014}. For a complex signal, which is created for example by digital down-conversion (see Sec. \ref{sec:ddc}), the positive and negative frequencies are different. All $N$ bins then carry unique information in the whole band from $-f_s/2$ to $f_s/2$.
 
-A direct calculation of the DFT requires on the order of $N^2$ operations \cite[p. 424]{MeyerBaese2014}. In practice, the fast Fourier transform (FFT) is used. FFT a group of efficient algorithms that give the same result as DFT with a much smaller number of operations. The most common algorithm, radix-2, needs approximately $\frac{N}{2}\log_2 N$ basic operations \cite[Tab. 6.3]{MeyerBaese2014}, which for $N = 8192$ is approximately 53 thousand instead of 67 million. It requires the length $N$ to be a power of two, so the assignment considers lengths of 4096 or 8192. Thanks to its efficiency, the FFT can be implemented in an FPGA as a streaming FFT, which calculates spectra from blocks of samples that follow immediately one after another \cite[Sec. 3]{Zadani}.
+A direct calculation of the DFT requires on the order of $N^2$ operations \cite[p. 424]{MeyerBaese2014}. In practice, the fast Fourier transform (FFT) is used. The FFT is a group of efficient algorithms that give the same result as the DFT with a much smaller number of operations. In practice, the results can be slightly different due to rounding, because the operations are performed in a different order to save computation time. The most common algorithm, radix-2, needs approximately $\frac{N}{2}\log_2 N$ basic operations \cite[Tab. 6.3]{MeyerBaese2014}, which for $N = 8192$ is approximately 53 thousand instead of 67 million. It requires the length $N$ to be a power of two, so the assignment considers lengths of 4096 or 8192. Thanks to its efficiency, the FFT can be implemented in an FPGA as a streaming FFT, which calculates spectra from blocks of samples that follow immediately one after another \cite[Sec. 3]{Zadani}.
 
 \subsection{Spectral leakage and window functions}
 \label{sec:okna}
@@ -286,14 +297,14 @@ The quality of a digital signal is evaluated from the spectrum obtained by the F
 \end{equation}
 \noindent where $U_S$ is the RMS value of the signal and $U_N$ is the RMS value of the noise. The harmonics of the signal are not counted as noise \cite{KesterMT003}.
 
-The signal-to-noise-and-distortion ratio (SINAD), on the other hand, includes all the other components of the spectrum including the harmonics, except for the DC component \cite[p. 5]{KesterMT003}.
+The signal-to-noise-and-distortion ratio (SINAD), on the other hand, includes all the other components of the spectrum including the harmonics, except for the DC component \cite[p. 5]{KesterMT003}:
 \begin{equation}
 	\text{SINAD} = 20\log_{10}\frac{U_S}{\sqrt{U_N^2 + U_D^2}},
 	\label{eq:sinad}
 \end{equation}
 \noindent where $U_D$ is the RMS value of the harmonic components.
 
-The quality of a converter is expressed by the effective number of bits (ENOB), which is the number of bits of an ideal converter with the same SINAD. By replacing the SNR with the SINAD in \eqref{eq:snr_ideal} and expressing $N$, we get:
+The quality of a converter is expressed by the effective number of bits (ENOB), which is the number of bits of an ideal converter with the same SINAD. By replacing the SNR with the SINAD in \eqref{eq:snr_ideal} and expressing $N$, we get \cite[p. 5, Eq. 1]{KesterMT003}:
 \begin{equation}
 	\begin{split}
 		\text{SINAD} &= 6.02 \cdot \text{ENOB} + 1.76\,\text{dB} \\
@@ -301,16 +312,18 @@ The quality of a converter is expressed by the effective number of bits (ENOB), 
 	\end{split}
 	\label{eq:enob}
 \end{equation}
-\cite[p. 5, Eq. 1]{KesterMT003}. The formula applies to a signal at the full scale of the converter \cite[p. 6]{KesterMT003}.
+The formula applies to a signal at the full scale of the converter \cite[p. 6]{KesterMT003}.
 
-The spurious-free dynamic range (SFDR) is the ratio of the RMS value of the signal to the strongest spurious component, no matter where in the spectrum it is and if it is a harmonic component \cite[p. 3]{KesterMT003}. It is given either relative to the actual amplitude of the signal in dBc (decibels relative to the carrier, i.e. the actual level of the measured signal), or relative to the full scale in dBFS (decibels relative to full scale). Both values are the same only when the signal is at full scale. The assignment of this thesis requires the SFDR of the resulting spectrum to be at least $65\,\text{dBFS}$ \cite[Sec. 4]{Zadani}.
+The spurious-free dynamic range (SFDR) is the ratio of the RMS value of the signal to the RMS value of the strongest spurious component, regardless of where it is in the spectrum and whether it is a harmonic component \cite[p. 3]{KesterMT003}. It is given either in dBc or in dBFS.\footnote{dBc are decibels relative to the carrier, i.e. the actual level of the measured signal. dBFS are decibels relative to full scale, i.e. the maximum range of the converter.} Both values are the same only when the signal is at full scale. The assignment of this thesis requires the SFDR of the resulting spectrum to be at least $65\,\text{dBFS}$ \cite[Sec. 4]{Zadani}.
 
-The SNR value according to \eqref{eq:snr_ideal} includes the noise in the whole band from $0$ to $f_s/2$. However, the FFT divides this band into $N/2$ bins, and only a part of the noise falls into each bin. The noise floor in the spectrum is therefore below the SNR level by the process gain \cite[p. 2]{KesterMT003}:
+The SNR value according to \eqref{eq:snr_ideal} includes the noise in the whole band from $0$ to $f_s/2$. However, the FFT divides this band into $N/2$ bins, and only a part of the noise falls into each bin. Therefore, the noise floor in the spectrum is below the RMS value of the quantisation noise by the process gain $G$ \cite[p. 2]{KesterMT003}:
 \begin{equation}
 	G = 10\log_{10}\frac{N}{2}\ \text{dB}.
 	\label{eq:process_gain}
 \end{equation}
-The total noise power does not change, it is only divided into a larger number of bins. For $N = 8192$, the gain is approximately $36\,\text{dB}$. Because of that, components weaker than the total noise of the converter can also be recognised in the spectrum. Filtering and decimation in the SDR chain (see Sec. \ref{sec:ddc}), which remove the noise outside the observed band, are based on the same principle.
+The total noise power does not change. It is only divided into a larger number of bins. For $N = 8192$, the gain is approximately $36\,\text{dB}$. Because of that, components weaker than the total noise of the converter can also be recognised in the spectrum.
+
+In the SDR chain, noise is reduced even before the FFT is performed by applying filtering and decimation (see Sec. \ref{sec:ddc}), which remove noise outside the observed band. The total noise power decreases, unlike with the FFT alone. Both effects combine, and therefore even weaker components hidden under the noise can be detected.
 
 
 
@@ -318,12 +331,12 @@ The total noise power does not change, it is only divided into a larger number o
 To get feedback for tuning the operating parameters of the accelerator, the quality of the extracted beam must be measured. For this purpose, several measurement systems are installed, and their technology is constantly being developed. This chapter describes these systems and focuses in more detail on the data acquisition and preparation for the system that is relevant for this thesis.
 
 \subsection{Spill monitors at the SPS}
-To measure the quality of the extracted beam, several complex monitors are installed at the SPS and in the TT20 extraction line:
+To measure the quality of the extracted beam, several complex monitors are installed at the SPS and in the TT20 transfer line:
 
 \begin{enumerate}
 	\item \textbf{Beam Secondary emission Intensity (BSI)} -- a beam intensity monitor. Protons pass through a very thin titanium foil (thickness of approximately $12\,\text{\textmu m}$) and knock out secondary electrons, whose number is proportional to the number of passing protons \cite[Sec. 1]{N23}. The monitor consists of one titanium signal foil and two aluminium foils with a bias voltage of up to $200\,\text{V}$ \cite{FSMstatus2023}. The BSI is currently the operational spill monitor of the SPS, but its bandwidth is limited to several kHz \cite[Sec. 1]{N23}. Because of that, it measures the total intensity of the extracted beam and its slow changes, not the fast time structure of the spill.
 	\item \textbf{Diamond Beam Loss Monitor (dBLM)} -- a diamond detector, which works on the principle of an ionisation chamber. It does not measure the extracted beam directly, but the particles lost in the extraction area. When these particles pass through the diamond, they create electron--hole pairs. The bias voltage moves these charges to the electrodes and a measurable current is created. The dBLM can be used as a spill monitor only when the time evolution of the losses corresponds to the intensity of the extracted beam. Its disadvantages are a low signal level and a maximum record length of 2.4 ms \cite{N23}.
-	\item \textbf{Optical Transition Radiation Fast Spill Monitor (OTR-FSM, OTR-PMT)} -- the monitor uses optical transition radiation, which is created when the beam passes through a thin metal foil (see Sec. \ref{sec:otr}), and captures it with a fast photomultiplier. The chain of the photomultiplier, amplifier and cable transmits frequencies up to more than $200\,\text{MHz}$ \cite[Sec. 4]{N23}. It is therefore the only one of the listed monitors that can also observe the $200\,\text{MHz}$ component. The $800\,\text{MHz}$ component can be processed by a separate path with mixing, but it is not yet certain if the optical transition radiation provides a sufficient signal in this band \cite[Sec. 4.1]{DAQ_Belohrad}. The monitor is shown in Fig. \ref{fig:DAQ_photo}.
+	\item \textbf{Optical Transition Radiation Fast Spill Monitor (OTR-FSM, OTR-PMT)} -- the monitor uses optical transition radiation, which is created when the beam passes through a thin metal foil (see Sec. \ref{sec:otr}), and captures it with a fast photomultiplier. The chain of the photomultiplier, amplifier and cable transmits frequencies up to more than $200\,\text{MHz}$ \cite[Sec. 4]{N23}. It is therefore the only one of the listed monitors that can also observe the $200\,\text{MHz}$ component. The $800\,\text{MHz}$ component can be processed by a separate path with mixing, but it is not yet certain whether the optical transition radiation provides a sufficient signal in this band \cite[Sec. 4.1]{DAQ_Belohrad}. The monitor is shown in Fig. \ref{fig:DAQ_photo}.
 \end{enumerate}
 
 \begin{figure}[htp]
@@ -340,7 +353,7 @@ Optical transition radiation (OTR) is a pulse of electromagnetic radiation, whic
 
 When the beam passes through a thin diagnostic foil, it is always slightly scattered and its quality gets worse. Three main physical effects take place:
 \begin{itemize}
-	\item \textbf{Coulomb scattering (defocusing of the beam):} Positively charged particles (e.g. protons) fly around the positively charged nuclei of the metal atoms in the foil. Electromagnetic forces push them away from each other, so the path of the protons is slightly deflected. After passing through the foil, the beam is therefore slightly wider and less sharp (its divergence increases) \cite[Sec. 34.3]{PDG2024}.
+	\item \textbf{Coulomb scattering (defocusing of the beam):} Positively charged particles (e.g. protons) pass close to the positively charged nuclei of the metal atoms in the foil. Electromagnetic forces push them away from each other, so the path of the protons is slightly deflected. After passing through the foil, the beam is therefore slightly wider and less sharp (its divergence increases) \cite[Sec. 34.3]{PDG2024}.
 	
 	\item \textbf{Ionisation losses (slowing down and heating):} When particles pass through the foil, their electric field acts on the electrons in the atoms and knocks them out, so the foil is ionised. The particles give the electrons a fraction of their kinetic energy, and the foil heats up \cite[Sec. 34.2]{PDG2024}. However, at the extreme energies of the SPS, this loss is negligible compared to the energy of the beam.
 	
@@ -354,7 +367,7 @@ This is why OTR foils are made of metals such as titanium or aluminium and are e
 \subsection{Photomultiplier and analogue signal conditioning}
 \label{sec:analog}
 
-The optical transition radiation created on the foil of the monitor is captured by a Hamamatsu H3378-50 photomultiplier tube (PMT) \cite[Sec. 2]{DAQ_Belohrad}. The photomultiplier converts the incoming light into an electric current. The size of the current follows the intensity of the light, and therefore also the intensity of the beam. For spill measurements, its speed is important. The rise time of the anode pulse is $0.8\,\text{ns}$ \cite[Sec. 1]{N23}. Such a short rise time corresponds to a large analogue bandwidth, so the photomultiplier does not limit the frequencies of interest. The photomultiplier is powered by a high voltage in the order of kilovolts, and its output current must not exceed $0.2\,\text{mA}$ \cite[Sec. 4]{N23}. At the original location of the monitor, there were high beam losses. Engineers at CERN believe, that the particles were hitting the photomultiplier directly and creating a parasitic signal in it, which overshadowed the measured signal \cite[Sec. 3.1]{N23}. Because of that, the monitor was moved further downstream to position BTV.210352 \cite[Sec. 2]{DAQ_Belohrad}, where an approximately ten times lower radiation dose was measured \cite[Sec. 6]{N23}.
+The optical transition radiation created on the foil of the monitor is captured by a Hamamatsu H3378-50 photomultiplier tube (PMT) \cite[Sec. 2]{DAQ_Belohrad}. The photomultiplier converts the incoming light into an electric current. The size of the current follows the intensity of the light, and therefore also the intensity of the beam. For spill measurements, its speed is important. The rise time of the anode pulse is $0.8\,\text{ns}$ \cite[Sec. 1]{N23}. Such a short rise time corresponds to a large analogue bandwidth, so the photomultiplier does not limit the frequencies of interest. The photomultiplier is powered by a high voltage of the order of kilovolts, and its output current must not exceed $0.2\,\text{mA}$ \cite[Sec. 4]{N23}. At the original location of the monitor, there were high beam losses. Engineers at CERN suspected that the lost particles were hitting the photomultiplier directly and creating a parasitic signal in it, which overshadowed the measured signal \cite[Sec. 3.1]{N23}. Because of that, the monitor was moved further downstream to position BTV.210352 \cite[Sec. 2]{DAQ_Belohrad}, where an approximately ten times lower radiation dose was measured \cite[Sec. 6]{N23}.
 
 The bandwidth was verified by a laboratory measurement with a pulsed laser on a comparable setup of a photomultiplier, an amplifier and a long cable. The frequency response of the chain stays above $-3\,\text{dB}$ up to more than $200\,\text{MHz}$ \cite[Sec. 4, Fig. 9]{N23}. The chain therefore covers all the frequencies of interest listed in Tab. \ref{tab:frekvence_zajmu} except for the $800\,\text{MHz}$ component, which is processed separately.
 
@@ -415,7 +428,7 @@ For long records in the slow mode, the system is extended by a Rear Transition M
 \subsection{Data format and ADC interface}
 \label{sec:format_dat}
 
-The ADC sends data to the FPGA through the JESD204B serial interface over eight high-speed lanes. The data arrives in frames with a length of 256 bits with a clock using frequency equal to $125\,\text{MHz}$, which means one frame every $8\,\text{ns}$. Every frame contains four consecutive samples from each of the four channels. A sample has 14 bits and is aligned to the left in a sixteen-bit word, so the two lowest bits are zero \cite[Sec. 4.1.2]{DAQ_Belohrad}. The samples are encoded in two's complement \cite[Sec. 4]{Zadani}.
+The ADC sends data to the FPGA through the JESD204B serial interface over eight high-speed lanes. The data arrives in frames with a length of 256 bits at a clock frequency of $125\,\text{MHz}$, which means one frame every $8\,\text{ns}$. Every frame contains four consecutive samples from each of the four channels. A sample has 14 bits and is aligned to the left in a sixteen-bit word, so the two lowest bits are zero \cite[Sec. 4.1.2]{DAQ_Belohrad}. The samples are encoded in two's complement \cite[Sec. 4]{Zadani}.
 
 The four samples in one frame follow directly from the ratio of the sampling rate to the interface clock, because $500\,\text{MSPS} / 125\,\text{MHz} = 4$. The width of the frame corresponds to this: $4\ \text{samples} \times 4\ \text{channels} \times 16\ \text{bits} = 256\ \text{bits}$. The FPGA therefore does not receive one sample per clock cycle, but four at the same time, and the whole signal processing must work with four samples in parallel. For this reason, the assignment requires the SDR model to process four samples in one clock cycle \cite[Sec. 4]{Zadani}.
 
@@ -448,7 +461,7 @@ The functional specification of the monitor defines three measurement modes, whi
 	
 \end{description}
 
-Because the fast mode does not cover the whole spill, sequential triggering is used (Fig. \ref{fig:spousteni}). After the trigger signal, there is an initial delay and then a selected number of records of a given length, separated by a pause in which no data are stored. The trigger signal comes from the timing system of the accelerator as a warning before the slow extraction, so the initial delay is set to $2\,\text{s}$ \cite[Sec. 4.1.2]{DAQ_Belohrad}. The spill is therefore recorded in evenly spaced sections. The specification requires at least 10 records with a length of at least 10 ms \cite[Tab. 3.1]{DAQ_Belohrad}. Because the memory can hold approximately 1 s of the record in total at 500 MSPS, each of 10 records can be at most approximately 100 ms long.
+Because the fast mode does not cover the whole spill, sequential triggering is used (Fig. \ref{fig:spousteni}). After the trigger signal, there is an initial delay and then a selected number of records of a given length, separated by a pause in which no data is stored. The trigger signal comes from the timing system of the accelerator as a warning before the slow extraction, so the initial delay is set to $2\,\text{s}$ \cite[Sec. 4.1.2]{DAQ_Belohrad}. The spill is therefore recorded in evenly spaced sections. The specification requires at least 10 records with a length of at least 10 ms \cite[Tab. 3.1]{DAQ_Belohrad}. Because the memory can hold approximately 1 s of the record in total at 500 MSPS, each of 10 records can be at most approximately 100 ms long.
 
 \begin{figure}[htbp]
 	\centering
@@ -457,7 +470,7 @@ Because the fast mode does not cover the whole spill, sequential triggering is u
 	\label{fig:spousteni}
 \end{figure}
 
-After the end of the record, the data are transferred over the VME bus to the computer, where the spectra are calculated \cite[Sec. 4.1.2]{DAQ_Belohrad}.
+After the end of the record, the data is transferred over the VME bus to the computer, where the spectra are calculated \cite[Sec. 4.1.2]{DAQ_Belohrad}.
 
 \subsection{Limitations of the current solution}
 \label{sec:omezeni}
@@ -466,20 +479,20 @@ The current solution is based on the original requirement to record raw data and
 \begin{enumerate}
 	\item \textbf{Memory:} The fast mode can hold approximately $1\,\text{s}$ of the record, while the spill lasts $4.8\,\text{s}$. Because of that, the whole spill cannot be recorded and sequential triggering is needed \cite[Sec. 4.1.2]{DAQ_Belohrad}.
 	\item \textbf{Data transfer:} The VME bus allows a transfer of approximately $20\,\text{MB/s}$. Reading the whole DDR memory therefore theoretically takes $100\,\text{s}$, and in practice approximately $1.5$ times longer. The other interfaces of the VFC board do not allow a faster transfer \cite[Sec. 4.1.1, 4.1.2]{DAQ_Belohrad}.
-	\item \textbf{Calculation:} The FPGA does not calculate the spectra continuously. The FFT is calculated in the computer after the data are read \cite[Tab. 4.2]{DAQ_Belohrad}.
+	\item \textbf{Calculation:} The FPGA does not calculate the spectra continuously. The FFT is calculated in the computer after the data is read \cite[Tab. 4.2]{DAQ_Belohrad}.
 	\item \textbf{Signal-to-noise ratio:} The number of samples in one record limits the signal-to-noise ratio of the resulting spectrum \cite[Sec. 2]{Zadani}.
 \end{enumerate}
 
-However, practice shows that raw data is rarely needed. For everyday operation, accurate spectra around the frequencies of interest are the most important \cite[Sec. 2]{Zadani}. If the spectra were calculated directly in the FPGA every $100\,\text{ms}$ and raw data were not stored, the memory requirements would drop to approximately $400\,\text{MB}$ \cite[Sec. 4.2.2]{DAQ_Belohrad}.
+However, practice shows that raw data is rarely needed. For everyday operation, accurate spectra around the frequencies of interest are the most important \cite[Sec. 2]{Zadani}. If the spectra were calculated directly in the FPGA every $100\,\text{ms}$ and raw data was not stored, the memory requirements would drop to approximately $400\,\text{MB}$ \cite[Sec. 4.2.2]{DAQ_Belohrad}.
 
-The solution is to add signal processing based on software-defined radio (SDR) to the FPGA. A numerically controlled oscillator (NCO) moves the band of interest to the baseband, i.e. around zero frequency, filtering and decimation significantly reduce the amount of data, and the FFT is continuously calculated from the remaining data \cite[Sec. 3]{Zadani}. The operators would then be able to choose between raw data and quickly available spectra. The principles of SDR are described in the following chapter.
+The solution is to add signal processing based on software-defined radio (SDR) to the FPGA. A numerically controlled oscillator (NCO) moves the band of interest to the baseband, i.e. around zero frequency. Filtering and decimation then significantly reduce the amount of data, and the FFT is continuously calculated from the remaining data \cite[Sec. 3]{Zadani}. The operators would then be able to choose between raw data and quickly available spectra. The principles of SDR are described in the following chapter.
 
 
 
 \section{Software-defined radio}
 \label{sec:sdr}
 
-Software-defined radio (SDR) is a concept from the field of radio communication. The signal is first converted to digital form by a wideband converter. All further processing then runs in programmable processors. This includes the processing at the intermediate frequency, in the baseband and at the bitstream level \cite[p. 26]{Mitola1995}. Its typical feature is that the converter is placed as close to the antenna as possible and the functions of the radio are implemented in software \cite[p. 27]{Mitola1995}. One of the most demanding steps is moving the selected band to the baseband together with filtering and decimation (explained in more detail in Sec. \ref{sec:filtrace}). Because it requires so many calculations, it is often implemented in specialised hardware \cite[p. 31]{Mitola1995}.
+Software-defined radio (SDR) is a concept from the field of radio communication. The signal is first converted to digital form by a wideband converter. All further processing then runs in programmable processors. This includes the processing at the intermediate frequency, in the baseband and at the bitstream level \cite[p. 26]{Mitola1995}. A typical feature of SDR is that the converter is placed as close to the antenna as possible and the functions of the radio are implemented in software \cite[p. 27]{Mitola1995}. One of the most demanding steps is moving the selected band to the baseband together with filtering and decimation (explained in more detail in Sec. \ref{sec:filtrace}). Because it requires so many calculations, it is often implemented in specialised hardware \cite[p. 31]{Mitola1995}.
 
 The spill measurement chain has a lot in common with the structure of an SDR. The foil with the photomultiplier plays the role of the antenna, the analogue part is formed by the ADC front-end (see Sec. \ref{sec:analog}), and after the ADC there is only digital processing. In the same way as a radio is tuned to another station just by changing the software \cite[p. 26]{Mitola1995}, the frequency of interest is selected here by adjusting the numerically controlled oscillator. The difference is in the goal of the processing. A radio obtains the transmitted content from the tuned signal, for example voice or data \cite[p. 32]{Mitola1995}, while here the spectrum is calculated from the selected band. The task is to select a narrow band around the frequency of interest from the ADC data stream directly in the FPGA, and to continuously calculate the spectrum from it. The chain therefore consists of a numerically controlled oscillator, a complex mixer, filtering with decimation and the FFT calculation (Fig. \ref{fig:sdr_retezec}) \cite{Zadani}.
 \begin{figure}[htbp]
@@ -531,7 +544,7 @@ The accumulator overflows, and therefore generates one period, every $2^{P}/\Del
 \end{equation}
 For example, for $P = 32$ and $f_s = 500\,\text{MSPS}$, the frequency step is approximately $0.12\,\text{Hz}$.
 
-For the address of the table, the phase is shortened to several highest bits, and the values in the table are integers with a width of $A$ bits, for example in the range of $\pm 127$ for $A = 8$ \cite[Sec. 4]{Zadani}. The integer implementation of the NCO creates false components in the spectrum, and their size depends on the bit widths and also on the selected frequency $f_\text{NCO}$. The assignment therefore looks for the smallest bit widths and the most suitable NCO frequencies for each frequency of interest \cite[Sec. 4]{Zadani}. If the phase repeats with a short period, the rounding error also repeats and concentrates into several distinctive spectral lines.
+For the address of the table, the phase is shortened to several highest bits, and the values in the table are integers with a width of $A$ bits, for example in the range of $\pm 127$ for $A = 8$ \cite[Sec. 4]{Zadani}. The integer implementation of the NCO creates spurious components in the spectrum, and their size depends on the bit widths and also on the selected frequency $f_\text{NCO}$. The assignment therefore looks for the smallest bit widths and the most suitable NCO frequencies for each frequency of interest \cite[Sec. 4]{Zadani}. If the phase repeats with a short period, the rounding error also repeats and concentrates into several distinctive spectral lines.
 
 The memory for the table is limited in the FPGA. The assignment therefore considers architectures that do not store the whole table \cite[Sec. 4]{Zadani}. The solutions used are based on a reduced table, on multipliers, or on the CORDIC algorithm, which does not need the table at all \cite[p. 43]{MeyerBaese2014}. Because the sine function is symmetrical, it is enough to store only a quarter of the period and to get the rest by changing the sign and reversing the order of the addresses. Further savings can be achieved by dividing the phase into a coarse part $A$ and a fine part $B$. For a small $B$, $\cos B \approx 1$ and $\sin B \approx B$, so the sum formula $\sin(A+B) = \sin A \cos B + \cos A \sin B$ becomes
 \begin{equation}
@@ -564,7 +577,7 @@ A finite impulse response (FIR) filter with a length of $L$ calculates its outpu
 	y[n] = \sum_{k=0}^{L-1} h[k]\, x[n-k],
 	\label{eq:fir}
 \end{equation}
-\noindent where $x[n]$ is the input signal, $y[n]$ is the output signal, $L$ is the number of coefficients (the filter length) and $h[k]$ are the filter coefficients, also called \emph{taps} \cite[p. 180, Eq. (3.2)]{MeyerBaese2014}. If a single sample is applied to the input, it gradually passes through all positions of the sum, and the coefficients $h[0]$ to $h[L-1]$ appear at the output. The coefficients are therefore also the impulse response of the filter, which is equal to zero after $L$ samples. If the coefficients are symmetrical around the centre, the filter has a linear phase response and delays all frequencies equally \cite[Sec. 3.2.2]{MeyerBaese2014}.
+\noindent where $x[n]$ is the input signal, $y[n]$ is the output signal, $L$ is the number of coefficients (the filter length) and $h[k]$ are the filter coefficients, also called \emph{taps} \cite[p. 180, Eq. (3.2)]{MeyerBaese2014}. If a single unit sample is applied to the input, it gradually passes through all positions of the sum, and the coefficients $h[0]$ to $h[L-1]$ appear at the output. The coefficients are therefore also the impulse response of the filter, which is equal to zero after $L$ samples. If the coefficients are symmetrical around the centre, the filter has a linear phase response and delays all frequencies equally \cite[Sec. 3.2.2]{MeyerBaese2014}.
 
 The number of coefficients determines how steep the transition between the passband and the stopband can be, and how strongly the filter suppresses unwanted components. The assignment considers filters with 64 or 128 coefficients. It looks for their smallest number and for the cut-off frequency at which the resulting spectrum reaches an SFDR of at least $65\,\text{dBFS}$ \cite[Sec. 4]{Zadani}. In the FPGA, the coefficients must be expressed as integers, and their rounding changes the frequency response of the filter \cite[p. 184]{MeyerBaese2014}.
 
@@ -609,7 +622,7 @@ Tab. \ref{tab:sdr_parametry} shows these values for both bands from the assignme
 	\end{tabular}
 \end{table}
 
-The narrow band around $43\,\text{kHz}$ gives a very fine resolution, but one spectrum takes longer than the required period of $100\,\text{ms}$ (see Sec. \ref{sec:rezimy}). The choice of the FFT length and the bandwidth is therefore a compromise between frequency and time resolution.
+The narrow band around $43\,\text{kHz}$ gives a very fine resolution, but one spectrum takes longer than the required period of $100\,\text{ms}$ (see Sec. \ref{sec:rezimy}). To meet the condition with, for example, $N = 4096$, a smaller decimation factor $R$ of approximately $1.2 \cdot 10^4$ can be used, which gives a sampling rate of approximately $41\,\text{kHz}$. The bin width will increase to approximately $10\,\text{Hz}$. The choice of the FFT length and the bandwidth is therefore a compromise between frequency and time resolution.
 
 
 
@@ -620,13 +633,13 @@ The SDR chain described in the previous chapter should run in the FPGA of the VF
 
 \subsection{Fixed-point arithmetic}
 \label{sec:pevna_carka}
-Floating-point calculations are demanding on FPGA resources. The assignment therefore requires the whole chain to work with integers of a selected bit width \cite[Sec. 4]{Zadani}. A decimal number is then expressed as an integer multiplied by a fixed scale $2^{-F}$, where $F$ is the number of bits after the binary point. For example, the values of the NCO table in the range of $\pm 127$ represent sine values in the range of $\pm 1$. Negative numbers are written in two's complement (see Sec. \ref{sec:kvantovani}).
+Floating-point calculations are demanding on FPGA resources. The assignment therefore requires the whole chain to work with integers of a selected bit width \cite[Sec. 4]{Zadani}. A decimal number is then expressed as an integer multiplied by a fixed scale $2^{-F}$, where $F$ is the number of bits after the binary point. For example, the values of the NCO table in the range of $\pm 127$ represent sine values in the range of $\pm 1$. Negative numbers are written in two's complement (see Sec. \ref{sec:dvojkovy_doplnek}).
 
 During calculations, the bit width grows. The product of two numbers has a width equal to the sum of the widths of the factors (see Sec. \ref{sec:smesovac}). The sum of two numbers can overflow by one bit, so the sum of $L$ numbers needs approximately $\log_2 L$ additional bits \cite[p. 108]{MeyerBaese2014}. The output of an FIR filter with 64 coefficients is therefore 6 bits wider than its products.
 
 To prevent the bit width from growing with every stage of the chain, it has to be reduced along the way. In practice, the full width is kept inside one calculation, for example when adding the products in an FIR filter, and only its result is reduced. Every reduction lowers the precision and adds noise, so it is done as few times as possible.
 
-Simple truncation is the cheapest option, because the bits are just discarded. In two's complement, all bits except for the highest one have a positive weight \cite[p. 59]{MeyerBaese2014}. When they are discarded, the value always gets smaller or stays the same, so truncation always rounds down. The error is in the range from $-\Delta$ to $0$, and its average $-\Delta/2$ appears in the signal as a DC component. Rounding to the nearest value does not create this component, but it costs one additional adder. Both methods add quantization noise in the same way as the converter (see Sec. \ref{sec:kvantovani}). Truncation is therefore used where the DC component does not matter, and rounding where it would distort the measured signal. In the SDR chain, this is important mainly after the mixer, where the DC component would overlap in the spectrum with the signal component at the frequency $f_\text{NCO}$.
+Simple truncation is the cheapest option, because the bits are just discarded. In two's complement, all bits except for the highest one have a positive weight \cite[p. 59]{MeyerBaese2014}. When they are discarded, the value always gets smaller or stays the same, so truncation always rounds down. The error is in the range from $-\Delta$ to $0$, and its average $-\Delta/2$ appears in the signal as a DC component. Rounding to the nearest value does not create this component, but it costs one additional adder. Both methods add quantisation noise in the same way as the converter (see Sec. \ref{sec:kvantovani}). Truncation is therefore used where the DC component does not matter, and rounding where it would distort the measured signal. In the SDR chain, this is important mainly after the mixer, where the DC component would overlap in the spectrum with the signal component at the frequency $f_\text{NCO}$.
 
 In practice, the upper bits are designed with a margin, the so-called guard bits, so that no overflow occurs at all \cite[p. 108]{MeyerBaese2014}. Where the margin is not enough, for example when the bus is narrowed before the next stage, the value may not fit into the new width. The result is then either limited to the nearest value that can be represented (saturation), or it jumps to the opposite end of the range (wrap-around overflow) \cite[p. 108]{MeyerBaese2014}. Saturation only flattens the signal, while wrap-around overflow causes a jump in it and a wide band of spurious components in the spectrum. Because of that, saturation is usually used when the bit width is reduced. Its disadvantage is that it shows up only as a few false spectral lines, so the error can stay hidden. When debugging the chain, it can therefore be better to keep the overflow, which is clearly visible in the time domain.
 
@@ -635,13 +648,13 @@ A model that calculates with the same integers, widths and rounding method as th
 
 \subsection{Parallel processing of multiple samples per clock cycle}
 \label{sec:paralelni}
-The converter supplies $500\,\text{MS/s}$, but the FPGA works with a clock of $125\,\text{MHz}$. Four samples therefore arrive in every clock cycle \cite[Sec. 4.1.2]{DAQ_Belohrad}, and every block of the chain must process them at the same time. The NCO and the mixer solve this by multiplying the hardware (see Sec. \ref{sec:nco} and \ref{sec:smesovac}).
+The converter supplies $500\,\text{MS/s}$, but the FPGA works with a clock of $125\,\text{MHz}$. Four samples therefore arrive in every clock cycle \cite[Sec. 4.1.2]{DAQ_Belohrad}, and every block of the chain must process them at the same time. The NCO and the mixer solve this by replicating the hardware (see Sec. \ref{sec:nco} and \ref{sec:smesovac}).
 
-For an FIR filter, multiplying the hardware directly would mean $4L$ multiplications per clock cycle. However, the polyphase decomposition (see Sec. \ref{sec:fir}) calculates only the samples kept after decimation, so the number of multiplications is reduced $R$ times. For example, for $L = 64$ and $R = 8$, it drops from 256 to 32 multiplications per clock cycle.
+For an FIR filter, replicating the hardware directly would mean $4L$ multiplications per clock cycle. However, the polyphase decomposition (see Sec. \ref{sec:fir}) calculates only the samples kept after decimation, so the number of multiplications is reduced by a factor of $R$. For example, for $L = 64$ and $R = 8$, it drops from 256 to 32 multiplications per clock cycle.
 
 Decimation is also necessary because of the FFT. The data stream at the input of the FFT can be at most approximately $200\,\text{MHz}$ \cite[Tab. 4.2]{DAQ_Belohrad}, so the FFT cannot process $500\,\text{MS/s}$ directly.
 
-To finish the calculation in one clock cycle, it is divided into shorter steps separated by registers \cite[pp. 81--82]{MeyerBaese2014}. This method is called pipelining. It increases the number of registers, but in an FPGA it costs almost nothing, because every logic element contains a register that would otherwise stay unused \cite[p. 82]{MeyerBaese2014}. The result of the calculation does not change, it only arrives several clock cycles later.
+To finish the calculation in one clock cycle, it is divided into shorter steps separated by registers \cite[pp. 81--82]{MeyerBaese2014}. This method is called pipelining. It increases the number of registers, but in an FPGA it costs almost nothing, because every logic element contains a register that would otherwise stay unused \cite[p. 82]{MeyerBaese2014}. The result of the calculation does not change. It only arrives several clock cycles later.
 
 
 \subsection{Resources of the Arria V FPGA}

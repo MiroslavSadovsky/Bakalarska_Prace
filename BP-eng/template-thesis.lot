@@ -1,7 +1,9 @@
 \babel@toc {english}{}\relax 
 \babel@toc {english}{}\relax 
-\contentsline {table}{\numberline {1}{\ignorespaces Frekvence zájmu ve spillu \cite [tab. 1]{N23}.}}{33}{table.caption.36}%
-\contentsline {table}{\numberline {2}{\ignorespaces Parametry měřicího systému VFC s ADC modulem FMC-500 podle \cite [tab. 4.1]{DAQ_Belohrad}.}}{42}{table.caption.64}%
-\contentsline {table}{\numberline {3}{\ignorespaces Režimy měření podle funkční specifikace, podle \cite [tab. 3.1]{DAQ_Belohrad}.}}{43}{table.caption.67}%
-\contentsline {table}{\numberline {4}{\ignorespaces Doporučené parametry řetězce SDR pro pásma zadání práce, $N = 4096$.}}{50}{table.caption.93}%
-\contentsline {table}{\numberline {A.1}{\ignorespaces An overview of commands}}{71}{table.caption.117}%
+\contentsline {table}{\numberline {1}{\ignorespaces Frequencies of interest in the spill \cite [Tab. 1]{N23}.}}{33}{table.caption.36}%
+\contentsline {table}{\numberline {2}{\ignorespaces Parameters of the VFC measurement system with the FMC-500 ADC module according to \cite [Tab. 4.1]{DAQ_Belohrad}.}}{44}{table.caption.68}%
+\contentsline {table}{\numberline {3}{\ignorespaces Measurement modes according to the functional specification \cite [Tab. 3.1]{DAQ_Belohrad}.}}{45}{table.caption.71}%
+\contentsline {table}{\numberline {4}{\ignorespaces Recommended parameters of the SDR chain for the bands from the assignment, $N = 4096$.}}{52}{table.caption.97}%
+\contentsline {table}{\numberline {2.1}{\ignorespaces Recordings used in the exploratory analysis.}}{61}{table.caption.107}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Range of the levels of the spectral lines in $10\,\text {ms}$ sections of the recordings with the beam.}}{63}{table.caption.112}%
+\contentsline {table}{\numberline {A.1}{\ignorespaces An overview of commands}}{75}{table.caption.123}%

@@ -1,39 +1,86 @@
-\chapter{Thesis Results}
+\chapter{Exploratory analysis}
 
-Practical part and results of the student, suitably split into chapters and sections.
+For this thesis, a large number of recordings from the OTR-PMT was supplied in the form of NumPy files. Their total size is approximately $330\,\text{GB}$.
 
-\section{Selection of Programming Language}
-Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nulla pulvinar eleifend sem. Integer in sapien. Etiam sapien elit, consequat eget, tristique non, venenatis quis, ante. In laoreet, magna id viverra tincidunt, sem odio bibendum justo, vel imperdiet sapien wisi sed libero. Phasellus enim erat, vestibulum vel, aliquam a, posuere eu, velit. Aliquam erat volutpat. Nullam faucibus mi quis velit.
+\section{Primary analysis}
 
-\section{Implementation}
-Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. Fusce tellus. Morbi scelerisque luctus velit. In laoreet, magna id viverra tincidunt, sem odio bibendum justo, vel imperdiet sapien wisi sed libero. Quisque porta. Fusce suscipit libero eget elit. Nulla non lectus sed nisl molestie malesuada. Phasellus faucibus molestie nisl. Integer vulputate sem a nibh rutrum consequat. Proin mattis lacinia justo. Phasellus et lorem id felis nonummy placerat. Etiam ligula pede, sagittis quis, interdum ultricies, scelerisque eu. Cras elementum. Aenean placerat. Donec ipsum massa, ullamcorper in, auctor et, scelerisque sed, est. Aliquam ante. Integer imperdiet lectus quis justo. Vivamus ac leo pretium faucibus. Nullam faucibus mi quis velit.
+Four of the recordings were analysed in detail (see Tab. \ref{tab:recordings}). 
 
-\subsection{Tests and Evaluation}
-Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Aliquam erat volutpat. Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nunc auctor. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Maecenas lorem. Maecenas libero. In laoreet, magna id viverra tincidunt, sem odio bibendum justo, vel imperdiet sapien wisi sed libero. Nullam rhoncus aliquam metus.
+\begin{table}[htbp]
+	\centering
+	\caption{Recordings used in the exploratory analysis.}
+	\label{tab:recordings}
+	\begin{tabular}{llll}
+		\hline
+		Recording & Length & Beam & Used for \\
+		\hline
+		\texttt{md-20251113-145538} & $2 \times 10\,\text{ms}$ & yes & spectrum, gaps \\
+		\texttt{md-20251113-184214} & $1 \times 80\,\text{ms}$ & until $73.33\,\text{ms}$ & SNR, dynamic range, gaps \\
+		\texttt{md-20251113-194634} & $1 \times 80\,\text{ms}$ & no signal & check \\
+		\texttt{nobeam-20250923-150057} & $4 \times 20\,\text{ms}$ & no & comparison of noise \\
+		\hline
+	\end{tabular}
+\end{table}
+\noindent The recording \texttt{md-20251113-194634} does not contain any measurable signal from the beam, even though it has the same trigger settings as \texttt{md-20251113-184214}.
+\vspace{1em}
 
-\subsubsection{Integer rutrum orci vestibulum}
-Integer rutrum, orci vestibulum ullamcorper ultricies, lacus quam ultricies odio, vitae placerat pede sem sit amet enim. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. Nullam eget nisl. Nunc auctor. Etiam dui sem, fermentum vitae, sagittis id, malesuada in, quam. Fusce dui leo, imperdiet in, aliquam sit amet, feugiat eu, orci. Curabitur vitae diam non enim vestibulum interdum. Aliquam erat volutpat. Pellentesque sapien. Phasellus enim erat, vestibulum vel, aliquam a, posuere eu, velit.
+In the time domain, the signal consists of a series of short pulses above a baseline. Each pulse is created when the PMT detects photons of the optical transition radiation, which is produced as the protons pass through the titanium foil (see Sec. \ref{sec:otr}). In the recording \texttt{md-20251113-184214}, the baseline is at $-3.9\%$ of full scale and the pulses end abruptly at $73.33\,\text{ms}$. Only noise remains after this point. This recording therefore contains both the signal with the beam and the noise without it (see Fig. \ref{fig:beam_end}). The SNR was calculated from the RMS value of the signal in the first $70\,\text{ms}$ and the RMS value of the noise after $74\,\text{ms}$. Over the whole recorded band, it is $17.9\,\text{dB}$. The highest pulse is $49.5\,\text{dB}$ above the RMS value of the noise, which gives the dynamic range of the signal. 
 
-\subsubsection{Eger rutrum orci westibulum}
-Fusce dui leo, imperdiet in, aliquam sit amet, feugiat eu, orci. Maecenas aliquet accumsan leo. Aliquam ornare wisi eu metus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aliquam erat volutpat. Donec iaculis gravida nulla. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Nulla non arcu lacinia neque faucibus fringilla. Phasellus enim erat, vestibulum vel, aliquam a, posuere eu, velit. Praesent vitae arcu tempor neque lacinia pretium.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{pict/beam_end_184214.png}
+	\caption{Time series of \texttt{md-20251113-184214} with the beam ending at $73.33\,\text{ms}$.}
+	\label{fig:beam_end}
+\end{figure}
 
-Aliquam erat volutpat. Quisque porta. Integer imperdiet lectus quis justo. Nullam justo enim, consectetuer nec, ullamcorper ac, vestibulum in, elit. Nullam faucibus mi quis velit. Fusce tellus. Fusce consectetuer risus a nunc. Cras pede libero, dapibus nec, pretium sit amet, tempor quis. Morbi imperdiet, mauris ac auctor dictum, nisl ligula egestas nulla, et sollicitudin sem purus in lacus.
-Mauris elementum mauris vitae tortor. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Quisque porta. Integer vulputate sem a nibh rutrum consequat. Nulla pulvinar eleifend sem. Praesent id justo in neque elementum ultrices.
+The spectra were calculated from the first $10\,\text{ms}$ of a recording using the FFT with a Hann window, which gives a frequency resolution of $100\,\text{Hz}$. A script provided by the consultant was used for the calculation. The levels are given in dBFS and were increased by $1.78\,\text{dB}$, so that they correspond to the amplitude of the spectral lines with the Hann window applied.
 
-Fusce suscipit libero eget elit. Integer vulputate sem a nibh rutrum consequat. Aliquam erat volutpat. Etiam neque. Nulla turpis magna, cursus sit amet, suscipit a, interdum id, felis. Nullam rhoncus aliquam metus. Etiam dui sem, fermentum vitae, sagittis id, malesuada in, quam. Nunc auctor. Nunc dapibus tortor vel mi dapibus sollicitudin. Praesent in mauris eu tortor porttitor accumsan. Nulla non arcu lacinia neque faucibus fringilla. Nullam lectus justo, vulputate eget mollis sed, tempor sed magna. Maecenas lorem. Aenean placerat. Donec vitae arcu. Maecenas lorem. Donec iaculis gravida nulla. Nulla non lectus sed nisl molestie malesuada.
+Below $1\,\text{MHz}$, the strongest spectral line is at $477\,\text{kHz}$ and further lines are at multiples of $43.38\,\text{kHz}$ (see Fig. \ref{fig:spectrum_1MHz}). Both are frequencies of interest (see Tab. \ref{tab:frekvence_zajmu}). In the recordings without the beam, these lines disappear. The line at $477\,\text{kHz}$ is a remnant of the time structure from the PS, visible as an increased number of pulses every $2.1\,\text{\textmu s}$ (see Fig. \ref{fig:one_revolution}), whereas $43.38\,\text{kHz}$ is the revolution frequency of the SPS.
 
-Duis pulvinar. Nulla est. Duis condimentum augue id magna semper rutrum. Integer pellentesque quam vel velit. Aliquam ante. Nulla quis diam. Proin mattis lacinia justo. Aenean fermentum risus id tortor. Nunc auctor. Nullam justo enim, consectetuer nec, ullamcorper ac, vestibulum in, elit. In dapibus augue non sapien. Etiam bibendum elit eget erat. In sem justo, commodo ut, suscipit at, pharetra vitae, orci. Maecenas libero.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{pict/spectrum_1MHz.png}
+	\caption{Spectrum up to $1\,\text{MHz}$ of the recording \texttt{md-20251113-145538} and of a recording without the beam.}
+	\label{fig:spectrum_1MHz}
+\end{figure}
 
-Nulla non lectus sed nisl molestie malesuada. Donec vitae arcu. Aenean fermentum risus id tortor. Praesent in mauris eu tortor porttitor accumsan. Nulla pulvinar eleifend sem. Duis viverra diam non justo. Integer imperdiet lectus quis justo. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. In rutrum. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nulla non lectus sed nisl molestie malesuada. Aliquam erat volutpat. Mauris tincidunt sem sed arcu. Duis bibendum, lectus ut viverra rhoncus, dolor nunc faucibus libero, eget facilisis enim ipsum id lacus. Fusce tellus odio, dapibus id fermentum quis, suscipit id erat. In enim a arcu imperdiet malesuada. Nulla non lectus sed nisl molestie malesuada. Proin mattis lacinia justo.
+The recording \texttt{md-20251113-145538} contains one long gap per revolution, which results in a strong spectral line at $43.38\,\text{kHz}$. In \texttt{md-20251113-184214}, there are two gaps per revolution. The line at $2 \cdot 43.38 = 86.76\,\text{kHz}$ is therefore stronger and the line at $43.38\,\text{kHz}$ is much weaker.
 
-Aliquam in lorem sit amet leo accumsan lacinia. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Duis sapien nunc, commodo et, interdum suscipit, sollicitudin et, dolor. Suspendisse sagittis ultrices augue. Nullam lectus justo, vulputate eget mollis sed, tempor sed magna. In convallis. Praesent id justo in neque elementum ultrices. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{pict/one_revolution.png}
+	\caption{Number of pulses within one revolution of the beam in the SPS, accumulated over $10\,\text{ms}$.}
+	\label{fig:one_revolution}
+\end{figure}
 
-Pellentesque pretium lectus id turpis. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Curabitur ligula sapien, pulvinar a vestibulum quis, facilisis vel sapien. Praesent dapibus. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Duis viverra diam non justo. Duis ante orci, molestie vitae vehicula venenatis, tincidunt ac pede. Phasellus rhoncus. Maecenas fermentum, sem in pharetra pellentesque, velit turpis volutpat ante, in pharetra metus odio a lectus. Proin pede metus, vulputate nec, fermentum fringilla, vehicula vitae, justo. Fusce aliquam vestibulum ipsum. Nullam at arcu a est sollicitudin euismod.
+Around $200.4\,\text{MHz}$, there is a group of spectral lines spaced $43.38\,\text{kHz}$ apart (see Fig. \ref{fig:spectrum_200MHz}). They are not present in the recording without the beam. The frequency of $200.4\,\text{MHz}$ is the 4620th multiple of the revolution frequency, which corresponds to the frequency of the RF cavities (see Eq. \ref{eq:RF_cavities_frequency}). The lines are therefore a remnant of the bunch structure. The highest of them reaches only $-78.6\,\text{dBFS}$, which is consistent with the debunching of the beam before the extraction (see Sec. \ref{sec:pomala_extrakce}).
 
-%Aliquam ante. Phasellus faucibus molestie nisl. Etiam ligula pede, sagittis quis, interdum ultricies, scelerisque eu. Morbi leo mi, nonummy eget tristique non, rhoncus non leo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Morbi scelerisque luctus velit. Curabitur bibendum justo non orci. Donec quis nibh at felis congue commodo. Nullam faucibus mi quis velit. Aenean id metus id velit ullamcorper pulvinar. Pellentesque sapien. Fusce nibh. Vestibulum fermentum tortor id mi. Nullam eget nisl. Praesent vitae arcu tempor neque lacinia pretium. Proin in tellus sit amet nibh dignissim sagittis. Donec quis nibh at felis congue commodo.
-%
-%Nam quis nulla. Proin in tellus sit amet nibh dignissim sagittis. Nullam dapibus fermentum ipsum. Curabitur ligula sapien, pulvinar a vestibulum quis, facilisis vel sapien. Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Vivamus ac leo pretium faucibus. Nunc tincidunt ante vitae massa. Maecenas sollicitudin. Ut tempus purus at lorem. Nullam lectus justo, vulputate eget mollis sed, tempor sed magna. Fusce consectetuer risus a nunc. Etiam quis quam.
-%
-%Donec quis nibh at felis congue commodo. Sed vel lectus. Donec odio tempus molestie, porttitor ut, iaculis quis, sem. Nullam feugiat, turpis at pulvinar vulputate, erat libero tristique tellus, nec bibendum odio risus sit amet ante. Sed elit dui, pellentesque a, faucibus vel, interdum nec, diam. Cras elementum. Sed vel lectus. Donec odio tempus molestie, porttitor ut, iaculis quis, sem. Etiam neque. Integer tempor. Vivamus porttitor turpis ac leo. Nulla non arcu lacinia neque faucibus fringilla.
-%
-%Etiam posuere lacus quis dolor. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Nullam faucibus mi quis velit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Phasellus faucibus molestie nisl. Maecenas ipsum velit, consectetuer eu lobortis ut, dictum at dui. Maecenas aliquet accumsan leo. Pellentesque ipsum. Donec vitae arcu. Suspendisse nisl. Morbi imperdiet, mauris ac auctor dictum, nisl ligula egestas nulla, et sollicitudin sem purus in lacus. Pellentesque ipsum. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.8\textwidth]{pict/spectrum_200MHz.png}
+	\caption{Spectrum around $200\,\text{MHz}$ of the recording \texttt{md-20251113-145538} and of a recording without the beam.}
+	\label{fig:spectrum_200MHz}
+\end{figure}
+
+
+\begin{table}[htbp]
+	\centering
+	\caption{Range of the levels of the spectral lines in $10\,\text{ms}$ sections of the recordings with the beam.}
+	\label{tab:line_levels}
+	\begin{tabular}{lll}
+		\hline
+		Spectral line & \texttt{145538} [dBFS] & \texttt{184214} [dBFS] \\
+		\hline
+		$43.38\,\text{kHz}$ & $-63.0$ to $-58.0$ & $-75.5$ to $-70.2$ \\
+		$86.76\,\text{kHz}$ & $-62.0$ to $-57.6$ & $-62.7$ to $-59.3$ \\
+		$477\,\text{kHz}$ & $-52.0$ to $-49.1$ & $-55.6$ to $-53.6$ \\
+		$\approx 200.4\,\text{MHz}$ & $-85.0$ to $-78.6$ & $-90.1$ to $-82.7$ \\
+		\hline
+	\end{tabular}
+\end{table}
+
+The level of the spectral line at $43.38\,\text{kHz}$ differs between the recordings by approximately $12\,\text{dB}$ due to the different number of gaps per revolution (see Tab. \ref{tab:line_levels}). Within a single recording, the most stable line is at $477\,\text{kHz}$, while the least stable one at $\approx 200.4\,\text{MHz}$ varies by up to $7.4\,\text{dB}$. This can be explained by the debunching. A small shift of the particles is enough to blur the $5\,\text{ns}$ bunch structure, but it has almost no effect on the $2.1\,\text{\textmu s}$ structure from the PS.
+
+
+%\chapter{Thesis Results}
+
